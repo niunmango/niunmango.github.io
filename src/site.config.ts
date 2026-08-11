@@ -9,7 +9,7 @@ export const siteConfig = {
     github: 'https://github.com/niunmango',
     linkedin: 'https://www.linkedin.com/in/ramirogp/',
     youtube: 'https://www.youtube.com/channel/UCrKdapYS_2pUW1Lmczi14Xg',
-    email: 'mailto:niunmango@gmail.com',
+    email: 'mailto:ramiro.gp@curza.com.ar',
   },
   roles: [
     'Director de Ciencia y Tecnología (CURZAS - UNCo)',
