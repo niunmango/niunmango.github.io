@@ -1,0 +1,119 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  category: string;
+  tags: string[];
+  stack: string[];
+  githubUrl?: string;
+  demoUrl?: string;
+  featured?: boolean;
+}
+
+const {
+  title,
+  description,
+  category,
+  tags,
+  stack,
+  githubUrl,
+  demoUrl,
+  featured = false,
+} = Astro.props;
+
+const categoryColors: Record<string, string> = {
+  'IA Edge & Open Source': 'bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-500/20',
+  'Energías Renovables': 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20',
+  'Educación & EduTech': 'bg-brand-500/10 text-brand-600 dark:text-brand-400 border-brand-500/20',
+  'Software Libre & Comunidad': 'bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/20',
+  'Infraestructura': 'bg-sky-500/10 text-sky-600 dark:text-sky-400 border-sky-500/20',
+};
+
+const badgeStyle = categoryColors[category] || 'bg-slate-500/10 text-slate-600 border-slate-500/20';
+---
+
+<div class={`rounded-3xl glass-card p-7 hover:-translate-y-1 hover:shadow-xl transition-all duration-300 flex flex-col justify-between border ${featured ? 'border-brand-500/40 ring-1 ring-brand-500/20' : 'border-slate-200/80 dark:border-slate-800/80'}`}>
+  <div class="space-y-4">
+    
+    <!-- Category & Featured Flag -->
+    <div class="flex items-center justify-between flex-wrap gap-2">
+      <span class={`text-xs font-mono font-semibold px-3 py-1 rounded-full border ${badgeStyle}`}>
+        {category}
+      </span>
+      {featured && (
+        <span class="text-[11px] font-semibold tracking-wider uppercase px-2.5 py-0.5 rounded-md bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/30 flex items-center gap-1">
+          <svg class="w-3 h-3 fill-current text-amber-500" viewBox="0 0 20 20">
+            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+          </svg>
+          Destacado
+        </span>
+      )}
+    </div>
+
+    <!-- Title -->
+    <h3 class="text-xl font-bold text-slate-900 dark:text-white leading-snug">
+      {title}
+    </h3>
+
+    <!-- Description -->
+    <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+      {description}
+    </p>
+
+    <!-- Hashtag Tags -->
+    {tags.length > 0 && (
+      <div class="flex flex-wrap gap-1.5 pt-1">
+        {tags.map((tag) => (
+          <span class="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+            #{tag}
+          </span>
+        ))}
+      </div>
+    )}
+
+    <!-- Tech Stack Pills -->
+    <div class="pt-2">
+      <div class="text-[11px] font-mono text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2">Stack Tecnológico</div>
+      <div class="flex flex-wrap gap-1.5">
+        {stack.map((tech) => (
+          <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700/60">
+            {tech}
+          </span>
+        ))}
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Links / Actions -->
+  <div class="mt-6 pt-5 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-between">
+    <div class="flex items-center space-x-3">
+      {githubUrl && (
+        <a
+          href={githubUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors"
+        >
+          <svg class="w-4 h-4 mr-1.5 fill-current" viewBox="0 0 24 24">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          Repository
+        </a>
+      )}
+      {demoUrl && (
+        <a
+          href={demoUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center text-xs font-semibold text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-brand-300 transition-colors"
+        >
+          <svg class="w-4 h-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+          Demo / Info
+        </a>
+      )}
+    </div>
+  </div>
+</div>

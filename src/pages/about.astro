@@ -1,0 +1,190 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const experiences = [
+  {
+    role: 'Director del Departamento de Ciencia y Tecnología',
+    institution: 'CURZAS - Universidad Nacional del Comahue (UNCo)',
+    period: 'Actualidad',
+    description: 'Gestión académica departamental, coordinación de carreras científicas y tecnológicas, organización de eventos institucionales (FLISOL) y desarrollo de proyectos de vinculación comunitaria.',
+  },
+  {
+    role: 'Docente Universitario',
+    institution: 'Universidad Nacional de Río Negro (UNRN)',
+    period: 'Actualidad',
+    description: 'Dictado de cátedras en Razonamiento, Resolución de Problemas y Matemática. Integración de metodologías activas y herramientas de apoyo digital para el aprendizaje autorregulado.',
+  },
+  {
+    role: 'Director de Sistemas',
+    institution: 'IPROSS (Instituto Provincial del Seguro de Salud)',
+    period: 'Oct 2021 - Oct 2022',
+    description: 'Dirección del departamento de Sistemas gestionando un equipo de 24 técnicos. Desarrollo e implantación de sistemas internos para la obra social provincial y arquitectura de servicios.',
+  },
+  {
+    role: 'Ingeniero de Redes de Datos',
+    institution: 'Ministerio de Salud de la Provincia de Río Negro',
+    period: 'Feb 2019 - Oct 2021',
+    description: 'Administración de la infraestructura de redes y servidores. Despliegue de servidores virtuales y contenedores con Proxmox VE y clústeres Ceph.',
+  },
+  {
+    role: 'Coordinador de Infraestructura IT',
+    institution: 'IPROSS',
+    period: 'Abr 2014 - Abr 2017',
+    description: 'Administración de la red informática y de comunicaciones. Gestión de proveedores y coordinación de equipo técnico.',
+  },
+  {
+    role: 'Systems Engineer / Sales Engineer',
+    institution: 'Broadsoft, Avaya España, Genesys Telecommunications Labs (Iberia)',
+    period: '2008 - 2013',
+    description: 'Soporte técnico, preventa y arquitectura de soluciones de voz sobre IP, Contact Centers y biometría de voz en España y Portugal.',
+  },
+];
+
+const education = [
+  {
+    degree: 'Magíster en Educación en Entornos Virtuales',
+    institution: 'Universidad Nacional de la Patagonia Austral (UNPA)',
+    year: 'Postgrado',
+    detail: 'Especialización en diseño instruccional, plataformas educativas virtuales y aprendizaje autorregulado.',
+  },
+  {
+    degree: 'Ingeniero Electrónico',
+    institution: 'Universidad de Buenos Aires (UBA)',
+    year: 'Grado',
+    detail: 'Formación de grado en electrónica, sistemas de telecomunicaciones, señales y computación.',
+  },
+];
+---
+
+<BaseLayout title="Sobre mí | Ing. Ramiro García Poggi" description="Perfil académico, docente y profesional de Ing. Ramiro García Poggi.">
+  <div class="py-16 sm:py-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      
+      <!-- Page Header -->
+      <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
+        <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
+          Biografía & Trayectoria
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Sobre mí
+        </h1>
+        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+          Ingeniero Electrónico (UBA) y Magíster en Educación en Entornos Virtuales (UNPA). Apasionado por la convergencia entre la tecnología abierta, la gestión universitaria pública y la investigación en soluciones energéticas regionales.
+        </p>
+      </div>
+
+      <!-- Bio Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="glass-card p-6 rounded-2xl space-y-2">
+          <div class="w-10 h-10 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center font-bold">
+            🎓
+          </div>
+          <h3 class="font-bold text-slate-900 dark:text-white">Academia & Gestión</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            Director del Depto. de Ciencia y Tecnología en CURZAS (UNCo) y Docente universitario en UNRN.
+          </p>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl space-y-2">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center font-bold">
+            ⚡
+          </div>
+          <h3 class="font-bold text-slate-900 dark:text-white">IA Local & Linux</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            Especialista en entornos isolados de LLMs (Ollama, OpenClaw), Linux y containerización de sistemas.
+          </p>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl space-y-2">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-bold">
+            🌱
+          </div>
+          <h3 class="font-bold text-slate-900 dark:text-white">Energías Renovables</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            Simulación y dimensionamiento de microredes híbridas fotovoltaicas y eólicas con el modelo SAM.
+          </p>
+        </div>
+      </div>
+
+      <!-- Formación Académica -->
+      <div class="space-y-6">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
+          Formación Académica
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {education.map((item) => (
+            <div class="glass-card p-6 rounded-2xl space-y-2 border border-slate-200/80 dark:border-slate-800/80">
+              <span class="text-xs font-mono px-2.5 py-0.5 rounded bg-brand-500/10 text-brand-600 dark:text-brand-400 font-semibold">
+                {item.year}
+              </span>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                {item.degree}
+              </h3>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-400">
+                {item.institution}
+              </p>
+              <p class="text-xs text-slate-500 dark:text-slate-400 pt-2 leading-relaxed">
+                {item.detail}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Experiencia Profesional -->
+      <div class="space-y-6">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-accent-500 rounded-full"></span>
+          Experiencia Profesional & Académica
+        </h2>
+
+        <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-4 space-y-8 pl-6">
+          {experiences.map((exp) => (
+            <div class="relative group">
+              <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700 group-hover:bg-brand-500 transition-colors border-2 border-white dark:border-slate-900"></div>
+              
+              <div class="space-y-1">
+                <span class="text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold">
+                  {exp.period}
+                </span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+                  {exp.role}
+                </h3>
+                <p class="text-sm font-medium text-slate-600 dark:text-slate-400">
+                  {exp.institution}
+                </p>
+                <p class="text-sm text-slate-500 dark:text-slate-400 pt-1 leading-relaxed">
+                  {exp.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Descargar CV Section -->
+      <div id="cv" class="glass-panel p-8 rounded-3xl space-y-4 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-6 border-brand-500/30">
+        <div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white">Curriculum Vitae Completo</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400">
+            Consulta la versión detallada con todo el historial académico, docente e industrial.
+          </p>
+        </div>
+        <a
+          href="https://github.com/niunmango/niunmango.github.io/blob/master/CVenEspanol.md"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center px-6 py-3 rounded-2xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm shadow-md transition-colors shrink-0"
+        >
+          <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>Ver CV en Español</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</BaseLayout>

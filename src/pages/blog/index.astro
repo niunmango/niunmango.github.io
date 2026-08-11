@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import { getCollection } from 'astro:content';
+
+const posts = await getCollection('blog');
+const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<BaseLayout title="Blog & Reflexiones | Ing. Ramiro García Poggi" description="Artículos, ensayos y reflexiones sobre soberanía tecnológica, IA local, energías renovables y educación virtual.">
+  <div class="py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <!-- Page Header -->
+      <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
+        <span class="text-xs font-bold text-accent-600 dark:text-accent-400 tracking-widest uppercase font-mono">
+          Publicaciones & Divulgación
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Blog & Artículos
+        </h1>
+        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
+          Reflexiones sobre educación universitaria, inteligencia artificial libre, simulación energética y tecnología en la Patagonia.
+        </p>
+      </div>
+
+      <!-- Posts List -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {sortedPosts.map((post) => (
+          <BlogCard
+            title={post.data.title}
+            description={post.data.description}
+            pubDate={post.data.pubDate}
+            slug={post.slug}
+            tags={post.data.tags}
+            heroImage={post.data.heroImage}
+          />
+        ))}
+      </div>
+
+    </div>
+  </div>
+</BaseLayout>

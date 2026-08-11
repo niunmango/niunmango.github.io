@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import FocusAreas from '../components/FocusAreas.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import BlogCard from '../components/BlogCard.astro';
+import { getCollection } from 'astro:content';
+
+const allProjects = await getCollection('projects');
+const featuredProjects = allProjects
+  .sort((a, b) => a.data.order - b.data.order)
+  .slice(0, 3);
+
+const allPosts = await getCollection('blog');
+const latestPosts = allPosts
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+---
+
+<BaseLayout>
+  <!-- Hero Section -->
+  <Hero />
+
+  <!-- Pilares y Áreas de Enfoque -->
+  <FocusAreas />
+
+  <!-- Seccion Proyectos Destacados -->
+  <section class="py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
+            Laboratorio & Desarrollo
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight mt-1">
+            Proyectos Destacados
+          </h2>
+        </div>
+        <a
+          href="/projects"
+          class="inline-flex items-center text-sm font-semibold text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-brand-300"
+        >
+          <span>Ver todos los proyectos</span>
+          <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {featuredProjects.map((project) => (
+          <ProjectCard
+            title={project.data.title}
+            description={project.data.description}
+            category={project.data.category}
+            tags={project.data.tags}
+            stack={project.data.stack}
+            githubUrl={project.data.githubUrl}
+            demoUrl={project.data.demoUrl}
+            featured={project.data.featured}
+          />
+        ))}
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seccion Blog / Ultimas Publicaciones -->
+  <section class="py-16 sm:py-24 bg-slate-100/60 dark:bg-slate-900/40 border-t border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold text-accent-600 dark:text-accent-400 tracking-widest uppercase font-mono">
+            Divulgación & Reflexiones
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight mt-1">
+            Últimos Artículos
+          </h2>
+        </div>
+        <a
+          href="/blog"
+          class="inline-flex items-center text-sm font-semibold text-accent-600 dark:text-accent-400 hover:text-accent-700 dark:hover:text-accent-300"
+        >
+          <span>Ir al Blog</span>
+          <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {latestPosts.map((post) => (
+          <BlogCard
+            title={post.data.title}
+            description={post.data.description}
+            pubDate={post.data.pubDate}
+            slug={post.slug}
+            tags={post.data.tags}
+            heroImage={post.data.heroImage}
+          />
+        ))}
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Call to action Banner -->
+  <section class="py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-slate-900 via-brand-950 to-slate-900 text-white p-8 sm:p-12 shadow-2xl border border-brand-500/30">
+        <div class="relative z-10 space-y-6 text-center sm:text-left max-w-2xl">
+          <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+            ¿Interesado en colaborar en proyectos universitarios o tecnológicos?
+          </h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Abierto a consultas sobre gestión académica, integración de IA local en la enseñanza, proyectos de energía renovable y eventos de software libre.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-4 justify-center sm:justify-start">
+            <a
+              href="/contact"
+              class="inline-flex items-center px-6 py-3 rounded-xl bg-brand-500 hover:bg-brand-400 text-white font-semibold text-sm shadow-md transition-colors"
+            >
+              Enviar Mensaje
+            </a>
+            <a
+              href="/teaching"
+              class="inline-flex items-center px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/20 transition-colors"
+            >
+              Ver Docencia & Gestión
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

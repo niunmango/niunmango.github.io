@@ -1,5 +1,15 @@
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
+# Build & dependency outputs
+node_modules/
+dist/
+.astro/
+
+# Legacy Jekyll caches
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata/
+vendor/
+
+# System files
+.DS_Store
+*.log
