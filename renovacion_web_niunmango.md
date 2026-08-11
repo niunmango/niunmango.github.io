@@ -56,7 +56,7 @@ El sitio debe consolidarse como un **hub personal y profesional integrado**, pro
 * **Sección Hero (Portada):**
   * **Título/Tagline:** *Ing. Ramiro García Poggi | Educación, IA Local, Energías Renovables & Software Libre.*
   * **Resumen ejecutivo:**
-    > Ingeniero Electrónico (UBA) y Magíster en Educación en Entornos Virtuales (UNPA). Director del Departamento de Ciencia y Tecnología en CURZAS (UNCo) y Docente en UNRN. Apasionado por la soberanía tecnológica, los sistemas abiertos, las arquitecturas eólicas/solares y la integración de inteligencia artificial en la enseñanza.
+    > Ingeniero Electrónico (UBA) y Magíster en Educación en Entornos Virtuales (UNPA). Director del Departamento de Ciencia y Tecnología en CURZAS (UNComa) y Docente en UNRN. Apasionado por la soberanía tecnológica, los sistemas abiertos, las arquitecturas eólicas/solares y la integración de inteligencia artificial en la enseñanza.
   * **CTAs principales:** `[ Ver Proyectos ]` `[ Contactar ]` `[ Descargar CV ]`
 
 * **Sección "Áreas de Enfoque" (Grid interactiva):**
@@ -66,7 +66,7 @@ El sitio debe consolidarse como un **hub personal y profesional integrado**, pro
   4. **Divulgación & Comunicación Digital:** Creación de podcasts educativos, producción de video e identidad digital comunitaria.
 
 * **Sección Proyectos Destacados (Cards con enlaces a GitHub/Demos):**
-  * Organización FLISOL (CURZAS/UNCo).
+  * Organización FLISOL (CURZAS/UNComa).
   * Simulación de Microredes de Energía Renovable (SAM).
   * Entornos de Agentes e IA Local (Ollama / Open Source Tools).
   * Proyectos Comunitarios y Deportivos (Club Boulevard - Canotaje).

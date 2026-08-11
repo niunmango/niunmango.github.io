@@ -8,7 +8,7 @@ featured: true
 
 # Soberanía Tecnológica e IA Local en la Educación Superior
 
-El vertiginoso avance de la Inteligencia Artificial Generativa ha generado un fuerte debate en el sistema universitario global. Si bien la tentación inmediata de muchas instituciones es suscribir licencias masivas de servicios comerciales en la nube, desde el **Departamento de Ciencia y Tecnología del CURZAS (UNCo)** sostenemos la importancia crítica de priorizar la **soberanía tecnológica** mediante el uso de inteligencia artificial local y de código abierto.
+El vertiginoso avance de la Inteligencia Artificial Generativa ha generado un fuerte debate en el sistema universitario global. Si bien la tentación inmediata de muchas instituciones es suscribir licencias masivas de servicios comerciales en la nube, desde el **Departamento de Ciencia y Tecnología del CURZAS (UNComa)** sostenemos la importancia crítica de priorizar la **soberanía tecnológica** mediante el uso de inteligencia artificial local y de código abierto.
 
 ## ¿Por qué IA Local y Open Source?
 
