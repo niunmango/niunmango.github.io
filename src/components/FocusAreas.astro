@@ -1,44 +1,70 @@
 ---
 const focusAreas = [
   {
-    id: 'academic',
-    title: 'Gestión Académica & Educación Virtual',
-    subtitle: 'CURZAS (UNComa) & UNRN',
-    description: 'Coordinación del Departamento de Ciencia y Tecnología en CURZAS (UNComa), diseño pedagógico en entornos virtuales, investigación en aprendizaje autorregulado y desarrollo de cátedras universitarias en Razonamiento y Matemática (UNRN).',
-    icon: `<svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6"/></svg>`,
+    id: 'linux-devops',
+    title: 'Linux SysAdmin, DevOps & Infraestructura',
+    subtitle: 'Sistemas, Redes & Cloud',
+    description:
+      'Administración de Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash y Python; arquitectura de redes, DNS, SMTP, HTTP, TLS, alta disponibilidad (HA), self-hosting, AWS y Google Cloud.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/></svg>`,
     color: 'from-brand-500 to-sky-500',
-    tags: ['Gestión Universitaria', 'EduTech', 'Magíster UNPA', 'UNRN / UNComa'],
-    link: '/teaching'
+    tags: ['Linux', 'Podman / Docker', 'Caddy / TLS', 'AWS / GCP'],
+    link: '/projects'
   },
   {
-    id: 'ia-edge',
-    title: 'Inteligencia Artificial Edge & Open Source',
-    subtitle: 'Sistemas Locales & Agentes Autónomos',
-    description: 'Despliegue e integración local de LLMs y asistentes de terminal mediante Ollama, OpenClaw, PicoClaw y arquitecturas aisladas en Linux (Ubuntu/Pop!_OS/Kubuntu). Optimización de la privacidad y soberanía de datos.',
-    icon: `<svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
+    id: 'applied-ai',
+    title: 'IA Aplicada, LLMs Locales & Agentes',
+    subtitle: 'MCP, Orquestación & Edge IA',
+    description:
+      'Despliegue de LLMs locales con Ollama, llama.cpp y Open WebUI; desarrollo de servidores MCP (Model Context Protocol), orquestación agéntica (n8n), harnesses OpenCode y Antigravity (Desktop/CLI) y pipelines TTS/audio.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
     color: 'from-accent-500 to-purple-600',
-    tags: ['Ollama / Edge IA', 'Python & Bash', 'Podman / Docker', 'Linux Kernel'],
-    link: '/projects#ia-edge'
+    tags: ['Ollama / llama.cpp', 'MCP Servers', 'n8n', 'OpenCode / Antigravity'],
+    link: '/projects'
   },
   {
-    id: 'energy',
-    title: 'Energías Renovables & Microredes',
-    subtitle: 'Modelado Híbrido Eólico/Fotovoltaico',
-    description: 'Simulación, dimensionamiento y cálculo de eficiencia para microredes aisladas mediante el System Advisor Model (SAM) del NREL. Soluciones sustentables adaptadas a las condiciones agroclimáticas y eólicas de la Patagonia.',
-    icon: `<svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
+    id: 'backend-saas',
+    title: 'Desarrollo Backend & Full-Stack',
+    subtitle: 'SaaS Multi-Tenant en Producción',
+    description:
+      'Arquitectura y desarrollo con Rust (Axum, Tokio), Python (Flask, Django), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL y Meilisearch. Co-desarrollador y arquitecto en klinic.ar y su bot asistente kabot.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>`,
+    color: 'from-indigo-500 to-blue-600',
+    tags: ['Rust (Axum/Tokio)', 'Python', 'PostgreSQL', 'klinic.ar & kabot'],
+    link: '/projects'
+  },
+  {
+    id: 'iot-hardware',
+    title: 'IoT, Hardware & Telemetría',
+    subtitle: 'Sistemas Embebidos & Sensores',
+    description:
+      'Diseño e integración de nodos con ESP32, ESPHome y MQTT; adquisición de datos con sensores industriales y ambientales, microcontroladores, electrónica digital, prototipado rápido e impresión 3D.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>`,
+    color: 'from-cyan-500 to-teal-600',
+    tags: ['ESP32 / ESPHome', 'MQTT', 'Sensores', 'Impresión 3D'],
+    link: '/projects'
+  },
+  {
+    id: 'renewables',
+    title: 'Energías Renovables & Simulación',
+    subtitle: 'Eólica, Híbridos & H2 Verde',
+    description:
+      'Modelado y simulación técnica con NREL SAM, HOMER Pro y QBlade; microrredes, sistemas híbridos, energía eólica (aerodinámica, diseño de parques, integración a red e impacto) e hidrógeno verde.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
     color: 'from-emerald-500 to-teal-600',
-    tags: ['SAM (NREL)', 'Simulación Eólica', 'Energía Solar', 'Microredes Híbridas'],
-    link: '/projects#renovables'
+    tags: ['NREL SAM', 'HOMER Pro / QBlade', 'Energía Eólica', 'Hidrógeno Verde'],
+    link: '/projects'
   },
   {
-    id: 'community',
-    title: 'Divulgación & Comunicación Digital',
-    subtitle: 'Comunidad, FLISOL & Proyectos Sociales',
-    description: 'Producción de contenidos multimedia educativos (podcasts, videos con OBS/Kdenlive), impulso de la Festividad Latinoamericana de Instalación de Software Libre (FLISOL en CURZAS) y difusión deportiva en el Club Social y Deportivo Boulevard.',
-    icon: `<svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z"/></svg>`,
+    id: 'edtech-telecom',
+    title: 'EdTech, Docencia & Telecomunicaciones',
+    subtitle: '13+ Años Academia & VoIP/SIP',
+    description:
+      'Dirección académica y cátedras universitarias en CURZAS–UNComa y UNRN, Moodle, diseño instruccional y gamificación en EVEA; combinados con 15+ años en VoIP, SIP, Contact Centers y preventa técnica internacional.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>`,
     color: 'from-amber-500 to-orange-600',
-    tags: ['FLISOL', 'Club Boulevard', 'Podcasting / OBS', 'Cultura Libre'],
-    link: '/projects#comunidad'
+    tags: ['Moodle / EVEA', 'UNComa & UNRN', 'VoIP / SIP', 'Pre-Sales'],
+    link: '/teaching'
   }
 ];
 ---
@@ -49,36 +75,36 @@ const focusAreas = [
     <!-- Section Header -->
     <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
       <h2 class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-        Pilares Estratégicos & Especialización
+        Competencias Técnicas & Especialidades
       </h2>
       <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-        Áreas de Enfoque Profesional
+        Áreas de Especialización
       </p>
       <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-        Integración transdisciplinaria entre gestión académica universitaria, arquitecturas tecnológicas abiertas y desarrollo sustentable regional.
+        Perfil transversal en ingeniería electrónica, infraestructura y desarrollo de software, inteligencia artificial aplicada, energías renovables y docencia superior.
       </p>
     </div>
 
-    <!-- Interactive Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <!-- 6 Focus Areas Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {focusAreas.map((area) => (
-        <div class="group relative rounded-3xl glass-card p-8 hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden">
+        <div class="group relative rounded-3xl glass-card p-7 hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden">
           <!-- Gradient Top Bar -->
           <div class={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${area.color}`}></div>
           
           <div class="space-y-4">
             <!-- Icon & Subtitle -->
-            <div class="flex items-center justify-between">
-              <div class={`w-14 h-14 rounded-2xl bg-gradient-to-br ${area.color} text-white flex items-center justify-center shadow-lg shadow-brand-500/10 group-hover:scale-110 transition-transform duration-300`}>
+            <div class="flex items-center justify-between gap-2">
+              <div class={`w-12 h-12 rounded-2xl bg-gradient-to-br ${area.color} text-white flex items-center justify-center shadow-lg shadow-brand-500/10 group-hover:scale-110 transition-transform duration-300 shrink-0`}>
                 <Fragment set:html={area.icon} />
               </div>
-              <span class="text-xs font-mono font-semibold px-3 py-1 rounded-full bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+              <span class="text-[11px] font-mono font-semibold px-2.5 py-1 rounded-full bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
                 {area.subtitle}
               </span>
             </div>
 
             <!-- Title -->
-            <h3 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
               {area.title}
             </h3>
 
@@ -89,21 +115,21 @@ const focusAreas = [
           </div>
 
           <!-- Tags & Link -->
-          <div class="mt-8 pt-6 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap items-center justify-between gap-4">
-            <div class="flex flex-wrap gap-2">
+          <div class="mt-6 pt-5 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5">
               {area.tags.map((tag) => (
-                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-400">
-                  #{tag}
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-400">
+                  {tag}
                 </span>
               ))}
             </div>
 
             <a
               href={area.link}
-              class="inline-flex items-center text-sm font-semibold text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-brand-300 group/link"
+              class="inline-flex items-center text-xs font-semibold text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-brand-300 group/link shrink-0"
             >
               <span>Explorar</span>
-              <svg class="w-4 h-4 ml-1 group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg class="w-3.5 h-3.5 ml-1 group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
               </svg>
             </a>

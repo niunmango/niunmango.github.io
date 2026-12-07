@@ -3,201 +3,85 @@ title: CV en Español
 layout: page
 ---
 
-## Datos Personales 
+# Ramiro García Poggi
 
-**NOMBRE:** Ramiro
-
-**APELLIDOS:** García Poggi
-
-**FECHA DE NACIMIENTO:** 16 de Enero de 1973 
-
-**NACIONALIDAD:** Argentino - Español
-
-**DIRECCIÓN:** Viedma (Argentina) 
-
---- 
-## Experiencia Profesional
-#### Director de Sistemas en IPROSS 
-
-###### Desde Octubre de 2021 hasta octubre de 2022 
-
-Dirección del departamento de Sistemas en IPROSS. Gestionando un equipo de hasta 24 técnicos. 
-Desarrollo e implantación de sistemas internos para el organismo. Relación con proveedores. 
-Definición de arquitectura y equipos para los diferentes servicios del Instituto. 
-
-#### Ingeniero de Redes de Datos en Ministerio de Salud 
-
-###### Desde Febrero de 2019 hasta octubre de 2021 
-
-Configuración, administración y mantenimiento de la infraestructura de redes y servidores del Ministerio de Salud de la Provincia de Río Negro en
-Viedma, Río Negro. 
-Instalación y mantenimiento de servidores virtuales y contenedores con tecnología Proxmox y Ceph. 
-
-#### Coordinador de Infraestructura IT en IPROSS 
-
-###### Desde Abril de 2014 hasta abril de 2017 
-
-Inicialmente a través de la empresa Tekhne. 
-Configuración, administración y mantenimiento de la infraestructura informática y de redes del IPROSS (Instituto Provincial del Seguro de Salud)
-en Viedma, Río Negro. 
-Relación con proveedores y definición de nuevas arquitecturas y equipos. 
-Coordinación de un equipo de 6 técnicos. 
-
-#### Systems Engineer en Broadsoft España
-
-###### Desde Mayo de 2013 hasta Octubre de 2013
-
-Soporte a Telefónica Global Solutions a nivel mundial para dar respuesta a sus clientes, respuestas a RFI/RFP/RFQ, presentaciones, visitas. 
-
-Principales clientes finales: 
-Nokia Siemens Networks, DHL, Microsoft, IBM, Avianca, LAN, G4S, Banco de Santander, Tuenti 
-
-#### Sales Engineer en Avaya España 
-
-###### Desde Mayo de 2011 hasta Febrero de 2013
-
-Visitas a clientes, presentaciones, demos y preparación de propuestas y ofertas de los productos de Avaya para el mercado de Contact Center.
-Cubriendo España y Portugal. 
-Gestión técnica de Business Partners. Respuestas a RFI/RFP/RFQ
-
-Principales Business Partners:
-
-Portugal: GMTel, PapTI, Decunify, Compta 
-
-España: Telefónica de España, Datapoint, BT, Indra 
-
-#### Sr. Solutions Engineer en Genesys Telecommunications Labs. Iberia 
-
-###### Desde Noviembre de 2008 hasta Mayo de 2011
-
-Visitas a clientes, presentaciones, demos y preparación de propuestas y ofertas de los productos de la línea Genesys de Alcatel-Lucent para el
-mercado Contact Center y Back Office. Cubriendo España y Portugal. 
-Asistencia a canales, integradores y distribuidores. 
-Respuestas a RFI, RFP y RFQ. Preparación y seguimiento de pruebas de concepto.
-
-#### Ingeniero de Preventa en Agnitio 
-
-###### Desde Diciembre de 2007 hasta Noviembre de 2008
-
-Visitas a clientes, presentaciones y preparación de propuestas y ofertas de los productos de biometría de voz (reconocimiento de locutor) para el
-mercado Contact Center, Financiero y Corporativo. Cubriendo Europa, Norteamérica y Sudamérica. 
-Asistencia en el diseño de producto. 
-Instalaciones de demo en nuevos clientes finales e integradores. Formación y asistencia a canales, integradores y distribuidores. Respuestas a
-pliegos técnicos. 
-
-#### Responsable de Preventa en Alava Ingenieros Telecom 
-
-###### Desde Junio de 2004 hasta diciembre de 2007
-
-Presentaciones, demostraciones y propuestas para el mercado de grabación de audio y vídeo de seguridad pública y privada y de grabación de
-audio en call centres y mercado financiero. 
-Relación con distribuidores y canales de venta. Desarrollo de memorias técnicas y respuestas a pliegos. 
-Gestionando un equipo de seis ingenieros. 
-
-#### Ventas y Gestión de Proyectos en Lisec Software España
-
-###### Desde Agosto de 2002 hasta Mayo de 2004
-
-Conocimiento de la línea de productos de software para la industria del vidrio plano. Prospección de clientes, presentaciones y propuestas para el
-mercado de habla hispana y portuguesa (Península Ibérica y Latinoamérica). Gestión de nuevos proyectos y cuentas existentes. Encargado del
-grupo de soporte técnico e instalaciones. 
-
-#### Pre-sales Systems Engineer en Lucent Technologies de Argentina 
-
-###### Desde Julio de 2000 hasta Marzo de 2002
-
-Conocimiento de la línea de productos de voz y datos, realizando continuamente capacitaciones. 
-Tareas de ventas técnicas de dichos equipos, incluyendo seguimiento de cuentas, aperturas de nuevas cuentas, presentación a clientes y a
-revendedores. Respuesta a pedidos de información técnica y presentación de ofertas técnicas. 
-
-#### Analista de Redes en Telecom Argentina
-
-###### Desde Marzo de 1997 hasta Junio de 2000
-
-Desarrollando tareas en la Dirección de Estrategia Tecnológica de Redes 
-Redacción de Especificaciones Técnicas e Informes para licitación de equipos: ADSL, Access Servers, Red IP y VoIP. Investigación en las tecnologías
-citadas incluyendo pruebas de equipos y pruebas de campo, contacto con proveedores, asistencia a congresos internacionales y redacción de
-normas internas. Evaluación de las ofertas técnicas presentadas por los proveedores. 
+**Ingeniero Electrónico | Infraestructura Linux & DevOps | IA Aplicada & Desarrollo SaaS | Energías Renovables**  
+Viedma, Río Negro, Argentina (`UTC-3`) • Disponibilidad: 100 % Remota (Part-Time / Fractional / Consultoría) • Ciudadanía: Argentina / Española (UE)  
+Email: `ramiro.gp@gmail.com` • LinkedIn: [linkedin.com/in/ramirogp](https://www.linkedin.com/in/ramirogp/) • GitHub: [github.com/niunmango](https://github.com/niunmango/) • Web: [niunmango.github.io](https://niunmango.github.io/)
 
 ---
 
-## Formación
-**Ingeniero Electrónico** - (1992 / 1999) Universidad de Buenos Aires, Argentina 
+## Perfil Profesional
 
-**Ingeniero en Informática** - (2005) Homologación del Ministerio de Educación y Ciencia, España 
-
-**Diplomatura en Hidrógeno Verde** - (2022) Universidad Nacional de Río Negro, Argentina 
-
-**Técnico Mecánico Electricista** - (1986 / 1991) Escuela Industrial Número 2, Viedma, Argentina 
-
-**Maestría en Educación en Entornos Virtuales** - (Univ. Nacional de la Patagonia Austral) febrero de 2017, pendiente de Tesis 
-
-### Formación complementaria
-**Idiomas:**
-
-<ins>Inglés:</ins> oral y escrito fluido. Utilizado durante los últimos 25 años de trabajo. 
-
-<ins>Portugués:</ins> oral y escrito. Utilizado durante 10 años de trabajo para contactos con clientes. 
-
-<ins>Italiano:</ins> medio oral y escrito. Utilizado durante los años de trabajo en LISEC Software para contactos internos. 
-
-<ins>Francés:</ins> básico oral y escrito. Utilizado en viajes de negocio a Francia. 
+Ingeniero Electrónico con Diploma de Honor (UBA, promedio 8,5; homologado en España como Ingeniero en Informática), Magíster en Educación en Entornos Virtuales (UNPA), Especialización en Energía Eólica (UNComa, cursada finalizada en diciembre de 2025 y Trabajo Final aprobado en agosto de 2026 — título en trámite) y Diplomatura en Hidrógeno Verde (UNRN). Más de 25 años de trayectoria combinando infraestructura Linux/DevOps, arquitectura y desarrollo de software (Rust, Python, SaaS multi-tenant), IA aplicada (LLMs locales, servidores MCP, orquestación agéntica), IoT/telemetría, telecomunicaciones internacionales (España y Argentina) y dirección académica en Ciencia y Tecnología (13+ años de docencia universitaria). Disponible para roles part-time, fractional y consultoría técnica por horas 100 % remotos.
 
 ---
 
-## Experiencia Docente
+## Competencias Técnicas y Especialidades
 
-- CURZA (Universidad Nacional del Comahue)
-
-Desde Abril de 2014 
-
-A cargo de la asignatura Administración de Sistemas Avanzada 
-
-A cargo de la asignatura Administración de Servicios 
-
-A cargo de la asignatura Automatización y Scripting 
-
-A cargo de la asignatura Programación Estática y Laboratorio Web 
-
-A cargo de la asignatura Software Libre
-
-Adjunto de la asignatura Taller de Hardware y Software 
-
- 
-- Universidad Nacional de Río Negro (Sede Atlántica – Viedma) 
-
-Desde Abril de 2017
-
-Jefe de trabajos prácticos de la asignatura Razonamiento y Resolución de Problemas
-
-Jefe de trabajos prácticos de la asignatura Matemáticas 
-
-- CENT No 40 (Viedma, R. N.) 
-
-Desde Mayo de 2018 hasta febrero de 2019 
-
-A cargo de las asignaturas de Sistemas Operativos y Arquitectura de Computadoras 
-
-- FACULTAD DE INGENIERIA (U.B.A.) 
-
-Desde Marzo de 1995 hasta Septiembre 1996
-
-Asistente de Trabajos Prácticos de la materia Análisis de Circuitos (Profesor Titular: Gabriel Venturino)
-
-- E.M.E.T. No 8 *“OTTO KRAUSE"*
-
-Desde el 14 de Marzo de 1996 hasta el 28 de Febrero de 1997
-
-M.E.P. en los talleres de: Telefonía (4o año de la especialidad Eléctrica) y Computación. (5o año de la especialidad Electrónica) 
-
-- ESCUELA TECNICA *“ORT No 1"*
-
-Desde el 1 de Marzo de 1996 hasta el 28 de Febrero de 1997
-
-Tutor en Proyectos Finales. 
-Ayudante en la materia “Programación” de 5° año de la especialidad Electrónica. 
+- **Linux SysAdmin, DevOps & Infraestructura:** Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, redes, self-hosting, AWS, Google Cloud, DNS, SMTP, HTTP, certificados TLS y alta disponibilidad (HA).
+- **IA Aplicada, LLMs Locales & Agentes:** Ollama, `llama.cpp`, Open WebUI, desarrollo de servidores MCP (Model Context Protocol), orquestación agéntica (`n8n`), harnesses `OpenCode` y `Antigravity` (Desktop y CLI), pipelines TTS/audio y ergonomía cognitiva.
+- **Desarrollo Backend & Full-Stack:** Rust (`Axum`, `Tokio`), Python (`Flask`, `Django`), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL, Meilisearch y arquitectura SaaS multi-tenant en producción (`klinic.ar` + bot `kabot`).
+- **IoT, Hardware & Telemetría:** ESP32, ESPHome, MQTT, sensores industriales y ambientales, microcontroladores, electrónica digital, prototipado e impresión 3D.
+- **Energías Renovables & Simulación:** NREL SAM, HOMER Pro, QBlade, microrredes, sistemas híbridos, energía eólica e hidrógeno verde.
+- **EdTech & Telecomunicaciones:** Educación superior (13+ años en CURZAS–UNComa y UNRN), Moodle, gamificación en EVEA, diseño instruccional, VoIP, SIP, Contact Centers, arquitectura de redes y preventa técnica internacional.
 
 ---
 
-## Otros Datos 
-Licencia de conducir, disponibilidad para viajar, experiencia en viajes de trabajo en Argentina, Europa y América del Norte y Sur
+## Experiencia Profesional y Académica
+
+### Co-desarrollador y Arquitecto de Software — `klinic.ar`
+**Actualidad | Remoto**  
+Diseño de arquitectura, desarrollo backend/full-stack e infraestructura Linux/contenedores de plataforma SaaS multi-tenant en producción junto a su bot asistente `kabot`.
+
+### Director del Departamento de Ciencia y Tecnología y Profesor Adjunto — CURZAS, Universidad Nacional del Comahue (UNComa)
+**Abril 2014 – Actualidad | Viedma, Río Negro (Híbrido)**  
+Dirección académica y de investigación del Departamento de Ciencia y Tecnología; impulso al software libre, infraestructura IT e IA aplicada (charla *«IA para la Innovación Gubernamental»* y taller *«IA en tu PC»* en FLISoL 2026). Dictado en la Tecnicatura Universitaria en Administración de Sistemas y Software Libre y la Tecnicatura Universitaria en Desarrollo Web.
+
+### Jefe de Trabajos Prácticos (Dedicación Simple, por concurso) — Universidad Nacional de Río Negro (UNRN, Sede Atlántica)
+**Abril 2023 – Actualidad (y Abril – Agosto 2017) | Viedma, Río Negro**  
+Asignaturas *Matemáticas* (Lic. en Nutrición) y *Razonamiento y Resolución de Problemas*.
+
+### Director de Sistemas (IT Manager) — IPROSS
+**Octubre 2021 – Octubre 2022 | Viedma, Río Negro**  
+Gestión de un equipo de 14 técnicos/ingenieros; infraestructura IT, redes de voz/datos, servidores en AWS Cloud, certificados TLS y desarrollo de aplicaciones internas para más de 40 delegaciones.
+
+### Informático / IT Support Engineer — Ministerio de Salud de Río Negro
+**Febrero 2019 – Octubre 2021 | Viedma, Río Negro**  
+Configuración, administración y mantenimiento de infraestructura informática y de redes (switches LAN, Wi-Fi), certificados TLS y soporte a soluciones en Google Cloud.
+
+### Coordinador Área de Infraestructura IT — IPROSS
+**Abril 2014 – Abril 2017 | Viedma, Río Negro**  
+Liderazgo de un equipo de 6 técnicos; redes de voz y datos, gestión TLS y soporte a más de 500 usuarios en 40 delegaciones.
+
+### Trayectoria Internacional Previa en Telecomunicaciones, VoIP y Sistemas (España y Argentina, 1997 – 2013)
+- **Systems / Sales Engineer — BroadSoft España** (`May 2013 – Oct 2013`, Madrid): Plataforma VoIP carrier-grade para Telefónica Global Solutions; diseño HA/Cloud y respuestas RFI/RFP/RFQ.
+- **Sales Engineer — Avaya España** (`May 2011 – Feb 2013`, Madrid — España y Portugal): Preventa técnica Contact Center (Avaya Aura/CM); demos, integraciones y RFPs. Panelista en Expocontact 2012, Avaya Forum 2012 y III Jornadas Telefónica.
+- **Sr. Solutions Engineer — Genesys Telecommunications Labs. Iberia** (`Nov 2008 – May 2011`, Madrid — España y Portugal): PoCs y arquitectura SIP Server, URS, GVP y WFM; gestión ágil y HA. Panelista en Genesys G-Force Barcelona 2009.
+- **Pre-Sales Engineer — Agnitio** (`Dic 2007 – Nov 2008`, Europa, Norteamérica y Sudamérica): Biometría de voz y PoCs para Contact Centers, banca y sector corporativo.
+- **Responsable de Preventa — Álava Ingenieros Telecom** (`Jun 2004 – Dic 2007`, Madrid): Liderazgo de equipo de 6 ingenieros; soluciones de grabación de audio/vídeo y WFM (Nice, Cybertech, IEX) y respuestas RFQ/RFP.
+- **Ventas y Gestión de Proyectos — Lisec Software España** (`Ago 2002 – May 2004`, Córdoba): Ventas, preventa e implantación de ERP/CRM para España, Portugal y Latinoamérica.
+- **Pre-sales Systems Engineer — Lucent Technologies de Argentina** (`Jul 2000 – Mar 2002`): Preventa e ingeniería de redes de acceso de alta velocidad (ATM, IP, xDSL, DWDM, VoIP, RADIUS).
+- **Analista de Redes — Telecom Argentina (STET - France Telecom)** (`Mar 1997 – Jun 2000`): Estrategia Tecnológica de Redes; redacción/evaluación de pliegos y pruebas de campo ADSL, IP, ISDN, VoIP y WLL.
+
+---
+
+## Formación Académica y Certificaciones
+
+- **Especialización en Energía Eólica (Posgrado)** — Universidad Nacional del Comahue (UNComa), Ago 2024 – Ago 2026 (cursada finalizada en dic 2025; Trabajo Final aprobado en ago 2026 — título en trámite).
+- **Maestría en Educación en Entornos Virtuales** — Universidad Nacional de la Patagonia Austral (UNPA), Mar 2017 – Sep 2025 (Finalizado).
+- **Diplomatura en Hidrógeno Verde** — Universidad Nacional de Río Negro (UNRN), Sep – Dic 2022.
+- **Ingeniero Electrónico (Diploma de Honor, promedio 8,5/10)** — Universidad de Buenos Aires (UBA), 1992 – 1999. **Homologado en España como Ingeniero en Informática** (MEC España, Ago 2005).
+- **Técnico Electromecánico (Graduado con Honor)** — Escuela Industrial Nº 2, 1986 – 1991.
+- **Conceptos Esenciales de MBA** — *LSE Online* (Feb 2025, Credential ID: `132296199`, [verificar](https://lse.credential.getsmarter.com/b536b08f-c763-475e-84c7-6222e29b9d48)).
+- **EF SET English Certificate 79/100 (C2 Proficient)** — *EF SET* (Feb 2024, [verificar](https://cert.efset.org/mKeY4m)).
+
+---
+
+## Idiomas
+
+- **Español:** Nativo
+- **Inglés:** Fluido oral y escrito — C2 Proficient (EF SET 79/100; 15+ años en entornos internacionales)
+- **Portugués:** Lectura y comprensión fluida; conversación básica
+- **Italiano:** Lectura básica / intermedia
+- **Francés:** Lectura básica

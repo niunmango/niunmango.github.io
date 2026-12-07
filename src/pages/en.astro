@@ -1,0 +1,420 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { siteConfig } from '../site.config';
+
+const competencies = [
+  {
+    area: 'Linux SysAdmin & DevOps',
+    items: 'Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, Networking, DNS, SMTP, HTTP, TLS certificates, High Availability (HA), Self-Hosting, AWS & Google Cloud.',
+  },
+  {
+    area: 'Applied AI, Local LLMs & Agents',
+    items: 'Ollama, llama.cpp, Open WebUI, Model Context Protocol (MCP) servers, agentic orchestration (n8n), OpenCode & Antigravity (Desktop/CLI), TTS/audio pipelines.',
+  },
+  {
+    area: 'Backend & Full-Stack Engineering',
+    items: 'Rust (Axum, Tokio), Python (Flask, Django), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL, Meilisearch, Multi-Tenant SaaS architecture in production (klinic.ar + kabot).',
+  },
+  {
+    area: 'IoT, Hardware & Telemetry',
+    items: 'ESP32, ESPHome, MQTT, industrial & environmental sensors, microcontrollers, digital electronics, 3D printing & rapid prototyping.',
+  },
+  {
+    area: 'Renewable Energy & Simulation',
+    items: 'NREL SAM, HOMER Pro, QBlade, microgrids, hybrid systems, wind energy (aerodynamics, wind farm design, grid integration), and green hydrogen.',
+  },
+  {
+    area: 'EdTech, Higher Education & Telecom',
+    items: 'Higher education leadership (13+ years), Moodle, gamification in VLEs, instructional design, VoIP, SIP, Contact Centers, HA network architecture, and international pre-sales.',
+  },
+];
+
+const featuredProjects = [
+  {
+    title: 'klinic.ar & kabot',
+    tag: 'Production SaaS & Assistant Bot',
+    summary: 'Co-Developer and Software Architect of a multi-tenant production SaaS platform (Rust/Python/Vue/PostgreSQL/Meilisearch) and its companion assistant bot kabot, running on containerized Linux infrastructure.',
+  },
+  {
+    title: 'Applied AI & Agentic Orchestration',
+    tag: 'Local LLMs, MCP & Harnesses',
+    summary: 'Deployment of local open-source LLMs (Ollama, llama.cpp, Open WebUI), custom MCP servers, n8n workflows, OpenCode/Antigravity agentic tooling, and FLISoL 2026 workshops ("IA en tu PC").',
+  },
+  {
+    title: 'Renewable Energy Modeling',
+    tag: 'Wind, Hybrid Microgrids & H2',
+    summary: 'Techno-economic and electrical simulations for hybrid wind/PV microgrids using NREL SAM, HOMER Pro, and QBlade, backed by Postgraduate Wind Energy Specialization (UNComa) and Green Hydrogen Diploma (UNRN).',
+  },
+];
+
+const experiences = [
+  {
+    role: 'Co-Developer & Software Architect',
+    company: 'klinic.ar (SaaS Platform + kabot)',
+    period: 'Present | Remote',
+    bullets: [
+      'Designing system architecture, backend/full-stack services, and Linux/container infrastructure for a production multi-tenant SaaS platform.',
+      'Building agentic workflows and companion assistant tooling (kabot, MCP integrations).',
+    ],
+  },
+  {
+    role: 'Director of the Department of Science & Technology & University Professor',
+    company: 'UNComa (CURZAS) / UNRN',
+    period: 'March 2014 – Present | Viedma, Río Negro, Argentina (Hybrid)',
+    bullets: [
+      'Leading the Department of Science & Technology at CURZAS: academic/research initiatives, open-source advocacy, and applied AI workshops ("IA en tu PC" & "IA para la Innovación Gubernamental" at FLISoL 2026).',
+      'Teaching courses in Web Development and System Administration; developing curriculum, advising internships, and supervising student projects.',
+      'Practical Applications Teacher at UNRN (Mathematics for Nutrition & Reasoning/Problem Solving, Apr 2023 – Present; position obtained by public competition).',
+    ],
+  },
+  {
+    role: 'IT Manager (Director de Sistemas)',
+    company: 'IPROSS',
+    period: 'October 2021 – October 2022 | Viedma, Río Negro, Argentina',
+    bullets: [
+      'Managed a team of 14 technicians/engineers overseeing IT, voice/data communications, and networking infrastructure across 40+ branches.',
+      'Directed AWS Cloud server deployment, architecture definition, vendor selection, internal software development, and TLS certificate management.',
+    ],
+  },
+  {
+    role: 'IT Support Engineer',
+    company: 'Ministerio de Salud de Río Negro',
+    period: 'February 2019 – October 2021 | Viedma, Río Negro, Argentina',
+    bullets: [
+      'Configured, administered, and maintained IT and networking infrastructure (LAN switches, Wi-Fi), Google Cloud solutions, and TLS certificates.',
+    ],
+  },
+  {
+    role: 'IT Infrastructure Manager',
+    company: 'IPROSS',
+    period: 'April 2014 – April 2017 | Viedma, Río Negro, Argentina',
+    bullets: [
+      'Managed a team of 6 technicians delivering voice/data infrastructure, TLS management, and IT support for 500+ users across 40 branches.',
+    ],
+  },
+];
+
+const internationalExperience = [
+  {
+    role: 'Systems / Sales Engineer — BroadSoft',
+    period: 'May 2013 – Oct 2013 | Madrid, Spain',
+    detail: 'Supported Telefónica Global Solutions worldwide with RFI/RFP/RFQ responses, fault-tolerant Cloud/HA carrier VoIP designs, and Agile enterprise deployments.',
+  },
+  {
+    role: 'Sales Engineer — Avaya',
+    period: 'May 2011 – Feb 2013 | Madrid, Spain (Spain & Portugal)',
+    detail: 'Technical pre-sales, demos, partner management, RFQ/RFP responses, and fault-tolerant Avaya Aura/CM routing with Genesys and Nice integrations.',
+  },
+  {
+    role: 'Sr. Solutions Engineer — Genesys Telecommunications Labs',
+    period: 'Nov 2008 – May 2011 | Madrid, Spain (Spain & Portugal)',
+    detail: 'Delivered PoCs, demos, Agile deployment management, HA architectures, and multi-vendor integrations across SIP Server, URS, GVP, and WFM.',
+  },
+  {
+    role: 'Pre-Sales Engineer — Agnitio',
+    period: 'Dec 2007 – Nov 2008 | Europe, North America & Latin America',
+    detail: 'Pre-sales, product design assistance, demo deployments, channel enablement, and RFQs/RFPs for Voice Biometrics.',
+  },
+  {
+    role: 'Pre-Sales Manager — Álava Ingenieros',
+    period: 'Jun 2004 – Dec 2007 | Madrid, Spain',
+    detail: 'Managed a team of 6 engineers delivering Quality Monitoring (Nice), VoIP/TDM/IP video recording (Nice, Cybertech), and Workforce Management (IEX) with HA design.',
+  },
+  {
+    role: 'Sales Manager — Lisec Software Spain',
+    period: 'Aug 2002 – May 2004 | Córdoba, Spain (Spain, Portugal & LATAM)',
+    detail: 'Led sales, pre-sales, office management, and support/installation teams for CRM and ERP software deployments across Iberia and Latin America.',
+  },
+  {
+    role: 'Systems Engineer — Lucent Technologies',
+    period: 'Jun 2000 – Mar 2002 | Argentina',
+    detail: 'Tender responses, network trial installations, and channel training for high-speed access and telecom systems (ATM, IP, xDSL, DWDM, VoIP, RADIUS).',
+  },
+  {
+    role: 'Network Analyst — Telecom Argentina (STET - France Telecom)',
+    period: 'Mar 1997 – Jun 2000 | Argentina',
+    detail: 'Corporate Network Strategies: tender specs/evaluation, internal standards, product development support, and lab/field trials for ISDN, ADSL, IP, VoIP, and WLL.',
+  },
+];
+
+const education = [
+  {
+    degree: 'Postgraduate Specialization in Wind Energy',
+    institution: 'Universidad Nacional del Comahue (UNComa), Argentina',
+    period: 'Aug 2024 – Aug 2026',
+    detail: 'Coursework completed Dec 2025; Final Project approved Aug 2026 (degree pending issuance).',
+  },
+  {
+    degree: "Master's Degree in Education in Virtual Learning Environments",
+    institution: 'Universidad Nacional de la Patagonia Austral (UNPA), Argentina',
+    period: '2017 – 2025',
+    detail: 'Instructional design, e-learning methodologies, digital pedagogy, and educational technology.',
+  },
+  {
+    degree: 'Higher National Diploma in Green Hydrogen',
+    institution: 'Universidad Nacional de Río Negro (UNRN), Argentina',
+    period: '2022',
+    detail: 'Green hydrogen production, storage, economics, and regulatory frameworks.',
+  },
+  {
+    degree: 'Electronic Engineering (Diploma de Honor) — Recognized in Spain as IT Engineering',
+    institution: 'University of Buenos Aires (UBA) • Ministry of Education & Science of Spain (2005)',
+    period: '1992 – 1999 | GPA 8.5 / 10',
+    detail: 'Digital electronics, microcontrollers, computing, automation, and telecommunications.',
+  },
+  {
+    degree: 'Electromechanical Technician (Graduated with Honors)',
+    institution: 'Escuela Industrial Número 2, Argentina',
+    period: '1986 – 1991',
+    detail: 'Technical secondary diploma with honors.',
+  },
+];
+
+const certifications = [
+  {
+    name: 'MBA Essentials (Conceptos Esenciales de MBA)',
+    issuer: 'LSE Online',
+    date: 'Feb 2025',
+    credential: 'Credential ID: 132296199',
+    url: 'https://lse.credential.getsmarter.com/b536b08f-c763-475e-84c7-6222e29b9d48',
+  },
+  {
+    name: 'EF SET English Certificate 79/100 (C2 Proficient)',
+    issuer: 'EF SET',
+    date: 'Feb 2024',
+    credential: 'Proficient (C2)',
+    url: 'https://cert.efset.org/mKeY4m',
+  },
+];
+---
+
+<BaseLayout
+  lang="en"
+  title="Ramiro García Poggi | Electronics Engineer, Linux/DevOps, Applied AI & Software Architect"
+  description="Electronics Engineer with Honors (UBA), Master's in Virtual Education (UNPA), Wind Energy Specialization (UNComa). 25+ years in Linux/DevOps, SaaS architecture (klinic.ar), Applied AI, IoT, Telecom & Higher Education. 100% Remote (AR/EU)."
+>
+  <div class="py-14 sm:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+
+      <!-- CV Header -->
+      <div class="space-y-5 border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
+            Master Curriculum Vitae (EN)
+          </span>
+          <div class="flex flex-wrap items-center gap-2 print:hidden">
+            <button
+              type="button"
+              onclick="window.print()"
+              class="inline-flex items-center px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs shadow-sm transition-colors"
+            >
+              Print / Save PDF
+            </button>
+            <a
+              href="/about"
+              class="inline-flex items-center px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-brand-500 font-mono font-semibold text-xs transition-colors"
+            >
+              Versión en Español (/about)
+            </a>
+          </div>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Ramiro García-Poggi
+        </h1>
+        <p class="text-base sm:text-lg font-semibold text-brand-700 dark:text-brand-300">
+          Electronics Engineer • Linux & DevOps Infrastructure • Applied AI & Software Architecture • University Professor
+        </p>
+
+        <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-mono text-slate-600 dark:text-slate-400">
+          <span>Viedma, Río Negro, Argentina (UTC-3)</span>
+          <span>•</span>
+          <span>100% Remote (Part-Time / Fractional / Consulting)</span>
+          <span>•</span>
+          <span>Citizenship: Argentinian / Spanish (EU)</span>
+        </div>
+
+        <div class="flex flex-wrap gap-3 text-xs font-mono pt-1">
+          <a href={siteConfig.social.email} class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brand-600">
+            ramiro.gp@gmail.com
+          </a>
+          <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brand-600">
+            linkedin.com/in/ramirogp
+          </a>
+          <a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brand-600">
+            github.com/niunmango
+          </a>
+        </div>
+      </div>
+
+      <!-- Professional Summary -->
+      <section class="space-y-3">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
+          Professional Summary
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+          Electronics Engineer with Honors (University of Buenos Aires, GPA 8.5; recognized in Spain as IT Engineer), Master's in Education in Virtual Learning Environments (UNPA), Postgraduate Specialization in Wind Energy (UNComa, completed Aug 2026 — degree pending issuance), and Diploma in Green Hydrogen (UNRN). Over 25 years of experience spanning Linux/DevOps infrastructure, backend and full-stack SaaS architecture (<code class="font-mono text-sm">klinic.ar</code>), Applied AI (local LLMs, MCP servers, agentic workflows), IoT/telemetry, enterprise telecommunications across Spain and Argentina, and university leadership in Science & Technology. Dual Argentinian/Spanish (EU) citizen available for 100% remote part-time, fractional, and hourly consulting engagements.
+        </p>
+      </section>
+
+      <!-- Core Technical Competencies -->
+      <section class="space-y-5">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-sky-500 rounded-full"></span>
+          Core Technical Competencies
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {competencies.map((comp) => (
+            <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
+              <h3 class="font-bold text-sm text-brand-700 dark:text-brand-300">{comp.area}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{comp.items}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section class="space-y-5">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-indigo-500 rounded-full"></span>
+          Featured Projects & Technical Transfer
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {featuredProjects.map((proj) => (
+            <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-2">
+              <span class="text-[11px] font-mono text-brand-600 dark:text-brand-400 font-semibold">{proj.tag}</span>
+              <h3 class="font-bold text-base text-slate-900 dark:text-white">{proj.title}</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">{proj.summary}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- Work Experience -->
+      <section class="space-y-6">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-accent-500 rounded-full"></span>
+          Professional & Academic Experience (1997 – Present)
+        </h2>
+
+        <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 space-y-7 pl-6">
+          {experiences.map((exp) => (
+            <div class="relative">
+              <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-brand-500 border-2 border-white dark:border-slate-900"></div>
+              <div class="space-y-1.5">
+                <span class="text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold">{exp.period}</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">{exp.role}</h3>
+                <p class="text-sm font-medium text-slate-600 dark:text-slate-400">{exp.company}</p>
+                <ul class="list-disc pl-4 space-y-1 text-sm text-slate-600 dark:text-slate-300 pt-1">
+                  {exp.bullets.map((b) => (
+                    <li>{b}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <!-- Prior International Telecom & Pre-Sales Experience -->
+        <div class="space-y-4 pt-4">
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+            Prior International Telecommunications, VoIP & Systems Engineering (Spain & Argentina, 1997 – 2013)
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {internationalExperience.map((item) => (
+              <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
+                <span class="text-[11px] font-mono text-brand-600 dark:text-brand-400 font-semibold">{item.period}</span>
+                <h4 class="font-bold text-sm text-slate-900 dark:text-white">{item.role}</h4>
+                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="space-y-5">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-emerald-500 rounded-full"></span>
+          Education
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          {education.map((item) => (
+            <div class="glass-card p-5 rounded-2xl space-y-1.5 border border-slate-200/80 dark:border-slate-800/80">
+              <span class="text-xs font-mono px-2.5 py-0.5 rounded bg-brand-500/10 text-brand-600 dark:text-brand-400 font-semibold">
+                {item.period}
+              </span>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">{item.degree}</h3>
+              <p class="text-xs font-medium text-slate-600 dark:text-slate-400">{item.institution}</p>
+              <p class="text-xs text-slate-600 dark:text-slate-300 pt-1 leading-relaxed">{item.detail}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- Licenses, Certifications & Languages -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="glass-card p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-4">
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Licenses & Certifications</h2>
+          <div class="space-y-4">
+            {certifications.map((cert) => (
+              <div class="space-y-1 border-b last:border-b-0 border-slate-200/60 dark:border-slate-800/60 pb-3 last:pb-0">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-sm text-slate-900 dark:text-white">{cert.name}</span>
+                  <span class="text-xs font-mono text-brand-600 dark:text-brand-400 shrink-0">{cert.date}</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">{cert.issuer} • {cert.credential}</p>
+                <a
+                  href={cert.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-block text-xs font-mono text-brand-600 dark:text-brand-400 hover:underline"
+                >
+                  Verify credential ↗
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-4">
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Languages</h2>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+            <li><strong class="text-slate-900 dark:text-white">Spanish:</strong> Native</li>
+            <li><strong class="text-slate-900 dark:text-white">English:</strong> Fluent oral & written — C2 Proficient (EF SET 79/100; 15+ years daily international work)</li>
+            <li><strong class="text-slate-900 dark:text-white">Portuguese:</strong> Fluent reading & comprehension; basic conversational</li>
+            <li><strong class="text-slate-900 dark:text-white">Italian:</strong> Basic-to-intermediate reading</li>
+            <li><strong class="text-slate-900 dark:text-white">French:</strong> Basic reading</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Bottom Contact CTA -->
+      <div class="glass-panel p-7 rounded-3xl flex flex-col sm:flex-row items-center justify-between gap-6 border-brand-500/30 print:hidden">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Available for 100% Remote Consulting & Part-Time / Fractional Roles</h3>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+            Print/save this page as A4 PDF or reach out directly via email or LinkedIn.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <button
+            type="button"
+            onclick="window.print()"
+            class="inline-flex items-center px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs shadow-md transition-colors"
+          >
+            Print / Save PDF
+          </button>
+          <a
+            href="/contact"
+            class="inline-flex items-center px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs transition-colors"
+          >
+            Contact
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</BaseLayout>

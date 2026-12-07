@@ -1,19 +1,19 @@
 ---
-title: "Infraestructura de Servidores & Containerización Libre"
-description: "Virtualización y despliegue de microservicios con Proxmox VE, Ceph, Docker y Podman en distribuidores Linux corporativos y de investigación universitaria."
-category: "Infraestructura"
-tags: ["Docker", "Podman", "Proxmox", "Ceph", "Linux", "SysAdmin"]
-stack: ["Docker", "Podman", "Proxmox VE", "Ceph", "Ubuntu/Pop!_OS", "Networking"]
+title: "Infraestructura Linux, DevOps, Redes & Cloud"
+description: "Arquitectura, administración y alta disponibilidad de servidores Linux (Ubuntu Server, Arch, Debian), contenedores Podman/Docker, proxy Caddy con TLS automático, redes corporativas, self-hosting, AWS y Google Cloud."
+category: "Infraestructura & DevOps"
+tags: ["Linux", "DevOps", "Podman", "Docker", "AWS", "Google Cloud", "TLS"]
+stack: ["Ubuntu Server / Arch / Debian", "Podman / Docker", "Caddy", "Bash / Python", "DNS / SMTP / TLS", "AWS & Google Cloud"]
 featured: false
 githubUrl: "https://github.com/niunmango"
-order: 5
+order: 4
 ---
 
-# Infraestructura Abierta & Containerización
+# Infraestructura Linux, DevOps & Alta Disponibilidad
 
-Diseño y mantenimiento de infraestructura de servidores basada en virtualización y contenedores aislados sin licencias propietarias.
+Más de 20 años diseñando, migrando y operando infraestructuras críticas para telecomunicaciones internacionales, sector público multi-sede y plataformas SaaS en la nube y self-hosted.
 
 ## Puntos Destacados
 
-* **Virtualización Híbrida:** Clústeres Proxmox VE con almacenamiento Ceph redundante.
-* **Contenedores Ligeros:** Migración de servicios de desarrollo hacia Podman en espacios de nombres no privilegiados (rootless).
+* **Contenedores y Edge Proxy:** Orquestación de servicios sobre Ubuntu Server, Arch y Debian con `Podman`, `Docker` y `Caddy` (HTTPS/TLS automático y cero tiempo de inactividad).
+* **Redes, Cloud & Gestión Multi-Sede:** Experiencia previa liderando infraestructura para más de 40 delegaciones y 500+ usuarios (IPROSS y Ministerio de Salud), servidores en AWS Cloud, soluciones en Google Cloud y redes LAN/Wi-Fi/VoIP.

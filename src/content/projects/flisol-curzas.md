@@ -1,21 +1,20 @@
 ---
-title: "Organización FLISOL en CURZAS (UNComa)"
-description: "Impulso y coordinación regional de la Festividad Latinoamericana de Instalación de Software Libre en la Comarca Viedma-Patagones. Evento educativo con talleres de Linux, soberanía digital y herramientas abiertas."
-category: "Software Libre & Comunidad"
-tags: ["FLISOL", "CURZAS", "UNComa", "Linux", "Soberanía Digital"]
-stack: ["Linux", "Ubuntu", "Python", "Open Source Tools", "EduTech"]
-featured: true
+title: "EdTech, Software Libre & Transferencia Universitaria"
+description: "Iniciativas universitarias en CURZAS (UNComa) y UNRN: FLISoL 2026 («IA para la Innovación Gubernamental» y taller «IA en tu PC»), extensión «Software Libre. MOOCs», investigación V113, tutorías y cursos Docker/Asterisk."
+category: "Educación & Comunidad"
+tags: ["FLISoL 2026", "CURZAS", "UNComa", "UNRN", "MOOCs", "Docker"]
+stack: ["Moodle", "EVEA", "Linux", "Docker (30 h)", "Asterisk (20 h)", "LLMs Open Source"]
+featured: false
 githubUrl: "https://github.com/niunmango"
-demoUrl: "https://curza.uncoma.edu.ar"
-order: 1
+order: 6
 ---
 
-# Organización y Difusión del FLISOL en el CURZAS (UNComa)
+# EdTech, Transferencia Tecnológica y Software Libre
 
-Como Director del Departamento de Ciencia y Tecnología del Centro Regional Zona Atlántica (CURZAS) de la Universidad Nacional del Comahue, impulsamos anualmente la **Festividad Latinoamericana de Instalación de Software Libre (FLISOL)** en Viedma y Carmen de Patagones.
+Articulación entre universidad pública, software libre y formación técnica continua en administración de sistemas, desarrollo web, virtualización e IA aplicada.
 
-## Objetivos del Proyecto
+## Hitos Principales
 
-* **Promoción del Software Libre:** Difundir el uso de distribuciones GNU/Linux y soluciones de código abierto en el ámbito académico, profesional y comunitario.
-* **Talleres Prácticos:** Instalación asistida de sistemas operativos abiertos, capacitación en ciberseguridad básica y herramientas pedagógicas virtuales.
-* **Soberanía Tecnológica:** Fomentar el uso de formatos abiertos y licencias libres para reducir la dependencia de software privativo en la universidad pública.
+* **FLISoL 2026 (CURZAS–UNComa):** Charla *"IA para la Innovación Gubernamental"* y taller práctico *"IA en tu PC"* enfocado en despliegue local de LLMs open-source.
+* **Investigación y Extensión:** Proyecto de Investigación V113 *"El aula virtual y sus actores en la educación universitaria"* (UNComa, 2021) y Proyecto de Extensión *"Software Libre. MOOCs"* (UNComa, 2022).
+* **Capacitación & Tutorías:** Cursos dictados de *Docker* (30 horas, UNComa, 2022) y *Telefonía y Asterisk* (20 horas, 2014); tutor académico de pasantías en Aguas Rionegrinas, IDEVI e IPROSS.

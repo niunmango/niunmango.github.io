@@ -4,17 +4,23 @@ import ThemeToggle from './ThemeToggle.astro';
 
 interface Props {
   currentPath?: string;
+  lang?: 'es' | 'en';
 }
 
-const { currentPath = '/' } = Astro.props;
+const { currentPath = '/', lang = 'es' } = Astro.props;
+const isEnglish = lang === 'en' || currentPath.startsWith('/en');
+const links = isEnglish ? siteConfig.navLinksEn : siteConfig.navLinks;
+const langSwitchHref = isEnglish ? '/about' : '/en';
+const langSwitchLabel = isEnglish ? 'ES' : 'EN';
+const langSwitchTitle = isEnglish ? 'Ver CV en Español' : 'View English CV';
 ---
 
-<header class="sticky top-0 z-50 w-full glass-panel border-b border-slate-200/80 dark:border-slate-800/80 transition-all duration-300">
+<header class="sticky top-0 z-50 w-full glass-panel border-b border-slate-200/80 dark:border-slate-800/80 transition-all duration-300 print:hidden">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-16">
       
       <!-- Brand Logo / Name -->
-      <a href="/" class="flex items-center space-x-3 group">
+      <a href={isEnglish ? '/en' : '/'} class="flex items-center space-x-3 group">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 via-sky-500 to-accent-500 p-0.5 shadow-md shadow-brand-500/20 group-hover:scale-105 transition-transform duration-300">
           <div class="w-full h-full bg-slate-900 rounded-[10px] flex items-center justify-center">
             <span class="font-mono text-sm font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-cyan-400">RGP</span>
@@ -25,14 +31,14 @@ const { currentPath = '/' } = Astro.props;
             Ramiro García Poggi
           </span>
           <span class="text-xs text-slate-500 dark:text-slate-400 font-mono hidden sm:inline-block">
-            Ing. / EdTech / Open Source
+            Eng. / Linux & DevOps / Applied AI
           </span>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
       <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
-        {siteConfig.navLinks.map((link) => {
+        {links.map((link) => {
           const isActive = currentPath === link.href || (link.href !== '/' && currentPath.startsWith(link.href));
           return (
             <a
@@ -49,8 +55,16 @@ const { currentPath = '/' } = Astro.props;
         })}
       </nav>
 
-      <!-- Right Action Items (Theme Toggle & Mobile Button) -->
+      <!-- Right Action Items (Language Toggle, Theme Toggle & Mobile Button) -->
       <div class="flex items-center space-x-2">
+        <a
+          href={langSwitchHref}
+          title={langSwitchTitle}
+          class="px-2.5 py-1.5 rounded-xl text-xs font-mono font-bold border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-brand-500 hover:text-brand-600 dark:hover:text-brand-400 transition-colors"
+        >
+          {langSwitchLabel}
+        </a>
+
         <ThemeToggle />
 
         <!-- Mobile Menu Toggle Button -->
@@ -71,7 +85,7 @@ const { currentPath = '/' } = Astro.props;
 
   <!-- Mobile Navigation Drawer -->
   <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl px-4 pt-2 pb-4 space-y-1 shadow-xl">
-    {siteConfig.navLinks.map((link) => {
+    {links.map((link) => {
       const isActive = currentPath === link.href || (link.href !== '/' && currentPath.startsWith(link.href));
       return (
         <a
@@ -86,6 +100,12 @@ const { currentPath = '/' } = Astro.props;
         </a>
       );
     })}
+    <a
+      href={langSwitchHref}
+      class="block px-4 py-2.5 rounded-xl text-base font-mono font-semibold text-brand-600 dark:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60"
+    >
+      {langSwitchTitle} ({langSwitchLabel})
+    </a>
   </div>
 </header>
 

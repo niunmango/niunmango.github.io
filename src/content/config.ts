@@ -19,11 +19,12 @@ const projectsCollection = defineCollection({
     title: z.string(),
     description: z.string(),
     category: z.enum([
-      'IA Edge & Open Source',
+      'Desarrollo & SaaS',
+      'IA Aplicada & Agentes',
       'Energías Renovables',
-      'Educación & EduTech',
-      'Software Libre & Comunidad',
-      'Infraestructura'
+      'Infraestructura & DevOps',
+      'IoT & Hardware',
+      'Educación & Comunidad',
     ]),
     tags: z.array(z.string()),
     stack: z.array(z.string()),

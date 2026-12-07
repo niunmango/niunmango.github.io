@@ -42,3 +42,39 @@
 ::-webkit-scrollbar-thumb {
   @apply bg-slate-300 dark:bg-slate-700 rounded-full hover:bg-slate-400 dark:hover:bg-slate-600;
 }
+
+/* Clean Print / PDF export rules for /about and /en CV pages */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 15mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+    font-size: 10.5pt !important;
+  }
+
+  .glass-panel,
+  .glass-card {
+    background: #ffffff !important;
+    border-color: #d1d5db !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    break-inside: avoid;
+  }
+
+  .text-gradient,
+  .text-gradient-alt {
+    background: none !important;
+    -webkit-text-fill-color: #1b365d !important;
+    color: #1b365d !important;
+  }
+
+  a {
+    color: #1f2937 !important;
+    text-decoration: none !important;
+  }
+}

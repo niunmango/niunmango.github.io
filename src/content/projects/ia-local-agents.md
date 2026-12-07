@@ -1,20 +1,19 @@
 ---
-title: "Entornos de Agentes & IA Local Isolada"
-description: "Despliegue de modelos de lenguaje (LLMs) edge locales utilizando Ollama, OpenClaw, PicoClaw y asistentes de CLI en Linux. Garantía de privacidad, cero latencia externa y aplicación educativa."
-category: "IA Edge & Open Source"
-tags: ["Ollama", "Edge IA", "OpenClaw", "PicoClaw", "Linux", "LLMs"]
-stack: ["Ollama", "Python", "Podman", "Bash", "Local LLMs", "Ubuntu/Pop!_OS"]
+title: "IA Aplicada, LLMs Locales, Servidores MCP & Agentes"
+description: "Despliegue de modelos de lenguaje locales con Ollama, llama.cpp y Open WebUI; desarrollo de servidores MCP (Model Context Protocol), orquestación agéntica con n8n, OpenCode y Antigravity (Desktop/CLI) y pipelines TTS/audio."
+category: "IA Aplicada & Agentes"
+tags: ["LLMs Locales", "MCP", "Agentes", "OpenCode", "Antigravity", "FLISoL 2026"]
+stack: ["Ollama", "llama.cpp", "Open WebUI", "MCP Servers", "n8n", "OpenCode / Antigravity"]
 featured: true
 githubUrl: "https://github.com/niunmango"
-order: 3
+order: 2
 ---
 
-# Entornos de Agentes & IA Local Isolada
+# IA Aplicada, LLMs Locales & Orquestación Agéntica
 
-Desarrollo e implementación de infraestructura privada de inteligencia artificial para entornos universitarios y de laboratorio personal, eliminando la dependencia de servidores externos privativos.
+Diseño e implementación de flujos de inteligencia artificial aplicada combinando modelos abiertos locales y entornos agénticos modernos para ingeniería de software, automatización y educación superior.
 
-## Características Principales
+## Capacidades e Implementaciones
 
-* **Despliegue Local de LLMs:** Configuración de modelos como Llama 3, DeepSeek, Qwen y Mistral con Ollama en sistemas Linux domésticos y de laboratorio.
-* **Integración CLI y Agentes:** Desarrollo de asistentes en terminal (OpenClaw, PicoClaw, scripts Python/Bash) para automatización de tareas y apoyo en correcciones académicas.
-* **Privacidad y Soberanía:** Procesamiento 100% en local sin transmisión de datos sensibles a la nube.
+* **Inferencia Local y Privacidad:** Despliegue de modelos open-weights con `Ollama`, `llama.cpp` y `Open WebUI` en infraestructura Linux propia y de laboratorio (*taller «IA en tu PC» en FLISoL 2026*).
+* **Servidores MCP y Harnesses Agénticos:** Desarrollo e integración de servidores **Model Context Protocol (MCP)**, flujos en `n8n`, harnesses `OpenCode` y `Antigravity` (Desktop y CLI), y pipelines TTS/audio con criterio de ergonomía cognitiva.

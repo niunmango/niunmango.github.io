@@ -1,20 +1,20 @@
 ---
-title: "Simulación de Microredes de Energía Renovable (SAM)"
-description: "Modelado dinámico y cálculo de eficiencia energética para microredes híbridas fotovoltaicas y eólicas aisladas en la Patagonia mediante System Advisor Model (SAM) de NREL."
+title: "Energías Renovables: Microrredes, Energía Eólica e Hidrógeno Verde"
+description: "Simulación tecno-económica y eléctrica de microrredes híbridas eólico-solares con NREL SAM, HOMER Pro y QBlade. Respaldado por Especialización en Energía Eólica (UNComa, finalizada ago 2026) y Diplomatura en Hidrógeno Verde (UNRN)."
 category: "Energías Renovables"
-tags: ["SAM", "NREL", "Microredes", "Patagonia", "Solar", "Eólica"]
-stack: ["System Advisor Model (SAM)", "Python", "Matplotlib", "Pandas", "Solar/Wind Simulation"]
+tags: ["NREL SAM", "HOMER Pro", "QBlade", "Energía Eólica", "Hidrógeno Verde", "Microrredes"]
+stack: ["NREL SAM", "HOMER Pro", "QBlade", "Python", "Simulación Híbrida", "Análisis Técnico"]
 featured: true
 githubUrl: "https://github.com/niunmango"
-order: 2
+order: 3
 ---
 
-# Simulación de Microredes de Energía Renovable con SAM (NREL)
+# Modelado de Energías Renovables, Microrredes y Energía Eólica
 
-Modelado térmico y eléctrico de sistemas híbridos de generación eólica y solar fotovoltaica para zonas rurales y aisladas de la provincia de Río Negro y Patagonia Nordeste.
+Evaluación de recurso, dimensionamiento y simulación de sistemas de generación distribuida, microrredes híbridas e instalaciones eólicas e hidrógeno verde.
 
 ## Alcance Técnico
 
-* **Parametrización Agroclimática:** Integración de series de datos eólicos y de radiación solar directa/difusa específicos de la zona atlántica patagónica.
-* **Optimización Híbrida:** Cálculo de curva de carga diaria, capacidad de almacenamiento en bancos de baterías y costo nivelado de energía (LCOE).
-* **Análisis de Sensibilidad:** Simulación de fluctuaciones de viento estacionales para garantizar la estabilidad de microredes autónomas.
+* **Simulación Multi-Herramienta:** Modelado aerodinámico, energético y financiero mediante **NREL SAM**, **HOMER Pro** y **QBlade**.
+* **Energía Eólica & Redes:** Diseño de parques eólicos, integración a red, evaluación de impacto y marcos regulatorios (Especialización en Energía Eólica, UNComa, Trabajo Final aprobado agosto 2026 — título en trámite).
+* **Hidrógeno Verde:** Producción, almacenamiento, economía y regulación (Diplomatura UNRN).

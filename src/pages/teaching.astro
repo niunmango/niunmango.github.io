@@ -1,113 +1,117 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const courses = [
+const teachingPositions = [
   {
-    title: 'Razonamiento y Resolución de Problemas',
-    institution: 'Universidad Nacional de Río Negro (UNRN)',
-    level: 'Grado / Universitario',
-    description: 'Desarrollo del pensamiento lógico, estrategias heurísticas, estructuración formal de problemas y aplicación de algoritmos para estudiantes universitarios.',
-    tags: ['Lógica', 'Heurística', 'Algoritmos', 'UNRN'],
+    title: 'Director del Depto. de Ciencia y Tecnología & Profesor Adjunto (Dedicación Exclusiva)',
+    institution: 'CURZAS — Universidad Nacional del Comahue (UNComa)',
+    period: 'Abr 2014 – Actualidad',
+    description:
+      'Dirección académica y de investigación del Departamento de Ciencia y Tecnología; dictado de asignaturas en la Tecnicatura Universitaria en Administración de Sistemas y Software Libre (TUASySL) y la Tecnicatura Universitaria en Desarrollo Web (TUDW), tutoría de proyectos y dirección de seminarios.',
+    tags: ['CURZAS / UNComa', 'Software Libre', 'Desarrollo Web', 'Dirección CyT'],
   },
   {
-    title: 'Matemática',
-    institution: 'Universidad Nacional de Río Negro (UNRN)',
-    level: 'Grado / Universitario',
-    description: 'Fundamentos de álgebra, funciones, cálculo elemental y modelado matemático aplicado a la resolución de problemas en el ámbito científico-tecnológico.',
-    tags: ['Álgebra', 'Modelado', 'Cálculo', 'UNRN'],
+    title: 'Jefe de Trabajos Prácticos (Dedicación Simple, por concurso)',
+    institution: 'Universidad Nacional de Río Negro (UNRN — Sede Atlántica)',
+    period: 'Abr 2023 – Actualidad (y Abr – Ago 2017)',
+    description:
+      'Dictado de Matemáticas (Lic. en Nutrición) y Razonamiento y Resolución de Problemas, integrando metodologías activas y entornos virtuales para favorecer el aprendizaje autorregulado.',
+    tags: ['Matemáticas', 'Razonamiento', 'Resolución de Problemas', 'UNRN'],
+  },
+  {
+    title: 'Docente por concurso — Sistemas Operativos y Arquitectura de Computadoras',
+    institution: 'CENT 40',
+    period: 'May 2018 – Feb 2019',
+    description:
+      'Enseñanza técnica superior sobre fundamentos de sistemas operativos, arquitectura de hardware y administración de entornos Linux.',
+    tags: ['Sistemas Operativos', 'Arquitectura', 'Educación Superior'],
+  },
+  {
+    title: 'Auxiliar de Trabajos Prácticos — Análisis de Circuitos',
+    institution: 'Facultad de Ingeniería, Universidad de Buenos Aires (FIUBA)',
+    period: 'May 1996 – Feb 1998',
+    description:
+      'Auxiliar docente en la asignatura Análisis de Circuitos de la carrera de Ingeniería Electrónica; experiencia temprana en talleres de Programación en C y microcomputadoras (Escuelas Técnicas ORT y Otto Krause, 1996–1997).',
+    tags: ['FIUBA', 'Análisis de Circuitos', 'Ingeniería Electrónica'],
   },
 ];
 
-const managementHighlights = [
+const researchAndExtension = [
   {
-    title: 'Dirección del Departamento de Ciencia y Tecnología',
-    institution: 'CURZAS - Universidad Nacional del Comahue',
-    description: 'Coordinación académica, supervisión de planes de estudio, vinculación con el medio socioproductivo y fortalecimiento de laboratorios universitarios.',
+    title: 'FLISoL 2026 Viedma (CURZAS–UNComa)',
+    subtitle: 'Disertante y Tallerista • Abr 2026',
+    description:
+      'Charla «IA para la Innovación Gubernamental» y taller práctico «IA en tu PC» enfocado en despliegue local de LLMs open-source con Ollama, llama.cpp y Open WebUI.',
   },
   {
-    title: 'Investigación en Entornos Virtuales de Aprendizaje',
-    institution: 'UNPA / Comarca Viedma-Patagones',
-    description: 'Análisis de plataformas educativas, diseño instruccional mediado por tecnología y estrategias para favorecer el aprendizaje autorregulado en estudiantes de la Patagonia.',
+    title: 'Proyecto de Extensión «Software Libre. MOOCs»',
+    subtitle: 'UNComa • 2022 (Resol. 496/21)',
+    description:
+      'Participación en proyecto de extensión universitaria orientado a cursos abiertos masivos en línea y herramientas educativas libres (Directoras: Prof. Cámera y Cardinale).',
   },
   {
-    title: 'Impulso al Software Libre en la Universidad Publica',
-    institution: 'FLISOL CURZAS',
-    description: 'Organización de jornadas anuales de divulgación y talleres de instalación de software libre (Linux, Python, herramientas de diseño abierto) abiertas a la comunidad educativa.',
+    title: 'Proyecto de Investigación V113',
+    subtitle: 'UNComa • 2021 (Resol. 027/21)',
+    description:
+      '«El aula virtual y sus actores en la educación universitaria» — análisis de prácticas docentes y estudiantiles en entornos virtuales (Directoras: Prof. Juana Porro y Prof. Viviana Svensson).',
+  },
+  {
+    title: 'Tutorías de Pasantías y Cursos de Extensión',
+    subtitle: 'UNComa & Municipalidad de Viedma • 2014 – 2022',
+    description:
+      'Tutor académico de pasantías en Aguas Rionegrinas (2022), IDEVI e IPROSS (2021) e IPROSS (2019). Dictado de cursos de Docker (30 h, UNComa, 2022) y Telefonía & Asterisk (20 h, Viedma, 2014).',
   },
 ];
 ---
 
-<BaseLayout title="Docencia & Gestión | Ing. Ramiro García Poggi" description="Cátedras universitarias en UNRN, dirección del Departamento de Ciencia y Tecnología en CURZAS (UNComa) e investigación en EduTech.">
+<BaseLayout
+  title="Docencia & Gestión | Ramiro García Poggi"
+  description="Más de 13 años de docencia universitaria, gestión académica en Ciencia y Tecnología, investigación en entornos virtuales (EVEA), extensión y tutorías."
+>
   <div class="py-16 sm:py-24">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
       
       <!-- Page Header -->
       <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
         <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-          Academia & Pedagogía
+          Academia, EdTech & Pedagogía
         </span>
         <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-          Docencia & Gestión
+          Docencia, Investigación & Gestión
         </h1>
         <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-          Compromiso con la universidad pública, la innovación pedagógica en entornos virtuales y la formación técnica de profesionales en la Patagonia.
+          Más de 13 años de trayectoria universitaria en educación superior, dirección del Departamento de Ciencia y Tecnología (CURZAS–UNComa), diseño instruccional y formación de profesionales técnicos.
         </p>
       </div>
 
-      <!-- Dirección Departamental & Gestión -->
-      <div class="space-y-6">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
-          Gestión Departamental & Proyectos Institucionales
-        </h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {managementHighlights.map((item) => (
-            <div class="glass-card p-6 rounded-2xl space-y-3 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between">
-              <div class="space-y-2">
-                <span class="text-xs font-mono font-semibold text-brand-600 dark:text-brand-400">
-                  {item.institution}
-                </span>
-                <h3 class="text-base font-bold text-slate-900 dark:text-white leading-snug">
-                  {item.title}
-                </h3>
-                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                  {item.description}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <!-- Cátedras Universitarias -->
+      <!-- Trayectoria Docente -->
       <div class="space-y-6">
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
           <span class="w-2 h-7 bg-sky-500 rounded-full"></span>
-          Cátedras Universitarias (UNRN)
+          Cargos Docentes y Gestión Universitaria
         </h2>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {courses.map((course) => (
-            <div class="glass-card p-7 rounded-3xl space-y-4 border border-slate-200/80 dark:border-slate-800/80">
-              <div class="flex items-center justify-between">
-                <span class="text-xs font-mono px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium">
-                  {course.level}
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {teachingPositions.map((pos) => (
+            <div class="glass-card p-6 rounded-3xl space-y-3 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between">
+              <div class="space-y-2">
+                <span class="text-xs font-mono font-semibold text-brand-600 dark:text-brand-400">
+                  {pos.period}
                 </span>
-                <span class="text-xs text-slate-500 font-mono">UNRN</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                  {pos.title}
+                </h3>
+                <p class="text-xs font-semibold text-slate-600 dark:text-slate-400">
+                  {pos.institution}
+                </p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
+                  {pos.description}
+                </p>
               </div>
 
-              <h3 class="text-xl font-bold text-slate-900 dark:text-white">
-                {course.title}
-              </h3>
-
-              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                {course.description}
-              </p>
-
-              <div class="pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap gap-2">
-                {course.tags.map((tag) => (
-                  <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-brand-500/10 text-brand-600 dark:text-brand-400">
+              <div class="pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap gap-1.5">
+                {pos.tags.map((tag) => (
+                  <span class="text-[11px] font-mono px-2.5 py-0.5 rounded-md bg-brand-500/10 text-brand-600 dark:text-brand-400">
                     #{tag}
                   </span>
                 ))}
@@ -117,13 +121,37 @@ const managementHighlights = [
         </div>
       </div>
 
+      <!-- Investigación, Extensión y Transferencia -->
+      <div class="space-y-6">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
+          Investigación, Extensión & Transferencia Tecnológica
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {researchAndExtension.map((item) => (
+            <div class="glass-card p-6 rounded-2xl space-y-2 border border-slate-200/80 dark:border-slate-800/80">
+              <span class="text-xs font-mono font-semibold text-brand-600 dark:text-brand-400">
+                {item.subtitle}
+              </span>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white leading-snug">
+                {item.title}
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                {item.description}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+
       <!-- Enfoque Pedagógico & EduTech -->
       <div class="glass-panel p-8 rounded-3xl space-y-4 border-slate-200/80 dark:border-slate-800/80">
         <h3 class="text-xl font-bold text-slate-900 dark:text-white">
-          Filosofía Pedagógica y Educación Virtual
+          Enfoque Pedagógico y Educación en Entornos Virtuales
         </h3>
         <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Como Magíster en Educación en Entornos Virtuales (UNPA), considero que la incorporación de la tecnología en el aula debe responder siempre a criterios pedagógicos claros y no a modas pasajeras. Promovemos el **aprendizaje autorregulado**, donde el estudiante toma un rol activo en la resolución de problemas reales, apoyado por herramientas de código abierto y asistentes de inteligencia artificial usados de manera crítica y transparente.
+          Como Magíster en Educación en Entornos Virtuales (UNPA), integro diseño instruccional, Moodle, gamificación en EVEA y herramientas de software libre bajo un enfoque centrado en el <strong>aprendizaje autorregulado</strong> y la resolución crítica de problemas reales de ingeniería y tecnología.
         </p>
       </div>
 
