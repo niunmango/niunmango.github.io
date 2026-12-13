@@ -20,9 +20,9 @@ export const siteConfig = {
   ],
   navLinks: [
     { name: 'Inicio', href: '/' },
-    { name: 'Docencia & Gestión', href: '/teaching' },
-    { name: 'Proyectos & Lab', href: '/projects' },
-    { name: 'CV Académico', href: '/about' },
+    { name: 'Docencia', href: '/teaching' },
+    { name: 'Proyectos', href: '/projects' },
+    { name: 'CV', href: '/about' },
     { name: 'Blog', href: '/blog' },
     { name: 'Contacto', href: '/contact' },
   ],
@@ -31,7 +31,7 @@ export const siteConfig = {
     { name: 'Teaching', href: '/teaching' },
     { name: 'Projects', href: '/projects' },
     { name: 'CV (ES)', href: '/about' },
-    { name: 'Academic CV (EN)', href: '/en' },
+    { name: 'CV', href: '/en' },
     { name: 'Contact', href: '/contact' },
   ],
 };
