@@ -12,7 +12,10 @@ const isEnglish = lang === 'en' || currentPath.startsWith('/en');
 const links = isEnglish ? siteConfig.navLinksEn : siteConfig.navLinks;
 const langSwitchHref = isEnglish ? '/about' : '/en';
 const langSwitchLabel = isEnglish ? 'ES' : 'EN';
-const langSwitchTitle = isEnglish ? 'Ver CV en Español' : 'View English CV';
+const langSwitchTitle = isEnglish ? 'Ver CV Académico en Español' : 'View Academic CV in English';
+const brandSubtitle = isEnglish
+  ? 'Electronics Eng. • Academia & Computing'
+  : 'Ing. Electrónico • Academia & Computación';
 ---
 
 <header class="sticky top-0 z-50 w-full glass-panel border-b border-slate-200/80 dark:border-slate-800/80 transition-all duration-300 print:hidden">
@@ -31,19 +34,19 @@ const langSwitchTitle = isEnglish ? 'Ver CV en Español' : 'View English CV';
             Ramiro García Poggi
           </span>
           <span class="text-xs text-slate-500 dark:text-slate-400 font-mono hidden sm:inline-block">
-            Eng. / Linux & DevOps / Applied AI
+            {brandSubtitle}
           </span>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+      <nav class="hidden md:flex items-center space-x-1 lg:space-x-1.5">
         {links.map((link) => {
           const isActive = currentPath === link.href || (link.href !== '/' && currentPath.startsWith(link.href));
           return (
             <a
               href={link.href}
-              class={`px-3.5 py-2 rounded-xl text-sm font-medium transition-all duration-200 ${
+              class={`px-3 py-2 rounded-xl text-sm font-medium transition-all duration-200 ${
                 isActive
                   ? 'bg-brand-50 dark:bg-brand-950/60 text-brand-600 dark:text-brand-400 font-semibold shadow-sm'
                   : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100/70 dark:hover:bg-slate-800/50'

@@ -4,10 +4,10 @@ description: "Co-desarrollador y Arquitecto de Software de una plataforma SaaS m
 category: "Desarrollo & SaaS"
 tags: ["SaaS", "Multi-Tenant", "Rust", "Python", "kabot", "PostgreSQL"]
 stack: ["Rust (Axum/Tokio)", "Python (Flask/Django)", "Vue.js / TypeScript", "PostgreSQL", "Meilisearch", "Podman / Caddy"]
-featured: true
+featured: false
 githubUrl: "https://github.com/niunmango"
 demoUrl: "https://klinic.ar"
-order: 1
+order: 4
 ---
 
 # klinic.ar & kabot — Arquitectura SaaS Multi-Tenant

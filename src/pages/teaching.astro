@@ -3,70 +3,95 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const teachingPositions = [
   {
-    title: 'Director del Depto. de Ciencia y Tecnología & Profesor Adjunto (Dedicación Exclusiva)',
+    title: 'Director del Departamento de Ciencia y Tecnología & Profesor Adjunto Interino (Dedicación Exclusiva)',
     institution: 'CURZAS — Universidad Nacional del Comahue (UNComa)',
-    period: 'Abr 2014 – Actualidad',
+    period: 'Mar 2014 – Actualidad | Viedma, Río Negro',
     description:
-      'Dirección académica y de investigación del Departamento de Ciencia y Tecnología; dictado de asignaturas en la Tecnicatura Universitaria en Administración de Sistemas y Software Libre (TUASySL) y la Tecnicatura Universitaria en Desarrollo Web (TUDW), tutoría de proyectos y dirección de seminarios.',
-    tags: ['CURZAS / UNComa', 'Software Libre', 'Desarrollo Web', 'Dirección CyT'],
+      'Dirección académica y de investigación del Departamento de Ciencia y Tecnología; promoción del software libre e innovación tecnológica. A cargo de asignaturas en la Tecnicatura Universitaria en Administración de Sistemas y Software Libre (TUASySL) y la Tecnicatura Universitaria en Desarrollo Web (TUDW).',
+    tags: ['CURZAS / UNComa', 'TUASySL & TUDW', 'Software Libre', 'Gestión CyT'],
   },
   {
-    title: 'Jefe de Trabajos Prácticos (Dedicación Simple, por concurso)',
+    title: 'Jefe de Trabajos Prácticos por concurso (Dedicación Simple, 10 h)',
     institution: 'Universidad Nacional de Río Negro (UNRN — Sede Atlántica)',
-    period: 'Abr 2023 – Actualidad (y Abr – Ago 2017)',
+    period: 'Abr – Ago 2017 y Mar 2023 – Actualidad | Viedma, Río Negro',
     description:
-      'Dictado de Matemáticas (Lic. en Nutrición) y Razonamiento y Resolución de Problemas, integrando metodologías activas y entornos virtuales para favorecer el aprendizaje autorregulado.',
+      'Dictado de las asignaturas «Razonamiento y Resolución de Problemas» (a cargo de Paula Suárez) y «Matemáticas» (Licenciatura en Nutrición), integrando metodologías activas y entornos virtuales para el aprendizaje autorregulado.',
     tags: ['Matemáticas', 'Razonamiento', 'Resolución de Problemas', 'UNRN'],
   },
   {
     title: 'Docente por concurso — Sistemas Operativos y Arquitectura de Computadoras',
     institution: 'CENT 40',
-    period: 'May 2018 – Feb 2019',
+    period: 'May 2018 – Feb 2019 | Viedma, Río Negro',
     description:
-      'Enseñanza técnica superior sobre fundamentos de sistemas operativos, arquitectura de hardware y administración de entornos Linux.',
-    tags: ['Sistemas Operativos', 'Arquitectura', 'Educación Superior'],
+      'Docente por concurso (1.º y 2.º cuatrimestre) a cargo de las asignaturas «Sistemas Operativos» y «Arquitectura de Computadoras».',
+    tags: ['Sistemas Operativos', 'Arquitectura de Computadoras', 'Educación Superior'],
   },
   {
     title: 'Auxiliar de Trabajos Prácticos — Análisis de Circuitos',
     institution: 'Facultad de Ingeniería, Universidad de Buenos Aires (FIUBA)',
-    period: 'May 1996 – Feb 1998',
+    period: 'May 1996 – Feb 1998 | Buenos Aires',
     description:
-      'Auxiliar docente en la asignatura Análisis de Circuitos de la carrera de Ingeniería Electrónica; experiencia temprana en talleres de Programación en C y microcomputadoras (Escuelas Técnicas ORT y Otto Krause, 1996–1997).',
+      'Auxiliar de Trabajos Prácticos (Dedicación Simple, 10 h) en la asignatura «Análisis de Circuitos» (Prof. Titular: Gabriel Venturino) de la carrera de Ingeniería Electrónica.',
     tags: ['FIUBA', 'Análisis de Circuitos', 'Ingeniería Electrónica'],
+  },
+  {
+    title: 'Maestro de Enseñanza Práctica — Telefonía, Computación y Microcomputadoras',
+    institution: 'Escuela Técnica «Otto Krause» (Buenos Aires)',
+    period: 'Mar 1996 – Feb 1997 | Buenos Aires',
+    description:
+      'Talleres de Telefonía (4.º año, especialidad Eléctrica) y Computación (5.º año, especialidad Electrónica); encargado del Laboratorio de Microcomputadoras.',
+    tags: ['Otto Krause', 'Microcomputadoras', 'Talleres Técnicos'],
+  },
+  {
+    title: 'Tutor de Proyectos Finales y Ayudante de Programación',
+    institution: 'Escuela Técnica «ORT» (Buenos Aires)',
+    period: 'Mar 1996 – Feb 1997 | Buenos Aires',
+    description:
+      'Tutor en Proyectos Finales y ayudante en la materia «Programación» (5.º año, especialidad Electrónica).',
+    tags: ['ORT', 'Programación en C', 'Tutoría'],
   },
 ];
 
 const researchAndExtension = [
   {
-    title: 'FLISoL 2026 Viedma (CURZAS–UNComa)',
-    subtitle: 'Disertante y Tallerista • Abr 2026',
+    title: 'Proyecto de Investigación V113 — «El aula virtual y sus actores en la educación universitaria»',
+    subtitle: 'UNComa • 2021 (Resol. 027/21)',
     description:
-      'Charla «IA para la Innovación Gubernamental» y taller práctico «IA en tu PC» enfocado en despliegue local de LLMs open-source con Ollama, llama.cpp y Open WebUI.',
+      'Análisis de prácticas docentes, estrategias pedagógicas e interacción de actores universitarios en entornos virtuales de aprendizaje (Directoras: Prof. Juana Porro y Prof. Viviana Svensson).',
   },
   {
     title: 'Proyecto de Extensión «Software Libre. MOOCs»',
     subtitle: 'UNComa • 2022 (Resol. 496/21)',
     description:
-      'Participación en proyecto de extensión universitaria orientado a cursos abiertos masivos en línea y herramientas educativas libres (Directoras: Prof. Cámera y Cardinale).',
+      'Iniciativa de extensión universitaria enfocada en cursos abiertos masivos en línea y adopción de herramientas educativas de código abierto (Directoras: Prof. Cámera y Prof. Cardinale).',
   },
   {
-    title: 'Proyecto de Investigación V113',
-    subtitle: 'UNComa • 2021 (Resol. 027/21)',
+    title: 'Tutorías Académicas de Pasantías Universitarias',
+    subtitle: 'UNComa • 2019, 2021 y 2022',
     description:
-      '«El aula virtual y sus actores en la educación universitaria» — análisis de prácticas docentes y estudiantiles en entornos virtuales (Directoras: Prof. Juana Porro y Prof. Viviana Svensson).',
+      'Tutor académico de pasantes de la Tecnicatura Universitaria en Administración de Sistemas y Software Libre en organismos provinciales y entes públicos (Aguas Rionegrinas en 2022; IDEVI e IPROSS en 2021; IPROSS en 2019).',
   },
   {
-    title: 'Tutorías de Pasantías y Cursos de Extensión',
-    subtitle: 'UNComa & Municipalidad de Viedma • 2014 – 2022',
+    title: 'Disertaciones, Cursos de Extensión y Conferencias',
+    subtitle: '2009 – 2026',
     description:
-      'Tutor académico de pasantías en Aguas Rionegrinas (2022), IDEVI e IPROSS (2021) e IPROSS (2019). Dictado de cursos de Docker (30 h, UNComa, 2022) y Telefonía & Asterisk (20 h, Viedma, 2014).',
+      'FLISoL 2026 Viedma (CURZAS–UNComa): disertación «IA para la Innovación Gubernamental» y taller «IA en tu PC» (LLMs locales open-source); curso «Docker» (30 h, UNComa, 2022); curso «Introducción a la telefonía, Instalación y Configuración de Asterisk» (20 h, Municipalidad de Viedma, 2014); panelista en España en Expocontact 2012, III Jornadas Telefónica, Avaya Forum 2012 y Genesys G-Force Barcelona 2009.',
   },
+];
+
+const professionalDevelopment = [
+  'Conceptos Esenciales de MBA — LSE Online (Feb 2025, Credential ID: 132296199)',
+  'EF SET English Certificate 79/100 (C2 Proficient) — EF SET (Feb 2024)',
+  'Jornadas de Seguridad Informática — OWASP Foundation (Nov 2017, 8 h)',
+  'Apropiación de herramientas tecnológicas de entornos virtuales (R040515) — Curso introductorio Maestría UNPA (Feb – Mar 2017)',
+  'Recursos Educativos Abiertos – Presentaciones (24 h) e Introducción a la Gestión del Conocimiento en Entorno Virtual (24 h) — IPAP Viedma (Sep – Oct 2016)',
+  'Jornadas sobre Educación Mediada por Tecnología Digital — CURZA–UNComa (Sep 2016, 8 h)',
 ];
 ---
 
 <BaseLayout
-  title="Docencia & Gestión | Ramiro García Poggi"
-  description="Más de 13 años de docencia universitaria, gestión académica en Ciencia y Tecnología, investigación en entornos virtuales (EVEA), extensión y tutorías."
+  title="Docencia, Investigación & Gestión | Ramiro García Poggi"
+  description="Trayectoria docente universitaria (CURZAS–UNComa, UNRN, CENT 40, FIUBA), dirección del Departamento de Ciencia y Tecnología, investigación (PI V113), extensión (MOOCs), tutorías y conferencias."
 >
   <div class="py-16 sm:py-24">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
@@ -74,13 +99,13 @@ const researchAndExtension = [
       <!-- Page Header -->
       <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
         <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-          Academia, EdTech & Pedagogía
+          Academia, Investigación & Pedagogía
         </span>
         <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
           Docencia, Investigación & Gestión
         </h1>
         <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-          Más de 13 años de trayectoria universitaria en educación superior, dirección del Departamento de Ciencia y Tecnología (CURZAS–UNComa), diseño instruccional y formación de profesionales técnicos.
+          Más de 13 años de ejercicio docente universitario y dirección departamental en Ciencia y Tecnología, integrando ciencias de la computación, matemática, entornos virtuales y cultura de software libre en la universidad pública.
         </p>
       </div>
 
@@ -125,7 +150,7 @@ const researchAndExtension = [
       <div class="space-y-6">
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
           <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
-          Investigación, Extensión & Transferencia Tecnológica
+          Investigación, Extensión, Tutorías & Disertaciones
         </h2>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -145,13 +170,26 @@ const researchAndExtension = [
         </div>
       </div>
 
+      <!-- Formación Continua y Perfeccionamiento -->
+      <div class="glass-card p-7 rounded-3xl space-y-4 border border-slate-200/80 dark:border-slate-800/80">
+        <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-6 bg-emerald-500 rounded-full"></span>
+          Certificaciones y Jornadas de Perfeccionamiento
+        </h2>
+        <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+          {professionalDevelopment.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </div>
+
       <!-- Enfoque Pedagógico & EduTech -->
       <div class="glass-panel p-8 rounded-3xl space-y-4 border-slate-200/80 dark:border-slate-800/80">
         <h3 class="text-xl font-bold text-slate-900 dark:text-white">
-          Enfoque Pedagógico y Educación en Entornos Virtuales
+          Enfoque Pedagógico y Entornos Virtuales de Aprendizaje
         </h3>
         <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Como Magíster en Educación en Entornos Virtuales (UNPA), integro diseño instruccional, Moodle, gamificación en EVEA y herramientas de software libre bajo un enfoque centrado en el <strong>aprendizaje autorregulado</strong> y la resolución crítica de problemas reales de ingeniería y tecnología.
+          Como Magíster en Educación en Entornos Virtuales (UNPA), integro diseño instruccional, plataformas abiertas (Moodle), gamificación en EVEA y modelos de lenguaje ejecutados localmente bajo un enfoque centrado en el <strong>aprendizaje autorregulado</strong>, el pensamiento formal y la resolución crítica de problemas de matemática, computación e ingeniería.
         </p>
       </div>
 

@@ -2,141 +2,18 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../site.config';
 
-const competencies = [
-  {
-    area: 'Linux SysAdmin, DevOps & Infraestructura',
-    items: 'Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, redes, self-hosting, AWS, Google Cloud, DNS, SMTP, HTTP, certificados TLS y alta disponibilidad (HA).',
-  },
-  {
-    area: 'IA Aplicada, LLMs Locales & Agentes',
-    items: 'Ollama, llama.cpp, Open WebUI, desarrollo de servidores MCP (Model Context Protocol), orquestación agéntica (n8n), harnesses OpenCode y Antigravity (Desktop y CLI), pipelines TTS/audio y ergonomía cognitiva.',
-  },
-  {
-    area: 'Desarrollo Backend & Full-Stack',
-    items: 'Rust (Axum, Tokio), Python (Flask, Django), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL, Meilisearch y arquitectura SaaS multi-tenant en producción (klinic.ar + bot kabot).',
-  },
-  {
-    area: 'IoT, Hardware & Telemetría',
-    items: 'ESP32, ESPHome, MQTT, sensores industriales y ambientales, microcontroladores, electrónica digital, prototipado e impresión 3D.',
-  },
-  {
-    area: 'Energías Renovables & Simulación',
-    items: 'NREL SAM, HOMER Pro, QBlade, microrredes, sistemas híbridos, energía eólica (aerodinámica, diseño de parques, integración a red, impacto ambiental) e hidrógeno verde (producción, almacenamiento y regulación).',
-  },
-  {
-    area: 'EdTech, Docencia & Telecomunicaciones',
-    items: 'Educación superior (13+ años en CURZAS–UNComa y UNRN), Moodle, gamificación en EVEA, diseño instruccional, VoIP, SIP, Contact Centers, arquitectura de redes y preventa técnica internacional.',
-  },
-];
-
-const currentAndRecentExperience = [
-  {
-    role: 'Co-desarrollador y Arquitecto de Software',
-    institution: 'klinic.ar (SaaS + asistente kabot)',
-    period: 'Actualidad | Remoto',
-    description:
-      'Diseño de arquitectura, desarrollo backend/full-stack e infraestructura Linux/contenedores de plataforma SaaS multi-tenant en producción, integrando su bot asistente kabot y flujos agénticos (MCP, OpenCode y Antigravity).',
-  },
-  {
-    role: 'Director del Departamento de Ciencia y Tecnología y Profesor Adjunto',
-    institution: 'CURZAS — Universidad Nacional del Comahue (UNComa)',
-    period: 'Abr 2014 – Actualidad | Viedma, Río Negro (Híbrido)',
-    description:
-      'Dirección académica y de investigación del Departamento de Ciencia y Tecnología; impulso al software libre, infraestructura IT e IA aplicada (charla «IA para la Innovación Gubernamental» y taller «IA en tu PC» en FLISoL 2026). Dictado en Tecnicatura Universitaria en Administración de Sistemas y Software Libre y Tecnicatura Universitaria en Desarrollo Web.',
-  },
-  {
-    role: 'Jefe de Trabajos Prácticos (Dedicación Simple, por concurso)',
-    institution: 'Universidad Nacional de Río Negro (UNRN, Sede Atlántica)',
-    period: 'Abr 2023 – Actualidad y Abr – Ago 2017 | Viedma, Río Negro',
-    description:
-      'Dictado de asignaturas Matemáticas (Lic. en Nutrición) y Razonamiento y Resolución de Problemas, integrando aprendizaje autorregulado y herramientas digitales.',
-  },
-  {
-    role: 'Director de Sistemas (IT Manager)',
-    institution: 'IPROSS (Instituto Provincial del Seguro de Salud)',
-    period: 'Oct 2021 – Oct 2022 | Viedma, Río Negro',
-    description:
-      'Dirección de software, comunicaciones e infraestructura IT en organismo con más de 40 delegaciones. Gestión de un equipo de 14 técnicos/ingenieros, servidores en AWS Cloud, certificados TLS, redes de voz/datos y desarrollo de aplicaciones internas.',
-  },
-  {
-    role: 'Informático / IT Support Engineer',
-    institution: 'Ministerio de Salud de Río Negro',
-    period: 'Feb 2019 – Oct 2021 | Viedma, Río Negro',
-    description:
-      'Configuración, administración y mantenimiento de infraestructura informática y de redes (switches LAN, Wi-Fi), certificados TLS y soporte a soluciones en Google Cloud.',
-  },
-  {
-    role: 'Coordinador Área de Infraestructura IT',
-    institution: 'IPROSS (inicialmente vía Tekhne S.A.)',
-    period: 'Abr 2014 – Abr 2017 | Viedma, Río Negro',
-    description:
-      'Liderazgo de un equipo de 6 técnicos; infraestructura de redes de voz/datos, certificados TLS y soporte a más de 500 usuarios en 40 delegaciones.',
-  },
-];
-
-const internationalTelecomExperience = [
-  {
-    role: 'Systems / Sales Engineer',
-    company: 'BroadSoft España',
-    period: 'May 2013 – Oct 2013 | Madrid, España',
-    detail: 'Soporte técnico comercial de plataforma VoIP carrier-grade para Telefónica Global Solutions; diseño de arquitecturas HA/Cloud y respuestas RFI/RFP/RFQ.',
-  },
-  {
-    role: 'Sales Engineer',
-    company: 'Avaya España',
-    period: 'May 2011 – Feb 2013 | Madrid, España (España y Portugal)',
-    detail: 'Preventa técnica de soluciones Contact Center (Avaya Aura / CM); demos, gestión de partners, integraciones (Genesys, Nice) y RFPs. Panelista en Expocontact 2012, Avaya Forum 2012 y III Jornadas Telefónica.',
-  },
-  {
-    role: 'Sr. Solutions Engineer',
-    company: 'Genesys Telecommunications Laboratories (Iberia)',
-    period: 'Nov 2008 – May 2011 | Madrid, España (España y Portugal)',
-    detail: 'Preventa técnica y PoCs de Contact Center y Back Office (SIP Server, URS, GVP, WFM); gestión ágil y arquitectura HA. Panelista en Genesys G-Force Barcelona 2009.',
-  },
-  {
-    role: 'Pre-Sales Engineer',
-    company: 'Agnitio',
-    period: 'Dic 2007 – Nov 2008 | Europa, Norteamérica y Sudamérica',
-    detail: 'Preventa, asistencia en diseño de producto y PoCs de biometría de voz para Contact Centers, banca y sector corporativo.',
-  },
-  {
-    role: 'Responsable de Preventa (Pre-Sales Manager)',
-    company: 'Álava Ingenieros Telecom',
-    period: 'Jun 2004 – Dic 2007 | Madrid, España',
-    detail: 'Dirección de un equipo de 6 ingenieros; soluciones de grabación de audio/vídeo y Workforce Management (Nice, Cybertech, IEX) y respuestas RFQ/RFP.',
-  },
-  {
-    role: 'Ventas y Gestión de Proyectos (Sales Manager)',
-    company: 'Lisec Software España',
-    period: 'Ago 2002 – May 2004 | Córdoba, España',
-    detail: 'Ventas, preventa, dirección de oficina e implantación de ERP/CRM y soporte técnico para España, Portugal y Latinoamérica.',
-  },
-  {
-    role: 'Pre-sales Systems Engineer',
-    company: 'Lucent Technologies de Argentina',
-    period: 'Jul 2000 – Mar 2002 | Argentina',
-    detail: 'Preventa e ingeniería de redes de voz, datos y acceso de alta velocidad (ATM, IP, xDSL, DWDM, VoIP, RADIUS).',
-  },
-  {
-    role: 'Analista de Redes',
-    company: 'Telecom Argentina (STET - France Telecom)',
-    period: 'Mar 1997 – Jun 2000 | Argentina',
-    detail: 'Dirección de Estrategia Tecnológica de Redes; redacción/evaluación de pliegos y pruebas de campo de tecnologías ADSL, IP, ISDN, VoIP y WLL.',
-  },
-];
-
 const education = [
   {
     degree: 'Especialización en Energía Eólica (Posgrado)',
     institution: 'Universidad Nacional del Comahue (UNComa)',
     period: 'Ago 2024 – Ago 2026',
-    detail: 'Cursada finalizada en diciembre de 2025; Trabajo Final aprobado en agosto de 2026 (título en trámite). Aerodinámica, diseño de parques eólicos, integración a red, impacto ambiental y regulación.',
+    detail: 'Cursada finalizada en diciembre de 2025; Trabajo Final aprobado en agosto de 2026 (título en trámite). Aerodinámica, diseño de parques eólicos, integración a red, evaluación de impacto y regulación.',
   },
   {
     degree: 'Maestría en Educación en Entornos Virtuales',
     institution: 'Universidad Nacional de la Patagonia Austral (UNPA)',
-    period: 'Mar 2017 – Sep 2025 (Finalizado)',
-    detail: 'Diseño instruccional, metodologías de e-learning, pedagogía digital e integración tecnológica en educación superior.',
+    period: 'Mar 2017 – Sep 2025 (Otorgado)',
+    detail: 'Diseño instruccional, metodologías de educación a distancia, pedagogía digital, aprendizaje autorregulado e integración tecnológica en educación superior.',
   },
   {
     degree: 'Diplomatura en Hidrógeno Verde',
@@ -147,14 +24,132 @@ const education = [
   {
     degree: 'Ingeniero Electrónico (Diploma de Honor) — Homologado en España a Ingeniero en Informática',
     institution: 'Universidad de Buenos Aires (UBA) • MEC España (2005)',
-    period: '1992 – 1999 | Promedio 8,5 / 10',
-    detail: 'Electrónica digital, microcontroladores, computación, automatización y telecomunicaciones. Homologación oficial española en agosto de 2005.',
+    period: '1992 – 2000 | Promedio 8,5 / 10',
+    detail: 'Electrónica digital, microcontroladores, computación, automatización y telecomunicaciones (título otorgado en julio de 2000; homologación española otorgada en agosto de 2005).',
   },
   {
     degree: 'Técnico Electromecánico (Graduado con Honor)',
     institution: 'Escuela Industrial Nº 2',
     period: '1986 – 1991',
     detail: 'Formación técnica secundaria con distinción.',
+  },
+];
+
+const academicExperience = [
+  {
+    role: 'Director del Departamento de Ciencia y Tecnología & Profesor Adjunto Interino (Dedicación Exclusiva)',
+    institution: 'CURZAS — Universidad Nacional del Comahue (UNComa)',
+    period: 'Mar 2014 – Actualidad | Viedma, Río Negro',
+    description:
+      'Supervisión académica y de investigación del Departamento de Ciencia y Tecnología; promoción del software libre e innovación tecnológica. Dictado de asignaturas en la Tecnicatura Universitaria en Administración de Sistemas y Software Libre y la Tecnicatura Universitaria en Desarrollo Web.',
+  },
+  {
+    role: 'Jefe de Trabajos Prácticos por concurso (Dedicación Simple, 10 h)',
+    institution: 'Universidad Nacional de Río Negro (UNRN — Sede Atlántica)',
+    period: 'Abr – Ago 2017 y Mar 2023 – Actualidad | Viedma, Río Negro',
+    description:
+      'Asignaturas «Razonamiento y Resolución de Problemas» y «Matemáticas» (Licenciatura en Nutrición).',
+  },
+  {
+    role: 'Docente por concurso — Sistemas Operativos y Arquitectura de Computadoras',
+    institution: 'CENT 40',
+    period: 'May 2018 – Feb 2019 | Viedma, Río Negro',
+    description:
+      'Dictado cuatrimestral de «Sistemas Operativos» y «Arquitectura de Computadoras».',
+  },
+  {
+    role: 'Auxiliar de Trabajos Prácticos — Análisis de Circuitos',
+    institution: 'Facultad de Ingeniería, Universidad de Buenos Aires (FIUBA)',
+    period: 'May 1996 – Feb 1998 | Buenos Aires',
+    description:
+      'Auxiliar docente en «Análisis de Circuitos» (carrera de Ingeniería Electrónica). Previamente docente de talleres de Programación en C, Telefonía, Computación y Laboratorio de Microcomputadoras en Escuelas Técnicas «ORT» y «Otto Krause» (1996–1997).',
+  },
+];
+
+const researchExtension = [
+  '2026 — Disertación «IA para la Innovación Gubernamental» y taller «IA en tu PC» (LLMs locales open-source) — FLISoL 2026 Viedma (CURZAS–UNComa).',
+  '2022 — Proyecto de Extensión «Software Libre. MOOCs» — UNComa (Resol. 496/21).',
+  '2022 — Dictado del curso de extensión «Docker» (30 horas) — UNComa; tutor académico de pasantía en Aguas Rionegrinas.',
+  '2021 — Proyecto de Investigación V113 «El aula virtual y sus actores en la educación universitaria» — UNComa (Resol. 027/21); tutorías académicas en IDEVI e IPROSS (2019 y 2021).',
+  '2014 — Dictado del curso «Introducción a la telefonía, Instalación y Configuración de Asterisk» (20 horas) — Municipalidad de Viedma.',
+  '2009 / 2012 (España) — Panelista y conferenciante en Genesys G-Force Barcelona 2009, Expocontact 2012, III Jornadas Telefónica y Avaya Forum 2012.',
+];
+
+const technicalAreas = [
+  {
+    area: 'Sistemas Linux, Virtualización & Infraestructura',
+    items: 'Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, redes, self-hosting, AWS, Google Cloud, DNS, SMTP, HTTP, TLS y alta disponibilidad.',
+  },
+  {
+    area: 'IA Aplicada, LLMs Locales & Agentes',
+    items: 'Ollama, llama.cpp, Open WebUI, Model Context Protocol (MCP), orquestación agéntica (n8n), entornos OpenCode y Antigravity (Desktop/CLI), pipelines TTS/audio y ergonomía cognitiva.',
+  },
+  {
+    area: 'Ciencias de la Computación & Ingeniería de Software',
+    items: 'Rust (Axum, Tokio), Python (Flask, Django), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL, Meilisearch y arquitectura SaaS multi-tenant (klinic.ar y asistente kabot).',
+  },
+  {
+    area: 'Modelado Energético & Energías Renovables',
+    items: 'NREL SAM, HOMER Pro, QBlade, microrredes híbridas, energía eólica (aerodinámica, diseño de parques e integración a red) e hidrógeno verde.',
+  },
+  {
+    area: 'Electrónica, IoT & Telemetría',
+    items: 'ESP32, ESPHome, MQTT, microcontroladores, electrónica digital, sensores industriales/ambientales, instrumentación y prototipado 3D.',
+  },
+  {
+    area: 'EdTech & Telecomunicaciones',
+    items: 'Moodle, diseño instruccional y gamificación en EVEA, aprendizaje autorregulado, VoIP, SIP, Contact Centers y arquitectura de redes.',
+  },
+];
+
+const engineeringExperience = [
+  {
+    role: 'Co-desarrollador y Arquitecto de Software',
+    company: 'klinic.ar (plataforma SaaS multi-tenant + asistente kabot)',
+    period: 'Actualidad',
+    detail: 'Diseño de arquitectura, desarrollo backend/full-stack e infraestructura Linux en producción junto a su bot asistente kabot.',
+  },
+  {
+    role: 'Director de Sistemas (IT Manager)',
+    company: 'IPROSS (Instituto Provincial del Seguro de Salud)',
+    period: 'Oct 2021 – Oct 2022 | Viedma, Río Negro',
+    detail: 'Gestión de un equipo de 14 técnicos/ingenieros; infraestructura IT, redes de voz/datos, AWS Cloud, TLS y aplicaciones de gestión para más de 40 delegaciones.',
+  },
+  {
+    role: 'Informático / IT Support Engineer',
+    company: 'Ministerio de Salud de Río Negro',
+    period: 'Feb 2019 – Oct 2021 | Viedma, Río Negro',
+    detail: 'Configuración, administración y mantenimiento de infraestructura de servidores y redes (switches LAN, Wi-Fi), certificados TLS y soporte en Google Cloud.',
+  },
+  {
+    role: 'Coordinador Área de Infraestructura IT',
+    company: 'IPROSS (inicialmente vía Tekhne S.A.)',
+    period: 'Abr 2014 – Abr 2017 | Viedma, Río Negro',
+    detail: 'Liderazgo de un equipo de 6 técnicos; redes de voz/datos, TLS y soporte a más de 500 usuarios en 40 delegaciones.',
+  },
+  {
+    role: 'Systems / Sales Engineer',
+    company: 'BroadSoft España',
+    period: 'May 2013 – Oct 2013 | Madrid, España',
+    detail: 'Soporte técnico de plataforma VoIP carrier-grade para Telefónica Global Solutions; diseño de arquitecturas HA/Cloud y RFI/RFP/RFQ.',
+  },
+  {
+    role: 'Sales Engineer & Sr. Solutions Engineer',
+    company: 'Avaya España (2011–2013) • Genesys Telecom Labs. Iberia (2008–2011)',
+    period: 'Nov 2008 – Feb 2013 | Madrid, España (España y Portugal)',
+    detail: 'Arquitectura, pruebas de concepto (PoCs) e integraciones de sistemas Contact Center (SIP Server, URS, GVP, WFM, Avaya Aura/CM) con gestión ágil y alta disponibilidad.',
+  },
+  {
+    role: 'Pre-Sales Engineer & Responsable de Preventa',
+    company: 'Agnitio (2007–2008) • Álava Ingenieros Telecom (2004–2007) • Lisec Software España (2002–2004)',
+    period: 'Ago 2002 – Nov 2008 | España (Europa, América)',
+    detail: 'Biometría de voz (Agnitio), dirección de equipo de 6 ingenieros en sistemas de grabación y WFM (Álava Ingenieros), e implantación CRM/ERP en Iberia y Latinoamérica (Lisec).',
+  },
+  {
+    role: 'Pre-sales Systems Engineer & Analista de Redes',
+    company: 'Lucent Technologies de Argentina (2000–2002) • Telecom Argentina STET – France Telecom (1997–2000)',
+    period: 'Mar 1997 – Mar 2002 | Argentina',
+    detail: 'Estrategia tecnológica de redes, especificaciones técnicas, pruebas de campo y redes de acceso de alta velocidad (ADSL, ATM, IP, ISDN, DWDM, VoIP, RADIUS, WLL).',
   },
 ];
 
@@ -170,14 +165,14 @@ const certifications = [
     name: 'EF SET English Certificate 79/100 (C2 Proficient)',
     issuer: 'EF SET',
     date: 'Feb 2024',
-    credential: 'Nivel C2 Proficient (comprensión, lectura y fluidez oral/escrita)',
+    credential: 'Nivel C2 Proficient',
     url: 'https://cert.efset.org/mKeY4m',
   },
 ];
 
 const languages = [
   { name: 'Español', level: 'Nativo' },
-  { name: 'Inglés', level: 'Fluido oral y escrito — C2 Proficient (EF SET 79/100; 15+ años en entornos internacionales)' },
+  { name: 'Inglés', level: 'Oral y escrito fluido — C2 Proficient (EF SET 79/100; 15+ años en entornos internacionales)' },
   { name: 'Portugués', level: 'Lectura y comprensión fluida; conversación básica' },
   { name: 'Italiano', level: 'Lectura básica / intermedia' },
   { name: 'Francés', level: 'Lectura básica' },
@@ -185,8 +180,8 @@ const languages = [
 ---
 
 <BaseLayout
-  title="CV / Trayectoria | Ramiro García Poggi"
-  description="Curriculum Vitae completo de Ramiro García Poggi: Ingeniero Electrónico (UBA), Magíster EVEA (UNPA), Esp. Energía Eólica (UNComa), Linux/DevOps, IA Aplicada y SaaS."
+  title="CV Académico y Profesional | Ramiro García Poggi"
+  description="Curriculum Vitae académico y profesional de Ramiro García Poggi: formación de posgrado y grado, docencia universitaria (CURZAS–UNComa, UNRN, FIUBA), investigación, extensión e ingeniería."
 >
   <div class="py-14 sm:py-20">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
@@ -195,7 +190,7 @@ const languages = [
       <div class="space-y-5 border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-            Master Curriculum Vitae (ES)
+            Curriculum Vitae Académico y Profesional (ES)
           </span>
           <div class="flex flex-wrap items-center gap-2 print:hidden">
             <button
@@ -209,7 +204,7 @@ const languages = [
               href="/en"
               class="inline-flex items-center px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-brand-500 font-mono font-semibold text-xs transition-colors"
             >
-              English Version (/en)
+              Academic CV (EN)
             </a>
           </div>
         </div>
@@ -218,15 +213,13 @@ const languages = [
           Ramiro García Poggi
         </h1>
         <p class="text-base sm:text-lg font-semibold text-brand-700 dark:text-brand-300">
-          Ingeniero Electrónico • Infraestructura Linux & DevOps • IA Aplicada & Desarrollo SaaS • Energías Renovables
+          Ingeniero Electrónico (Diploma de Honor, UBA) • Magíster en Educación en Entornos Virtuales (UNPA) • Profesor Universitario y Director de Ciencia y Tecnología
         </p>
 
         <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-mono text-slate-600 dark:text-slate-400">
-          <span>Viedma, Río Negro, Argentina (UTC-3)</span>
+          <span>Viedma, Río Negro, Argentina</span>
           <span>•</span>
-          <span>100 % Remoto (Part-Time / Fractional / Consultoría)</span>
-          <span>•</span>
-          <span>Ciudadanía Argentina / Española (UE)</span>
+          <span>CURZAS (UNComa) & UNRN</span>
         </div>
 
         <div class="flex flex-wrap gap-3 text-xs font-mono pt-1">
@@ -242,78 +235,22 @@ const languages = [
         </div>
       </div>
 
-      <!-- Perfil Profesional -->
+      <!-- Perfil Académico y Profesional -->
       <section class="space-y-3">
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
           <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
-          Perfil Profesional
+          Síntesis Académica y Profesional
         </h2>
         <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-          Ingeniero Electrónico con Diploma de Honor (UBA, promedio 8,5; homologado en España como Ingeniero en Informática), Magíster en Educación en Entornos Virtuales (UNPA), Especialización en Energía Eólica (UNComa, cursada finalizada en diciembre de 2025 y Trabajo Final aprobado en agosto de 2026 — título en trámite) y Diplomatura en Hidrógeno Verde (UNRN). Más de 25 años de trayectoria combinando infraestructura Linux/DevOps, arquitectura y desarrollo de software (Rust, Python, SaaS multi-tenant), IA aplicada (LLMs locales, servidores MCP, orquestación agéntica), IoT/telemetría, telecomunicaciones internacionales (España y Argentina) y dirección académica en Ciencia y Tecnología (13+ años de docencia universitaria). Disponible para roles part-time, fractional y consultoría técnica por horas 100 % remotos.
+          Ingeniero Electrónico con Diploma de Honor (UBA, promedio 8,5/10; homologado en España como Ingeniero en Informática), Magíster en Educación en Entornos Virtuales (UNPA), Especialización en Energía Eólica (UNComa, cursada finalizada en diciembre de 2025 y Trabajo Final aprobado en agosto de 2026 — título en trámite) y Diplomatura en Hidrógeno Verde (UNRN). Profesor Adjunto y Director del Departamento de Ciencia y Tecnología en CURZAS (UNComa) y Jefe de Trabajos Prácticos por concurso en UNRN, con más de 13 años de docencia universitaria y 25 años de trayectoria en computación, sistemas Linux, ingeniería de software, IA aplicada, simulación energética y telecomunicaciones internacionales.
         </p>
-      </section>
-
-      <!-- Competencias Técnicas -->
-      <section class="space-y-5">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-sky-500 rounded-full"></span>
-          Competencias Técnicas y Especialidades
-        </h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {competencies.map((comp) => (
-            <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
-              <h3 class="font-bold text-sm text-brand-700 dark:text-brand-300">{comp.area}</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{comp.items}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <!-- Experiencia Profesional y Académica -->
-      <section class="space-y-6">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-accent-500 rounded-full"></span>
-          Experiencia Profesional y Académica
-        </h2>
-
-        <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 space-y-7 pl-6">
-          {currentAndRecentExperience.map((exp) => (
-            <div class="relative">
-              <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-brand-500 border-2 border-white dark:border-slate-900"></div>
-              <div class="space-y-1">
-                <span class="text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold">{exp.period}</span>
-                <h3 class="text-lg font-bold text-slate-900 dark:text-white">{exp.role}</h3>
-                <p class="text-sm font-medium text-slate-600 dark:text-slate-400">{exp.institution}</p>
-                <p class="text-sm text-slate-600 dark:text-slate-300 pt-1 leading-relaxed">{exp.description}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <!-- Trayectoria Internacional Previa -->
-        <div class="space-y-4 pt-4">
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white">
-            Trayectoria Internacional en Telecomunicaciones, VoIP y Sistemas (España y Argentina, 1997 – 2013)
-          </h3>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {internationalTelecomExperience.map((item) => (
-              <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
-                <span class="text-[11px] font-mono text-brand-600 dark:text-brand-400 font-semibold">{item.period}</span>
-                <h4 class="font-bold text-sm text-slate-900 dark:text-white">
-                  {item.role} — <span class="text-slate-600 dark:text-slate-300 font-semibold">{item.company}</span>
-                </h4>
-                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{item.detail}</p>
-              </div>
-            ))}
-          </div>
-        </div>
       </section>
 
       <!-- Formación Académica -->
       <section class="space-y-5">
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
           <span class="w-2 h-7 bg-emerald-500 rounded-full"></span>
-          Formación Académica
+          Formación Académica (Posgrado y Grado)
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           {education.map((item) => (
@@ -329,13 +266,81 @@ const languages = [
         </div>
       </section>
 
+      <!-- Experiencia Docente, Gestión, Investigación y Extensión -->
+      <section class="space-y-6">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-accent-500 rounded-full"></span>
+          Docencia Universitaria, Investigación y Extensión
+        </h2>
+
+        <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 space-y-7 pl-6">
+          {academicExperience.map((exp) => (
+            <div class="relative">
+              <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-brand-500 border-2 border-white dark:border-slate-900"></div>
+              <div class="space-y-1">
+                <span class="text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold">{exp.period}</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">{exp.role}</h3>
+                <p class="text-sm font-medium text-slate-600 dark:text-slate-400">{exp.institution}</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 pt-1 leading-relaxed">{exp.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-3">
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">
+            Proyectos de Investigación, Extensión, Tutorías y Disertaciones
+          </h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+            {researchExtension.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <!-- Líneas Técnicas -->
+      <section class="space-y-5">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-sky-500 rounded-full"></span>
+          Líneas Técnicas y Áreas de Competencia
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {technicalAreas.map((comp) => (
+            <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
+              <h3 class="font-bold text-sm text-brand-700 dark:text-brand-300">{comp.area}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{comp.items}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- Desarrollo Tecnológico y Trayectoria en Ingeniería -->
+      <section class="space-y-5">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+          <span class="w-2 h-7 bg-indigo-500 rounded-full"></span>
+          Desarrollo Tecnológico y Experiencia en Ingeniería (1997 – Actualidad)
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {engineeringExperience.map((item) => (
+            <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
+              <span class="text-[11px] font-mono text-brand-600 dark:text-brand-400 font-semibold">{item.period}</span>
+              <h3 class="font-bold text-sm text-slate-900 dark:text-white">
+                {item.role} — <span class="text-slate-600 dark:text-slate-300 font-semibold">{item.company}</span>
+              </h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{item.detail}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <!-- Certificaciones e Idiomas -->
       <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="glass-card p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-4">
-          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Certificaciones</h2>
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Certificaciones y Perfeccionamiento</h2>
           <div class="space-y-4">
             {certifications.map((cert) => (
-              <div class="space-y-1 border-b last:border-b-0 border-slate-200/60 dark:border-slate-800/60 pb-3 last:pb-0">
+              <div class="space-y-1 border-b border-slate-200/60 dark:border-slate-800/60 pb-3">
                 <div class="flex items-center justify-between gap-2">
                   <span class="font-bold text-sm text-slate-900 dark:text-white">{cert.name}</span>
                   <span class="text-xs font-mono text-brand-600 dark:text-brand-400 shrink-0">{cert.date}</span>
@@ -351,6 +356,9 @@ const languages = [
                 </a>
               </div>
             ))}
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              Perfeccionamiento adicional en Seguridad Informática (OWASP 2017), Recursos Educativos Abiertos y Gestión del Conocimiento en Entorno Virtual (IPAP 2016) y Educación Mediada por Tecnología Digital (CURZA–UNComa 2016).
+            </p>
           </div>
         </div>
 
@@ -366,12 +374,12 @@ const languages = [
         </div>
       </section>
 
-      <!-- Versión Markdown y PDF -->
+      <!-- Versión PDF / EN -->
       <div id="cv" class="glass-panel p-7 rounded-3xl flex flex-col sm:flex-row items-center justify-between gap-6 border-brand-500/30 print:hidden">
         <div>
           <h3 class="text-lg font-bold text-slate-900 dark:text-white">Formatos de CV</h3>
           <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-            Imprimí o guardá esta página como PDF (formato A4 optimizado) o consultá la versión internacional en inglés.
+            Imprimí o guardá esta página como PDF en formato A4 o consultá la versión en inglés.
           </p>
         </div>
         <div class="flex flex-wrap gap-3 shrink-0">
@@ -386,7 +394,7 @@ const languages = [
             href="/en"
             class="inline-flex items-center px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-mono font-semibold text-xs transition-colors"
           >
-            English CV (/en)
+            Academic CV (EN)
           </a>
         </div>
       </div>

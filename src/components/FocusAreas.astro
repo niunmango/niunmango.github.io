@@ -1,70 +1,70 @@
 ---
 const focusAreas = [
   {
-    id: 'linux-devops',
-    title: 'Linux SysAdmin, DevOps & Infraestructura',
-    subtitle: 'Sistemas, Redes & Cloud',
+    id: 'teaching-vle',
+    title: 'Docencia Universitaria, EVEA & Gestión CyT',
+    subtitle: 'CURZAS (UNComa) & UNRN',
     description:
-      'Administración de Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash y Python; arquitectura de redes, DNS, SMTP, HTTP, TLS, alta disponibilidad (HA), self-hosting, AWS y Google Cloud.',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/></svg>`,
+      'Dirección del Departamento de Ciencia y Tecnología en CURZAS–UNComa; cátedras de Administración de Sistemas y Software Libre, Desarrollo Web, Matemática y Razonamiento (UNRN); investigación educativa (PI V113) y extensión (MOOCs).',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>`,
     color: 'from-brand-500 to-sky-500',
-    tags: ['Linux', 'Podman / Docker', 'Caddy / TLS', 'AWS / GCP'],
-    link: '/projects'
+    tags: ['UNComa & UNRN', 'Moodle / EVEA', 'PI V113', 'Software Libre'],
+    link: '/teaching'
   },
   {
     id: 'applied-ai',
-    title: 'IA Aplicada, LLMs Locales & Agentes',
-    subtitle: 'MCP, Orquestación & Edge IA',
+    title: 'IA Aplicada, LLMs Locales & Sistemas Agénticos',
+    subtitle: 'Soberanía Tecnológica & MCP',
     description:
-      'Despliegue de LLMs locales con Ollama, llama.cpp y Open WebUI; desarrollo de servidores MCP (Model Context Protocol), orquestación agéntica (n8n), harnesses OpenCode y Antigravity (Desktop/CLI) y pipelines TTS/audio.',
+      'Despliegue local de modelos abiertos (Ollama, llama.cpp, Open WebUI), protocolos de contexto (MCP), orquestación agéntica (n8n, OpenCode, Antigravity), ergonomía cognitiva e IA abierta aplicada a la educación superior y gestión pública.',
     icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
     color: 'from-accent-500 to-purple-600',
-    tags: ['Ollama / llama.cpp', 'MCP Servers', 'n8n', 'OpenCode / Antigravity'],
+    tags: ['Ollama / llama.cpp', 'MCP', 'Agentes & n8n', 'FLISoL 2026'],
     link: '/projects'
   },
   {
-    id: 'backend-saas',
-    title: 'Desarrollo Backend & Full-Stack',
-    subtitle: 'SaaS Multi-Tenant en Producción',
+    id: 'computing-systems',
+    title: 'Ciencias de la Computación, Linux & Software',
+    subtitle: 'Sistemas Operativos & Arquitectura',
     description:
-      'Arquitectura y desarrollo con Rust (Axum, Tokio), Python (Flask, Django), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL y Meilisearch. Co-desarrollador y arquitecto en klinic.ar y su bot asistente kabot.',
+      'Sistemas Linux (Ubuntu, Arch, Debian), virtualización y contenedores (Podman, Docker, Caddy) e ingeniería de software en Rust (Axum, Tokio), Python (Flask, Django), TypeScript, PostgreSQL y Meilisearch (klinic.ar y asistente kabot).',
     icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>`,
     color: 'from-indigo-500 to-blue-600',
-    tags: ['Rust (Axum/Tokio)', 'Python', 'PostgreSQL', 'klinic.ar & kabot'],
+    tags: ['Linux', 'Rust & Python', 'Podman / Docker', 'PostgreSQL'],
     link: '/projects'
   },
   {
-    id: 'iot-hardware',
-    title: 'IoT, Hardware & Telemetría',
-    subtitle: 'Sistemas Embebidos & Sensores',
+    id: 'modeling-renewables',
+    title: 'Modelado Matemático, Simulación & Renovables',
+    subtitle: 'Eólica, Microrredes & H2 Verde',
     description:
-      'Diseño e integración de nodos con ESP32, ESPHome y MQTT; adquisición de datos con sensores industriales y ambientales, microcontroladores, electrónica digital, prototipado rápido e impresión 3D.',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>`,
-    color: 'from-cyan-500 to-teal-600',
-    tags: ['ESP32 / ESPHome', 'MQTT', 'Sensores', 'Impresión 3D'],
-    link: '/projects'
-  },
-  {
-    id: 'renewables',
-    title: 'Energías Renovables & Simulación',
-    subtitle: 'Eólica, Híbridos & H2 Verde',
-    description:
-      'Modelado y simulación técnica con NREL SAM, HOMER Pro y QBlade; microrredes, sistemas híbridos, energía eólica (aerodinámica, diseño de parques, integración a red e impacto) e hidrógeno verde.',
+      'Simulación energética y tecno-económica con NREL SAM, HOMER Pro y QBlade; microrredes híbridas, aerodinámica e integración a red en energía eólica (Esp. UNComa) y producción/almacenamiento de hidrógeno verde (UNRN).',
     icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
     color: 'from-emerald-500 to-teal-600',
     tags: ['NREL SAM', 'HOMER Pro / QBlade', 'Energía Eólica', 'Hidrógeno Verde'],
     link: '/projects'
   },
   {
-    id: 'edtech-telecom',
-    title: 'EdTech, Docencia & Telecomunicaciones',
-    subtitle: '13+ Años Academia & VoIP/SIP',
+    id: 'embedded-iot',
+    title: 'Sistemas Embebidos, Electrónica & Telemetría',
+    subtitle: 'Base Electrónica & Hardware',
     description:
-      'Dirección académica y cátedras universitarias en CURZAS–UNComa y UNRN, Moodle, diseño instruccional y gamificación en EVEA; combinados con 15+ años en VoIP, SIP, Contact Centers y preventa técnica internacional.',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>`,
+      'Formación en Ingeniería Electrónica (UBA) aplicada a microcontroladores, electrónica digital, nodos ESP32/ESPHome con telemetría MQTT, sensores industriales y ambientales, instrumentación y prototipado 3D.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>`,
+    color: 'from-cyan-500 to-teal-600',
+    tags: ['ESP32 / ESPHome', 'MQTT', 'Electrónica Digital', 'Telemetría'],
+    link: '/projects'
+  },
+  {
+    id: 'networks-infrastructure',
+    title: 'Redes, Telecomunicaciones & Sistemas Críticos',
+    subtitle: 'Alta Disponibilidad & Sector Público',
+    description:
+      'Más de 15 años previos en ingeniería de redes, VoIP, SIP, biometría de voz y telecomunicaciones en España y Argentina (Telecom, Lucent, Genesys, Avaya, BroadSoft), junto con dirección de infraestructura IT multi-sede.',
+    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/></svg>`,
     color: 'from-amber-500 to-orange-600',
-    tags: ['Moodle / EVEA', 'UNComa & UNRN', 'VoIP / SIP', 'Pre-Sales'],
-    link: '/teaching'
+    tags: ['Redes & HA', 'VoIP / SIP', 'AWS / GCP', 'TLS & Seguridad'],
+    link: '/about'
   }
 ];
 ---
@@ -75,13 +75,13 @@ const focusAreas = [
     <!-- Section Header -->
     <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
       <h2 class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-        Competencias Técnicas & Especialidades
+        Líneas de Trabajo & Intereses
       </h2>
       <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-        Áreas de Especialización
+        Áreas Académicas y Tecnológicas
       </p>
       <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-        Perfil transversal en ingeniería electrónica, infraestructura y desarrollo de software, inteligencia artificial aplicada, energías renovables y docencia superior.
+        Intersección entre docencia universitaria, ciencias de la computación, inteligencia artificial abierta, modelado energético e ingeniería electrónica.
       </p>
     </div>
 

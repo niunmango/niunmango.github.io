@@ -6,7 +6,7 @@ tags: ["NREL SAM", "HOMER Pro", "QBlade", "Energía Eólica", "Hidrógeno Verde"
 stack: ["NREL SAM", "HOMER Pro", "QBlade", "Python", "Simulación Híbrida", "Análisis Técnico"]
 featured: true
 githubUrl: "https://github.com/niunmango"
-order: 3
+order: 2
 ---
 
 # Modelado de Energías Renovables, Microrredes y Energía Eólica

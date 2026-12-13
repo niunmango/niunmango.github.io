@@ -4,9 +4,9 @@ description: "Iniciativas universitarias en CURZAS (UNComa) y UNRN: FLISoL 2026 
 category: "Educación & Comunidad"
 tags: ["FLISoL 2026", "CURZAS", "UNComa", "UNRN", "MOOCs", "Docker"]
 stack: ["Moodle", "EVEA", "Linux", "Docker (30 h)", "Asterisk (20 h)", "LLMs Open Source"]
-featured: false
+featured: true
 githubUrl: "https://github.com/niunmango"
-order: 6
+order: 3
 ---
 
 # EdTech, Transferencia Tecnológica y Software Libre

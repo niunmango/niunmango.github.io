@@ -6,7 +6,7 @@ tags: ["LLMs Locales", "MCP", "Agentes", "OpenCode", "Antigravity", "FLISoL 2026
 stack: ["Ollama", "llama.cpp", "Open WebUI", "MCP Servers", "n8n", "OpenCode / Antigravity"]
 featured: true
 githubUrl: "https://github.com/niunmango"
-order: 2
+order: 1
 ---
 
 # IA Aplicada, LLMs Locales & Orquestación Agéntica

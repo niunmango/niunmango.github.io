@@ -6,7 +6,7 @@ tags: ["IoT", "ESP32", "ESPHome", "MQTT", "Sensores", "Impresión 3D"]
 stack: ["ESP32", "ESPHome", "MQTT", "Microcontroladores", "Electrónica Digital", "Impresión 3D"]
 featured: false
 githubUrl: "https://github.com/niunmango"
-order: 5
+order: 6
 ---
 
 # IoT, Electrónica Digital & Telemetría

@@ -1,83 +1,66 @@
 ---
-title: Resume
+title: Academic & Engineering Resume
 layout: page
 ---
 
 # Ramiro García-Poggi
 
-**Electronics Engineer | Linux & DevOps Infrastructure | Applied AI & Software Architecture | University Professor**  
-Viedma, Río Negro, Argentina (`UTC-3`) • 100% Remote (Part-Time / Fractional / Hourly Consulting) • Citizenship: Argentinian / Spanish (EU)  
+**Electronics Engineer (Diploma de Honor, UBA) | MSc in Education in Virtual Learning Environments (UNPA) | University Professor & Chair of Science and Technology**  
+Viedma, Río Negro, Argentina • CURZAS (UNComa) & UNRN  
 Email: `ramiro.gp@gmail.com` • LinkedIn: [linkedin.com/in/ramirogp](https://www.linkedin.com/in/ramirogp/) • GitHub: [github.com/niunmango](https://github.com/niunmango/) • Web: [niunmango.github.io](https://niunmango.github.io/)
 
 ---
 
-## Professional Summary
+## Academic & Engineering Profile
 
-Electronics Engineer with Honors (University of Buenos Aires, GPA 8.5; recognized in Spain as IT Engineer), Master's in Education in Virtual Learning Environments (UNPA), Postgraduate Specialization in Wind Energy (UNComa, completed Aug 2026 — degree pending issuance), and Diploma in Green Hydrogen (UNRN). Over 25 years of experience spanning Linux/DevOps infrastructure, backend and full-stack SaaS architecture (`klinic.ar`), Applied AI (local LLMs, MCP servers, agentic workflows), IoT/telemetry, enterprise telecommunications across Spain and Argentina, and university leadership in Science & Technology. Dual Argentinian/Spanish (EU) citizen available for 100% remote part-time, fractional, and hourly consulting engagements.
-
----
-
-## Core Technical Skills
-
-- **Linux SysAdmin & DevOps:** Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, Networking, DNS, SMTP, HTTP, TLS, High Availability (HA), Self-Hosting, AWS & Google Cloud.
-- **Applied AI, Local LLMs & Agents:** Ollama, `llama.cpp`, Open WebUI, Model Context Protocol (MCP) servers, agentic orchestration (`n8n`), `OpenCode` & `Antigravity` (Desktop/CLI), TTS/audio pipelines.
-- **Backend & Full-Stack Engineering:** Rust (`Axum`, `Tokio`), Python (`Flask`, `Django`), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL, Meilisearch, Multi-Tenant SaaS in production (`klinic.ar` + `kabot`).
-- **IoT, Hardware & Telemetry:** ESP32, ESPHome, MQTT, industrial & environmental sensors, microcontrollers, digital electronics, 3D printing & prototyping.
-- **Renewable Energy & Simulation:** NREL SAM, HOMER Pro, QBlade, microgrids, hybrid systems, wind energy, green hydrogen, and grid integration.
-- **EdTech, Higher Education & Telecom:** Higher education (13+ years), Moodle, gamification in VLEs, instructional design, VoIP, SIP, Contact Centers, HA network architecture, and international pre-sales.
+Electronics Engineer with Honors (University of Buenos Aires, GPA 8.5/10; officially recognized in Spain as IT Engineer), Master's in Education in Virtual Learning Environments (UNPA), Postgraduate Specialization in Wind Energy (UNComa, completed Aug 2026 — degree pending issuance), and Diploma in Green Hydrogen (UNRN). Associate Professor and Director of the Department of Science & Technology at CURZAS (UNComa) and University Lecturer at UNRN, combining 13+ years of higher-education teaching and academic research with over 25 years of engineering across Linux systems, software architecture, applied AI, energy simulation, and international telecommunications.
 
 ---
 
-## Work Experience
-
-### Co-Developer & Software Architect — `klinic.ar`
-**Present | Remote**  
-Designing architecture, backend/full-stack services, companion assistant bot `kabot`, and Linux/container infrastructure for a production multi-tenant SaaS platform.
-
-### Director of the Department of Science & Technology & University Professor — UNComa (CURZAS) / UNRN
-**March 2014 – Present | Viedma, Río Negro, Argentina (Hybrid)**  
-Leading the Department of Science & Technology at CURZAS (academic/research initiatives, open-source advocacy, and applied AI workshops including *"IA en tu PC"* at FLISoL 2026). Teaching Web Development and System Administration courses, curriculum development, and internship mentoring. Practical Applications Teacher at UNRN (Mathematics for Nutrition & Reasoning/Problem Solving, Apr 2023 – Present; position obtained by public competition).
-
-### IT Manager — IPROSS
-**October 2021 – October 2022 | Viedma, Río Negro, Argentina**  
-Managed a team of 14 technicians/engineers overseeing IT, voice/data communications, and networking infrastructure across 40+ branches. Directed AWS Cloud server deployment, architecture definition, internal software development, and TLS certificate management.
-
-### IT Support Engineer — Ministerio de Salud de Río Negro
-**February 2019 – October 2021 | Viedma, Río Negro, Argentina**  
-Configured, administered, and maintained IT and networking infrastructure (LAN switches, Wi-Fi), Google Cloud solutions, and TLS certificates.
-
-### IT Infrastructure Manager — IPROSS
-**April 2014 – April 2017 | Viedma, Río Negro, Argentina**  
-Managed a team of 6 technicians delivering voice/data infrastructure, TLS management, and IT support for 500+ users across 40 branches.
-
-### Prior International Telecommunications, VoIP & Systems Experience (Spain & Argentina, 1997 – 2013)
-- **Systems / Sales Engineer — BroadSoft** (`May 2013 – Oct 2013`, Madrid, Spain): Carrier VoIP pre-sales for Telefónica Global Solutions; Cloud/HA design and RFI/RFP/RFQ responses.
-- **Sales Engineer — Avaya** (`May 2011 – Feb 2013`, Madrid, Spain — Spain & Portugal): Contact Center pre-sales, demos, partner enablement, Avaya Aura/CM routing, Genesys/Nice integrations.
-- **Sr. Solutions Engineer — Genesys Telecommunications Labs** (`Nov 2008 – May 2011`, Madrid, Spain — Spain & Portugal): PoCs, Agile deployments, HA architectures across SIP Server, URS, GVP, and WFM.
-- **Pre-Sales Engineer — Agnitio** (`Dec 2007 – Nov 2008`, Europe, North America & Latin America): Voice Biometrics pre-sales, demos, and RFQs/RFPs.
-- **Pre-Sales Manager — Álava Ingenieros** (`Jun 2004 – Dec 2007`, Madrid, Spain): Managed a team of 6 engineers delivering Quality Monitoring, VoIP/TDM/IP video recording (Nice, Cybertech), and WFM (IEX).
-- **Sales Manager — Lisec Software Spain** (`Aug 2002 – May 2004`, Córdoba, Spain): Sales, pre-sales, and ERP/CRM deployments across Spain, Portugal, and Latin America.
-- **Systems Engineer — Lucent Technologies** (`Jun 2000 – Mar 2002`, Argentina): Pre-sales and field trials for high-speed access and telecom networks (ATM, IP, xDSL, DWDM, VoIP, RADIUS).
-- **Network Analyst — Telecom Argentina (STET - France Telecom)** (`Mar 1997 – Jun 2000`, Argentina): Corporate Network Strategies: tender specifications/evaluation and lab/field trials (ISDN, ADSL, IP, VoIP, WLL).
-
----
-
-## Education & Certifications
+## Education
 
 - **Postgraduate Specialization in Wind Energy** — Universidad Nacional del Comahue (UNComa), Aug 2024 – Aug 2026 (coursework completed Dec 2025; Final Project approved Aug 2026 — degree pending issuance).
-- **Master’s Degree in Education in Virtual Learning Environments** — Universidad Nacional de la Patagonia Austral (UNPA), 2017 – 2025.
-- **Higher National Diploma in Green Hydrogen** — Universidad Nacional de Río Negro (UNRN), 2022.
-- **Electronic Engineering (Diploma de Honor, GPA 8.5/10)** — University of Buenos Aires (UBA), 1992 – 1999. **Recognized in Spain as IT Engineering** (Ministry of Education and Science, Aug 2005).
+- **Master’s Degree in Education in Virtual Learning Environments** — Universidad Nacional de la Patagonia Austral (UNPA), Mar 2017 – Sep 2025.
+- **Higher National Diploma in Green Hydrogen** — Universidad Nacional de Río Negro (UNRN), Sep – Dec 2022.
+- **IT Engineering (Official Recognition)** — Ministry of Education and Science of Spain, Aug 2005.
+- **Electronic Engineering (Diploma de Honor, GPA 8.5/10)** — University of Buenos Aires (UBA), 1992 – 2000.
 - **Electromechanical Technician (Graduated with Honors)** — Escuela Industrial Nº 2, 1986 – 1991.
-- **MBA Essentials** — *LSE Online* (Feb 2025, Credential ID: `132296199`, [verify](https://lse.credential.getsmarter.com/b536b08f-c763-475e-84c7-6222e29b9d48)).
-- **EF SET English Certificate 79/100 (C2 Proficient)** — *EF SET* (Feb 2024, [verify](https://cert.efset.org/mKeY4m)).
 
 ---
 
-## Languages
+## Academic Leadership, Teaching & Research
 
-- **Spanish:** Native
-- **English:** Fluent oral & written — C2 Proficient (EF SET 79/100; 15+ years daily international work)
-- **Portuguese:** Fluent reading & comprehension; basic conversational
-- **Italian:** Basic-to-intermediate reading
-- **French:** Basic reading
+- **Director of the Department of Science & Technology & Associate Professor** — *CURZAS, Universidad Nacional del Comahue (UNComa)* (`Mar 2014 – Present`, Viedma): Academic and research governance; open-source advocacy and applied AI; teaching in System Administration & Free Software and Web Development degrees.
+- **Practical Applications Teacher (Appointed by Public Competition)** — *Universidad Nacional de Río Negro (UNRN — Sede Atlántica)* (`Apr – Aug 2017` & `Mar 2023 – Present`): *Reasoning and Problem Solving* and *Mathematics* (B.Sc. in Nutrition).
+- **Lecturer (Appointed by Public Competition)** — *CENT 40* (`May 2018 – Feb 2019`): *Operating Systems* and *Computer Architecture*.
+- **Teaching Assistant & Technical Lab Instructor** — *Faculty of Engineering (FIUBA)* (`May 1996 – Feb 1998`, *Circuit Analysis*) and *Otto Krause / ORT Technical Schools* (`1996 – 1997`, C Programming, Telephony, Microcomputer Labs).
+- **Research, Extension & Talks:** FLISoL 2026 (*"AI for Government Innovation"* & *"AI on Your PC"* workshop), University Extension Project *"Free Software. MOOCs"* (`2022`), Research Project V113 *"The Virtual Classroom and Its Actors in University Education"* (`2021`), *Docker* extension course (`30 h`, `2022`), *Asterisk* course (`20 h`, `2014`), internship supervision (`2019–2022`), and international panels in Spain (`2009`, `2012`).
+
+---
+
+## Technical Domains & Research Interests
+
+- **Linux Systems, Virtualization & Infrastructure:** Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, Networking, DNS, SMTP, HTTP, TLS, High Availability, Self-Hosting, AWS & Google Cloud.
+- **Applied AI, Local LLMs & Agentic Systems:** Ollama, `llama.cpp`, Open WebUI, Model Context Protocol (MCP) servers, agentic orchestration (`n8n`), `OpenCode` & `Antigravity` (Desktop/CLI), TTS/audio pipelines, cognitive ergonomics.
+- **Computer Science & Software Engineering:** Rust (`Axum`, `Tokio`), Python (`Flask`, `Django`), JavaScript/TypeScript, Vue.js, Astro, Strapi, PostgreSQL, Meilisearch, multi-tenant SaaS (`klinic.ar` + `kabot`).
+- **Energy Systems Modeling & Renewables:** NREL SAM, HOMER Pro, QBlade, hybrid microgrids, wind energy, green hydrogen.
+- **Embedded Systems, Electronics & Telemetry:** ESP32, ESPHome, MQTT, microcontrollers, digital electronics, industrial/environmental sensors, 3D printing.
+- **EdTech & Telecommunications Engineering:** Moodle, instructional design, gamification in VLEs, self-regulated learning, VoIP, SIP, Contact Centers.
+
+---
+
+## Engineering & Software Background (1997 – Present)
+
+- **Co-Developer & Software Architect — `klinic.ar` (+ `kabot`)** (`Present`): System architecture, backend/full-stack services, and containerized Linux infrastructure.
+- **IT Manager — IPROSS** (`Oct 2021 – Oct 2022`): Managed a team of 14 technicians/engineers across 40+ branches (AWS Cloud, TLS, voice/data networks, internal apps).
+- **IT Support Engineer — Ministerio de Salud de Río Negro** (`Feb 2019 – Oct 2021`): Server and network administration, TLS, and Google Cloud support.
+- **IT Infrastructure Manager — IPROSS** (`Apr 2014 – Apr 2017`): Team of 6 technicians supporting 500+ users across 40 branches.
+- **Prior Telecommunications & Systems Engineering (`1997 – 2013`, Spain & Argentina):** BroadSoft (`2013`), Avaya (`2011–2013`), Genesys Telecom Labs (`2008–2011`), Agnitio (`2007–2008`), Álava Ingenieros (`2004–2007`), Lisec Software Spain (`2002–2004`), Lucent Technologies (`2000–2002`), and Telecom Argentina (`1997–2000`).
+
+---
+
+## Certifications & Languages
+
+- **MBA Essentials** — *LSE Online* (Feb 2025, Credential ID: `132296199`, [verify](https://lse.credential.getsmarter.com/b536b08f-c763-475e-84c7-6222e29b9d48)).
+- **EF SET English Certificate 79/100 (C2 Proficient)** — *EF SET* (Feb 2024, [verify](https://cert.efset.org/mKeY4m)).
+- **Languages:** Spanish (Native) • English (Fluent oral & written — C2 Proficient, EF SET 79/100) • Portuguese (Fluent reading & comprehension; basic conversational) • Italian (Basic-to-intermediate reading) • French (Basic reading).
