@@ -3,160 +3,123 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../site.config';
 ---
 
-<BaseLayout title="Contacto | Ramiro García Poggi" description="Canales de contacto institucional, académico y técnico sobre docencia universitaria, investigación, IA abierta, computación y energías renovables.">
-  <div class="py-16 sm:py-24">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <!-- Page Header -->
-      <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
-        <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-          Intercambio Académico & Consultas
-        </span>
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+<BaseLayout title="Contacto | Ramiro García Poggi" description="Correspondencia institucional y académica sobre docencia universitaria, investigación, IA abierta, computación y energías renovables.">
+  <article class="py-12 sm:py-16">
+    <div class="paper-container space-y-10">
+
+      <!-- Document Header -->
+      <header class="space-y-3 border-b border-[#DDD8CE] dark:border-[#2E3138] pb-6">
+        <div class="font-mono text-xs uppercase tracking-widest text-[#1B365D] dark:text-[#8BB4E7]">
+          Correspondencia Institucional y Académica
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#1C1917] dark:text-[#F5F5F4]">
           Contacto
         </h1>
-        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-          Canales de contacto institucional, académico y de divulgación tecnológica en torno a docencia universitaria, ciencias de la computación, IA abierta, entornos virtuales y energías renovables.
+        <p class="text-base text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+          Canales de contacto institucional, académico y de divulgación tecnológica sobre docencia universitaria, ciencias de la computación, inteligencia artificial abierta, entornos virtuales y energías renovables.
         </p>
-      </div>
+      </header>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
-        <!-- Left: Direct Contact Cards -->
-        <div class="space-y-6">
-          <h2 class="text-xl font-bold text-slate-900 dark:text-white">
-            Canales Directos
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+
+        <!-- Left: Tabular Academic Channels -->
+        <section class="space-y-4">
+          <h2 class="paper-section-title">1. Canales Directos</h2>
+          <dl class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70 text-sm">
+            <div class="py-3 flex flex-col gap-0.5">
+              <dt class="font-mono text-[11px] uppercase tracking-wider text-[#57534E] dark:text-[#A8A29E]">Correo electrónico</dt>
+              <dd><a href={siteConfig.social.email} class="paper-link font-mono text-sm">ramiro.gp@gmail.com</a></dd>
+            </div>
+            <div class="py-3 flex flex-col gap-0.5">
+              <dt class="font-mono text-[11px] uppercase tracking-wider text-[#57534E] dark:text-[#A8A29E]">Afiliación principal</dt>
+              <dd class="text-[#1C1917] dark:text-[#E7E5E4]">CURZAS (Universidad Nacional del Comahue) &amp; UNRN — Viedma, Río Negro, Argentina</dd>
+            </div>
+            <div class="py-3 flex flex-col gap-0.5">
+              <dt class="font-mono text-[11px] uppercase tracking-wider text-[#57534E] dark:text-[#A8A29E]">LinkedIn</dt>
+              <dd><a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="paper-link font-mono text-sm">linkedin.com/in/ramirogp</a></dd>
+            </div>
+            <div class="py-3 flex flex-col gap-0.5">
+              <dt class="font-mono text-[11px] uppercase tracking-wider text-[#57534E] dark:text-[#A8A29E]">GitHub</dt>
+              <dd><a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="paper-link font-mono text-sm">github.com/niunmango</a></dd>
+            </div>
+            <div class="py-3 flex flex-col gap-0.5">
+              <dt class="font-mono text-[11px] uppercase tracking-wider text-[#57534E] dark:text-[#A8A29E]">YouTube</dt>
+              <dd><a href={siteConfig.social.youtube} target="_blank" rel="noopener noreferrer" class="paper-link text-sm">Divulgación técnica y material audiovisual</a></dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Right: Sober Manuscript Message Form -->
+        <section class="paper-box p-6 space-y-5">
+          <h2 class="font-serif text-lg font-semibold text-[#1C1917] dark:text-[#F5F5F4] border-b border-[#DDD8CE]/70 dark:border-[#2E3138]/70 pb-2">
+            2. Enviar Mensaje
           </h2>
 
-          <div class="glass-card p-6 rounded-2xl space-y-4 border border-slate-200/80 dark:border-slate-800/80">
-            <div class="flex items-center space-x-4">
-              <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center font-bold">
-                ✉️
-              </div>
-              <div>
-                <div class="text-xs font-mono text-slate-400 uppercase">Correo Electrónico</div>
-                <a href={siteConfig.social.email} class="font-bold text-slate-900 dark:text-white hover:text-brand-600 dark:hover:text-brand-400 transition-colors text-base">
-                  ramiro.gp@gmail.com
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass-card p-6 rounded-2xl space-y-4 border border-slate-200/80 dark:border-slate-800/80">
-            <div class="flex items-center space-x-4">
-              <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center font-bold">
-                💼
-              </div>
-              <div>
-                <div class="text-xs font-mono text-slate-400 uppercase">LinkedIn</div>
-                <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 dark:text-white hover:text-sky-600 dark:hover:text-sky-400 transition-colors text-base">
-                  linkedin.com/in/ramirogp
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass-card p-6 rounded-2xl space-y-4 border border-slate-200/80 dark:border-slate-800/80">
-            <div class="flex items-center space-x-4">
-              <div class="w-12 h-12 rounded-xl bg-slate-500/10 text-slate-700 dark:text-slate-300 flex items-center justify-center font-bold">
-                🐙
-              </div>
-              <div>
-                <div class="text-xs font-mono text-slate-400 uppercase">GitHub</div>
-                <a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 dark:text-white hover:text-brand-600 dark:hover:text-brand-400 transition-colors text-base">
-                  github.com/niunmango
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass-card p-6 rounded-2xl space-y-4 border border-slate-200/80 dark:border-slate-800/80">
-            <div class="flex items-center space-x-4">
-              <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-600 dark:text-red-400 flex items-center justify-center font-bold">
-                📺
-              </div>
-              <div>
-                <div class="text-xs font-mono text-slate-400 uppercase">YouTube</div>
-                <a href={siteConfig.social.youtube} target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 dark:text-white hover:text-red-600 dark:hover:text-red-400 transition-colors text-base">
-                  Canal y Divulgación Técnica
-                </a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Right: Message Form -->
-        <div class="glass-panel p-8 rounded-3xl space-y-6 border border-slate-200/80 dark:border-slate-800/80">
-          <h2 class="text-xl font-bold text-slate-900 dark:text-white">
-            Enviar un Mensaje
-          </h2>
-
-          <form action="mailto:ramiro.gp@gmail.com" method="post" enctype="text/plain" class="space-y-4">
+          <form action="mailto:ramiro.gp@gmail.com" method="post" enctype="text/plain" class="space-y-4 font-sans">
             <div>
-              <label for="name" class="block text-xs font-mono uppercase text-slate-600 dark:text-slate-400 mb-1">Nombre Completo / Institución</label>
+              <label for="name" class="block font-mono text-[11px] uppercase text-[#57534E] dark:text-[#A8A29E] mb-1">Nombre completo / Institución</label>
               <input
                 type="text"
                 id="name"
                 name="Nombre"
                 required
-                class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-sm"
+                class="w-full px-3 py-2 rounded-sm bg-[#FDFCFA] dark:bg-[#141517] border border-[#DDD8CE] dark:border-[#2E3138] text-[#1C1917] dark:text-[#E7E5E4] focus:outline-none focus:border-[#1B365D] dark:focus:border-[#8BB4E7] text-sm"
                 placeholder="Tu nombre, cátedra o institución"
               />
             </div>
 
             <div>
-              <label for="email" class="block text-xs font-mono uppercase text-slate-600 dark:text-slate-400 mb-1">Correo Electrónico</label>
+              <label for="email" class="block font-mono text-[11px] uppercase text-[#57534E] dark:text-[#A8A29E] mb-1">Correo electrónico</label>
               <input
                 type="email"
                 id="email"
                 name="Email"
                 required
-                class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-sm"
-                placeholder="tu.email@ejemplo.com"
+                class="w-full px-3 py-2 rounded-sm bg-[#FDFCFA] dark:bg-[#141517] border border-[#DDD8CE] dark:border-[#2E3138] text-[#1C1917] dark:text-[#E7E5E4] focus:outline-none focus:border-[#1B365D] dark:focus:border-[#8BB4E7] text-sm"
+                placeholder="correo@institucion.edu.ar"
               />
             </div>
 
             <div>
-              <label for="subject" class="block text-xs font-mono uppercase text-slate-600 dark:text-slate-400 mb-1">Asunto</label>
+              <label for="subject" class="block font-mono text-[11px] uppercase text-[#57534E] dark:text-[#A8A29E] mb-1">Asunto</label>
               <select
                 id="subject"
                 name="Asunto"
-                class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-sm"
+                class="w-full px-3 py-2 rounded-sm bg-[#FDFCFA] dark:bg-[#141517] border border-[#DDD8CE] dark:border-[#2E3138] text-[#1C1917] dark:text-[#E7E5E4] focus:outline-none focus:border-[#1B365D] dark:focus:border-[#8BB4E7] text-sm"
               >
                 <option value="Intercambio Académico e Investigación">Intercambio Académico e Investigación</option>
                 <option value="Gestión Departamental (CURZAS - UNComa)">Gestión Departamental (CURZAS - UNComa)</option>
                 <option value="Docencia Universitaria (UNComa / UNRN)">Docencia Universitaria (UNComa / UNRN)</option>
-                <option value="IA Aplicada, Computación & Software Libre">IA Aplicada, Computación & Software Libre</option>
-                <option value="Energías Renovables & Simulación">Energías Renovables & Simulación</option>
-                <option value="Conferencias, Talleres & Divulgación">Conferencias, Talleres & Divulgación</option>
+                <option value="IA Aplicada, Computación & Software Libre">IA Aplicada, Computación &amp; Software Libre</option>
+                <option value="Energías Renovables & Simulación">Energías Renovables &amp; Simulación</option>
+                <option value="Conferencias, Talleres & Divulgación">Conferencias, Talleres &amp; Divulgación</option>
                 <option value="Otro">Otro</option>
               </select>
             </div>
 
             <div>
-              <label for="message" class="block text-xs font-mono uppercase text-slate-600 dark:text-slate-400 mb-1">Mensaje</label>
+              <label for="message" class="block font-mono text-[11px] uppercase text-[#57534E] dark:text-[#A8A29E] mb-1">Mensaje</label>
               <textarea
                 id="message"
                 name="Mensaje"
                 rows="4"
                 required
-                class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-sm resize-none"
+                class="w-full px-3 py-2 rounded-sm bg-[#FDFCFA] dark:bg-[#141517] border border-[#DDD8CE] dark:border-[#2E3138] text-[#1C1917] dark:text-[#E7E5E4] focus:outline-none focus:border-[#1B365D] dark:focus:border-[#8BB4E7] text-sm resize-none"
                 placeholder="Escribe tu consulta o mensaje aquí..."
               ></textarea>
             </div>
 
             <button
               type="submit"
-              class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-brand-600 to-sky-600 hover:from-brand-500 hover:to-sky-500 text-white font-semibold text-sm shadow-md transition-all duration-200"
+              class="w-full py-2.5 px-4 rounded-sm bg-[#1B365D] hover:bg-[#102442] dark:bg-[#8BB4E7] dark:hover:bg-[#A6C8F0] text-white dark:text-[#141517] font-medium text-sm transition-colors"
             >
-              Enviar Consulta
+              Enviar consulta
             </button>
           </form>
-        </div>
+        </section>
 
       </div>
 
     </div>
-  </div>
+  </article>
 </BaseLayout>

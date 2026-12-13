@@ -1,143 +1,75 @@
 ---
 const focusAreas = [
   {
-    id: 'teaching-vle',
-    title: 'Docencia Universitaria, EVEA & Gestión CyT',
-    subtitle: 'CURZAS (UNComa) & UNRN',
-    description:
-      'Dirección del Departamento de Ciencia y Tecnología en CURZAS–UNComa; cátedras de Administración de Sistemas y Software Libre, Desarrollo Web, Matemática y Razonamiento (UNRN); investigación educativa (PI V113) y extensión (MOOCs).',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>`,
-    color: 'from-brand-500 to-sky-500',
-    tags: ['UNComa & UNRN', 'Moodle / EVEA', 'PI V113', 'Software Libre'],
-    link: '/teaching'
+    num: '1.1',
+    title: 'Docencia Universitaria, EVEA y Gestión en Ciencia y Tecnología',
+    detail:
+      'Dirección del Departamento de Ciencia y Tecnología (CURZAS–UNComa); cátedras en Administración de Sistemas y Software Libre, Desarrollo Web, Matemática y Razonamiento y Resolución de Problemas (UNRN); investigación educativa (PI V113) y extensión universitaria (MOOCs).',
+    terms: 'UNComa · UNRN · Moodle · EVEA · Aprendizaje autorregulado',
   },
   {
-    id: 'applied-ai',
-    title: 'IA Aplicada, LLMs Locales & Sistemas Agénticos',
-    subtitle: 'Soberanía Tecnológica & MCP',
-    description:
-      'Despliegue local de modelos abiertos (Ollama, llama.cpp, Open WebUI), protocolos de contexto (MCP), orquestación agéntica (n8n, OpenCode, Antigravity), ergonomía cognitiva e IA abierta aplicada a la educación superior y gestión pública.',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
-    color: 'from-accent-500 to-purple-600',
-    tags: ['Ollama / llama.cpp', 'MCP', 'Agentes & n8n', 'FLISoL 2026'],
-    link: '/projects'
+    num: '1.2',
+    title: 'IA Aplicada, Modelos de Lenguaje Locales y Orquestación Agéntica',
+    detail:
+      'Despliegue en infraestructura propia de modelos abiertos (Ollama, llama.cpp, Open WebUI), protocolos de contexto (MCP), flujos agénticos (n8n, OpenCode, Antigravity), ergonomía cognitiva e IA abierta aplicada a la educación superior y gestión pública (FLISoL 2026).',
+    terms: 'Ollama · llama.cpp · MCP · n8n · OpenCode · Antigravity',
   },
   {
-    id: 'computing-systems',
-    title: 'Ciencias de la Computación, Linux & Software',
-    subtitle: 'Sistemas Operativos & Arquitectura',
-    description:
-      'Sistemas Linux (Ubuntu, Arch, Debian), virtualización y contenedores (Podman, Docker, Caddy) e ingeniería de software en Rust (Axum, Tokio), Python (Flask, Django), TypeScript, PostgreSQL y Meilisearch (klinic.ar y asistente kabot).',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>`,
-    color: 'from-indigo-500 to-blue-600',
-    tags: ['Linux', 'Rust & Python', 'Podman / Docker', 'PostgreSQL'],
-    link: '/projects'
+    num: '1.3',
+    title: 'Ciencias de la Computación, Sistemas Linux e Ingeniería de Software',
+    detail:
+      'Sistemas operativos Linux (Ubuntu Server, Arch, Debian), virtualización y contenedores (Podman, Docker, Caddy), y arquitectura de software concurrente y multi-tenant con Rust (Axum, Tokio), Python (Flask, Django), TypeScript, PostgreSQL y Meilisearch (klinic.ar y asistente kabot).',
+    terms: 'Linux · Rust · Python · Podman · PostgreSQL · Meilisearch',
   },
   {
-    id: 'modeling-renewables',
-    title: 'Modelado Matemático, Simulación & Renovables',
-    subtitle: 'Eólica, Microrredes & H2 Verde',
-    description:
-      'Simulación energética y tecno-económica con NREL SAM, HOMER Pro y QBlade; microrredes híbridas, aerodinámica e integración a red en energía eólica (Esp. UNComa) y producción/almacenamiento de hidrógeno verde (UNRN).',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
-    color: 'from-emerald-500 to-teal-600',
-    tags: ['NREL SAM', 'HOMER Pro / QBlade', 'Energía Eólica', 'Hidrógeno Verde'],
-    link: '/projects'
+    num: '1.4',
+    title: 'Modelado Matemático, Simulación y Energías Renovables',
+    detail:
+      'Simulación energética, aerodinámica y tecno-económica mediante NREL SAM, HOMER Pro y QBlade; microrredes híbridas eólico-fotovoltaicas, integración a red e impacto ambiental en energía eólica (UNComa), y economía y almacenamiento del hidrógeno verde (UNRN).',
+    terms: 'NREL SAM · HOMER Pro · QBlade · Energía Eólica · Hidrógeno Verde',
   },
   {
-    id: 'embedded-iot',
-    title: 'Sistemas Embebidos, Electrónica & Telemetría',
-    subtitle: 'Base Electrónica & Hardware',
-    description:
-      'Formación en Ingeniería Electrónica (UBA) aplicada a microcontroladores, electrónica digital, nodos ESP32/ESPHome con telemetría MQTT, sensores industriales y ambientales, instrumentación y prototipado 3D.',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>`,
-    color: 'from-cyan-500 to-teal-600',
-    tags: ['ESP32 / ESPHome', 'MQTT', 'Electrónica Digital', 'Telemetría'],
-    link: '/projects'
+    num: '1.5',
+    title: 'Sistemas Embebidos, Electrónica Digital y Telemetría',
+    detail:
+      'Formación de base en Ingeniería Electrónica (UBA) aplicada a microcontroladores, electrónica digital, nodos ESP32 y ESPHome sobre MQTT, instrumentación con sensores industriales/ambientales y prototipado rápido e impresión 3D.',
+    terms: 'ESP32 · ESPHome · MQTT · Electrónica Digital · Sensores',
   },
   {
-    id: 'networks-infrastructure',
-    title: 'Redes, Telecomunicaciones & Sistemas Críticos',
-    subtitle: 'Alta Disponibilidad & Sector Público',
-    description:
-      'Más de 15 años previos en ingeniería de redes, VoIP, SIP, biometría de voz y telecomunicaciones en España y Argentina (Telecom, Lucent, Genesys, Avaya, BroadSoft), junto con dirección de infraestructura IT multi-sede.',
-    icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/></svg>`,
-    color: 'from-amber-500 to-orange-600',
-    tags: ['Redes & HA', 'VoIP / SIP', 'AWS / GCP', 'TLS & Seguridad'],
-    link: '/about'
-  }
+    num: '1.6',
+    title: 'Ingeniería de Redes, Telecomunicaciones y Alta Disponibilidad',
+    detail:
+      'Más de quince años previos en arquitectura de sistemas críticos, VoIP, SIP, biometría de voz y telecomunicaciones en España y Argentina (Telecom Argentina, Lucent, Lisec, Álava Ingenieros, Agnitio, Genesys, Avaya, BroadSoft) y dirección de infraestructura IT multi-sede.',
+    terms: 'VoIP · SIP · Alta Disponibilidad · AWS · Google Cloud · TLS',
+  },
 ];
 ---
 
-<section class="py-16 sm:py-24 bg-slate-100/60 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    
-    <!-- Section Header -->
-    <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-      <h2 class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-        Líneas de Trabajo & Intereses
-      </h2>
-      <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-        Áreas Académicas y Tecnológicas
-      </p>
-      <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-        Intersección entre docencia universitaria, ciencias de la computación, inteligencia artificial abierta, modelado energético e ingeniería electrónica.
-      </p>
-    </div>
+<section class="py-8 sm:py-10">
+  <div class="paper-container space-y-6">
+    <h2 class="paper-section-title">
+      1. Áreas de Trabajo e Intereses
+    </h2>
 
-    <!-- 6 Focus Areas Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="divide-y divide-[#DDD8CE] dark:divide-[#2E3138]">
       {focusAreas.map((area) => (
-        <div class="group relative rounded-3xl glass-card p-7 hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden">
-          <!-- Gradient Top Bar -->
-          <div class={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${area.color}`}></div>
-          
-          <div class="space-y-4">
-            <!-- Icon & Subtitle -->
-            <div class="flex items-center justify-between gap-2">
-              <div class={`w-12 h-12 rounded-2xl bg-gradient-to-br ${area.color} text-white flex items-center justify-center shadow-lg shadow-brand-500/10 group-hover:scale-110 transition-transform duration-300 shrink-0`}>
-                <Fragment set:html={area.icon} />
-              </div>
-              <span class="text-[11px] font-mono font-semibold px-2.5 py-1 rounded-full bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                {area.subtitle}
-              </span>
-            </div>
-
-            <!-- Title -->
-            <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+        <div class="py-4 first:pt-1 last:pb-1 grid grid-cols-1 sm:grid-cols-[4.5rem_1fr] gap-2 sm:gap-5 items-baseline">
+          <div class="font-mono text-xs font-medium text-[#1B365D] dark:text-[#8BB4E7]">
+            § {area.num}
+          </div>
+          <div class="space-y-1.5">
+            <h3 class="font-serif text-base sm:text-lg font-semibold text-[#1C1917] dark:text-[#F5F5F4] leading-snug">
               {area.title}
             </h3>
-
-            <!-- Description -->
-            <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
-              {area.description}
+            <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+              {area.detail}
+            </p>
+            <p class="font-mono text-[11px] text-[#57534E] dark:text-[#A8A29E]">
+              {area.terms}
             </p>
           </div>
-
-          <!-- Tags & Link -->
-          <div class="mt-6 pt-5 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
-            <div class="flex flex-wrap gap-1.5">
-              {area.tags.map((tag) => (
-                <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-400">
-                  {tag}
-                </span>
-              ))}
-            </div>
-
-            <a
-              href={area.link}
-              class="inline-flex items-center text-xs font-semibold text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-brand-300 group/link shrink-0"
-            >
-              <span>Explorar</span>
-              <svg class="w-3.5 h-3.5 ml-1 group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-          </div>
-
         </div>
       ))}
     </div>
-
   </div>
 </section>

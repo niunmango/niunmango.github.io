@@ -7,25 +7,25 @@ const posts = await getCollection('blog');
 const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
-<BaseLayout title="Blog & Reflexiones | Ing. Ramiro García Poggi" description="Artículos, ensayos y reflexiones sobre soberanía tecnológica, IA local, energías renovables y educación virtual.">
-  <div class="py-16 sm:py-24">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <!-- Page Header -->
-      <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
-        <span class="text-xs font-bold text-accent-600 dark:text-accent-400 tracking-widest uppercase font-mono">
-          Publicaciones & Divulgación
-        </span>
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-          Blog & Artículos
+<BaseLayout title="Blog & Notas | Ramiro García Poggi" description="Artículos, notas técnicas y reflexiones sobre entornos virtuales, inteligencia artificial local, simulación energética y educación superior.">
+  <article class="py-12 sm:py-16">
+    <div class="paper-container space-y-10">
+
+      <!-- Document Header -->
+      <header class="space-y-3 border-b border-[#DDD8CE] dark:border-[#2E3138] pb-6">
+        <div class="font-mono text-xs uppercase tracking-widest text-[#1B365D] dark:text-[#8BB4E7]">
+          Divulgación, Notas &amp; Ensayos
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#1C1917] dark:text-[#F5F5F4]">
+          Artículos y Notas Técnicas
         </h1>
-        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
-          Reflexiones sobre educación universitaria, inteligencia artificial libre, simulación energética y tecnología en la Patagonia.
+        <p class="text-base text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+          Reflexiones sobre educación universitaria en entornos virtuales, soberanía tecnológica mediante modelos de lenguaje locales y modelado de sistemas energéticos.
         </p>
-      </div>
+      </header>
 
       <!-- Posts List -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div>
         {sortedPosts.map((post) => (
           <BlogCard
             title={post.data.title}
@@ -39,5 +39,5 @@ const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDa
       </div>
 
     </div>
-  </div>
+  </article>
 </BaseLayout>

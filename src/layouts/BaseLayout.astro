@@ -23,7 +23,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <!DOCTYPE html>
-<html lang={lang} class="dark">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -50,18 +50,15 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={new URL(image, Astro.url)} />
 
-    <!-- Dark mode inline script to prevent flash -->
+    <!-- Academic Paper light-first theme script to prevent flash -->
     <script is:inline>
-      const theme = (() => {
-        if (typeof localStorage !== 'undefined' && localStorage.getItem('theme')) {
-          return localStorage.getItem('theme');
+      const paperTheme = (() => {
+        if (typeof localStorage !== 'undefined' && localStorage.getItem('paper-theme')) {
+          return localStorage.getItem('paper-theme');
         }
-        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-          return 'dark';
-        }
-        return 'dark';
+        return 'light';
       })();
-      if (theme === 'dark') {
+      if (paperTheme === 'dark') {
         document.documentElement.classList.add('dark');
       } else {
         document.documentElement.classList.remove('dark');
@@ -69,7 +66,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     </script>
   </head>
 
-  <body class="bg-slate-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 min-h-screen flex flex-col font-sans transition-colors duration-300">
+  <body class="font-serif bg-[#FDFCFA] text-[#1C1917] dark:bg-[#141517] dark:text-[#E7E5E4] min-h-screen flex flex-col transition-colors duration-200">
     <Navbar currentPath={Astro.url.pathname} lang={lang} />
     <main class="flex-grow">
       <slot />

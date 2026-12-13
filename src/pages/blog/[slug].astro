@@ -23,68 +23,67 @@ const formattedDate = new Intl.DateTimeFormat('es-AR', {
 }).format(post.data.pubDate);
 ---
 
-<BaseLayout title={`${post.data.title} | Ing. Ramiro García Poggi`} description={post.data.description}>
-  <article class="py-16 sm:py-24">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-      
-      <!-- Back to blog link -->
-      <a href="/blog" class="inline-flex items-center text-xs font-semibold text-brand-600 dark:text-brand-400 hover:underline">
-        <svg class="w-4 h-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        <span>Volver a todas las publicaciones</span>
+<BaseLayout title={`${post.data.title} | Ramiro García Poggi`} description={post.data.description}>
+  <article class="py-12 sm:py-16">
+    <div class="paper-container space-y-8">
+
+      <!-- Back Link -->
+      <a href="/blog" class="inline-block font-mono text-xs paper-link">
+        ← Volver a artículos y notas
       </a>
 
-      <!-- Article Header -->
-      <header class="space-y-4 border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
-        <div class="flex items-center gap-3 text-xs text-slate-500 font-mono">
-          <time datetime={post.data.pubDate.toISOString()}>
-            {formattedDate}
-          </time>
-          <span>•</span>
-          <span class="text-brand-600 dark:text-brand-400 font-semibold">
-            Ing. Ramiro García Poggi
-          </span>
+      <!-- Paper-style Article Header -->
+      <header class="space-y-4 border-b border-[#DDD8CE] dark:border-[#2E3138] pb-6">
+        <div class="flex flex-wrap items-center gap-2 font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">
+          <time datetime={post.data.pubDate.toISOString()}>{formattedDate}</time>
+          <span>·</span>
+          <span class="text-[#1B365D] dark:text-[#8BB4E7] font-medium">Ramiro García Poggi</span>
         </div>
 
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold text-[#1C1917] dark:text-[#F5F5F4] tracking-tight leading-tight">
           {post.data.title}
         </h1>
 
-        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+        <div class="paper-abstract text-sm sm:text-base text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+          <span class="font-sans text-[11px] font-semibold uppercase tracking-widest text-[#1B365D] dark:text-[#8BB4E7] block mb-1">
+            Resumen
+          </span>
           {post.data.description}
-        </p>
+        </div>
 
-        <div class="flex flex-wrap gap-2 pt-2">
-          {post.data.tags.map((tag) => (
-            <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-              #{tag}
-            </span>
-          ))}
+        <div class="font-mono text-[11px] text-[#57534E] dark:text-[#A8A29E]">
+          <span class="font-sans font-semibold text-[#1C1917] dark:text-[#E7E5E4]">Etiquetas:</span>{' '}
+          {post.data.tags.join(' · ')}
         </div>
       </header>
 
       {post.data.heroImage && (
-        <div class="rounded-3xl overflow-hidden shadow-xl aspect-video border border-slate-200/80 dark:border-slate-800/80">
-          <img src={post.data.heroImage} alt={post.data.title} class="w-full h-full object-cover" />
-        </div>
+        <figure class="border border-[#DDD8CE] dark:border-[#2E3138] rounded-sm overflow-hidden">
+          <img src={post.data.heroImage} alt={post.data.title} class="w-full h-auto object-cover" />
+        </figure>
       )}
 
-      <!-- Article Content (Tailwind Typography) -->
-      <div class="prose prose-slate dark:prose-invert prose-lg max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-brand-600 dark:prose-a:text-brand-400 prose-img:rounded-2xl">
+      <!-- Article Content (Tailwind Typography tuned for Serif Manuscript) -->
+      <div class="prose prose-stone dark:prose-invert max-w-none font-serif prose-headings:font-serif prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-[#1B365D] dark:prose-a:text-[#8BB4E7] prose-code:font-mono prose-pre:rounded-sm prose-img:rounded-sm">
         <Content />
       </div>
 
-      <!-- Author Bio Footer Box -->
-      <div class="mt-16 pt-8 border-t border-slate-200/80 dark:border-slate-800/80 glass-panel p-6 rounded-2xl flex items-center gap-4">
-        <img src={siteConfig.avatar} alt="Ramiro García Poggi" class="w-14 h-14 rounded-full object-cover shrink-0 border-2 border-brand-500" />
-        <div>
-          <h4 class="font-bold text-slate-900 dark:text-white text-base">Escrito por Ing. Ramiro García Poggi</h4>
-          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mt-0.5">
-            Director del Depto. de Ciencia y Tecnología (CURZAS - UNComa) y Docente en UNRN. Especialista en IA local, educación virtual y energías renovables.
+      <!-- Author Bio Note -->
+      <aside class="mt-12 pt-6 border-t border-[#DDD8CE] dark:border-[#2E3138] flex items-center gap-4">
+        <img
+          src={siteConfig.avatar}
+          alt="Ramiro García Poggi"
+          class="w-12 h-12 rounded-sm object-cover shrink-0 border border-[#DDD8CE] dark:border-[#2E3138]"
+        />
+        <div class="space-y-0.5">
+          <h4 class="font-serif font-semibold text-[#1C1917] dark:text-[#F5F5F4] text-sm">
+            Ramiro García Poggi
+          </h4>
+          <p class="text-xs text-[#57534E] dark:text-[#A8A29E] leading-relaxed">
+            Director del Depto. de Ciencia y Tecnología y Profesor Adjunto en CURZAS (UNComa); docente en UNRN. Ingeniero Electrónico (UBA) y Magíster en Educación en Entornos Virtuales (UNPA).
           </p>
         </div>
-      </div>
+      </aside>
 
     </div>
   </article>

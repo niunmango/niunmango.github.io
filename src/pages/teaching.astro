@@ -3,196 +3,208 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const teachingPositions = [
   {
+    period: 'Mar 2014 – Act.',
     title: 'Director del Departamento de Ciencia y Tecnología & Profesor Adjunto Interino (Dedicación Exclusiva)',
-    institution: 'CURZAS — Universidad Nacional del Comahue (UNComa)',
-    period: 'Mar 2014 – Actualidad | Viedma, Río Negro',
+    institution: 'CURZAS — Universidad Nacional del Comahue (UNComa) · Viedma, Río Negro',
     description:
       'Dirección académica y de investigación del Departamento de Ciencia y Tecnología; promoción del software libre e innovación tecnológica. A cargo de asignaturas en la Tecnicatura Universitaria en Administración de Sistemas y Software Libre (TUASySL) y la Tecnicatura Universitaria en Desarrollo Web (TUDW).',
-    tags: ['CURZAS / UNComa', 'TUASySL & TUDW', 'Software Libre', 'Gestión CyT'],
   },
   {
+    period: 'Abr – Ago 2017\nMar 2023 – Act.',
     title: 'Jefe de Trabajos Prácticos por concurso (Dedicación Simple, 10 h)',
-    institution: 'Universidad Nacional de Río Negro (UNRN — Sede Atlántica)',
-    period: 'Abr – Ago 2017 y Mar 2023 – Actualidad | Viedma, Río Negro',
+    institution: 'Universidad Nacional de Río Negro (UNRN — Sede Atlántica) · Viedma, Río Negro',
     description:
       'Dictado de las asignaturas «Razonamiento y Resolución de Problemas» (a cargo de Paula Suárez) y «Matemáticas» (Licenciatura en Nutrición), integrando metodologías activas y entornos virtuales para el aprendizaje autorregulado.',
-    tags: ['Matemáticas', 'Razonamiento', 'Resolución de Problemas', 'UNRN'],
   },
   {
-    title: 'Docente por concurso — Sistemas Operativos y Arquitectura de Computadoras',
-    institution: 'CENT 40',
-    period: 'May 2018 – Feb 2019 | Viedma, Río Negro',
+    period: 'May 2018 – Feb 2019',
+    title: 'Docente por concurso (1.º y 2.º cuatrimestre)',
+    institution: 'CENT 40 · Viedma, Río Negro',
     description:
-      'Docente por concurso (1.º y 2.º cuatrimestre) a cargo de las asignaturas «Sistemas Operativos» y «Arquitectura de Computadoras».',
-    tags: ['Sistemas Operativos', 'Arquitectura de Computadoras', 'Educación Superior'],
+      'A cargo de las asignaturas «Sistemas Operativos» y «Arquitectura de Computadoras».',
   },
   {
-    title: 'Auxiliar de Trabajos Prácticos — Análisis de Circuitos',
-    institution: 'Facultad de Ingeniería, Universidad de Buenos Aires (FIUBA)',
-    period: 'May 1996 – Feb 1998 | Buenos Aires',
+    period: 'May 1996 – Feb 1998',
+    title: 'Auxiliar de Trabajos Prácticos (Dedicación Simple, 10 h)',
+    institution: 'Facultad de Ingeniería, Universidad de Buenos Aires (FIUBA) · Buenos Aires',
     description:
-      'Auxiliar de Trabajos Prácticos (Dedicación Simple, 10 h) en la asignatura «Análisis de Circuitos» (Prof. Titular: Gabriel Venturino) de la carrera de Ingeniería Electrónica.',
-    tags: ['FIUBA', 'Análisis de Circuitos', 'Ingeniería Electrónica'],
+      'Asignatura «Análisis de Circuitos» (Prof. Titular: Gabriel Venturino), carrera de Ingeniería Electrónica.',
   },
   {
-    title: 'Maestro de Enseñanza Práctica — Telefonía, Computación y Microcomputadoras',
-    institution: 'Escuela Técnica «Otto Krause» (Buenos Aires)',
-    period: 'Mar 1996 – Feb 1997 | Buenos Aires',
+    period: 'Mar 1996 – Feb 1997',
+    title: 'Maestro de Enseñanza Práctica (Dedicación Parcial, 20 h)',
+    institution: 'Escuela Técnica «Otto Krause» · Buenos Aires',
     description:
       'Talleres de Telefonía (4.º año, especialidad Eléctrica) y Computación (5.º año, especialidad Electrónica); encargado del Laboratorio de Microcomputadoras.',
-    tags: ['Otto Krause', 'Microcomputadoras', 'Talleres Técnicos'],
   },
   {
-    title: 'Tutor de Proyectos Finales y Ayudante de Programación',
-    institution: 'Escuela Técnica «ORT» (Buenos Aires)',
-    period: 'Mar 1996 – Feb 1997 | Buenos Aires',
+    period: 'Mar 1996 – Feb 1997',
+    title: 'Tutor y Ayudante (Dedicación Parcial, 20 h)',
+    institution: 'Escuela Técnica «ORT» · Buenos Aires',
     description:
       'Tutor en Proyectos Finales y ayudante en la materia «Programación» (5.º año, especialidad Electrónica).',
-    tags: ['ORT', 'Programación en C', 'Tutoría'],
   },
 ];
 
 const researchAndExtension = [
   {
-    title: 'Proyecto de Investigación V113 — «El aula virtual y sus actores en la educación universitaria»',
-    subtitle: 'UNComa • 2021 (Resol. 027/21)',
-    description:
+    period: '2022',
+    ref: 'Resol. 496/21',
+    title: 'Proyecto de Extensión «Software Libre. MOOCs» — UNComa',
+    detail:
+      'Iniciativa de extensión universitaria orientada a cursos abiertos masivos en línea y herramientas educativas libres (Directoras: Prof. Cámera y Prof. Cardinale).',
+  },
+  {
+    period: '2021',
+    ref: 'Resol. 027/21',
+    title: 'Proyecto de Investigación V113 «El aula virtual y sus actores en la educación universitaria» — UNComa',
+    detail:
       'Análisis de prácticas docentes, estrategias pedagógicas e interacción de actores universitarios en entornos virtuales de aprendizaje (Directoras: Prof. Juana Porro y Prof. Viviana Svensson).',
   },
+];
+
+const mentoringAndTalks = [
   {
-    title: 'Proyecto de Extensión «Software Libre. MOOCs»',
-    subtitle: 'UNComa • 2022 (Resol. 496/21)',
-    description:
-      'Iniciativa de extensión universitaria enfocada en cursos abiertos masivos en línea y adopción de herramientas educativas de código abierto (Directoras: Prof. Cámera y Prof. Cardinale).',
+    period: '2026',
+    detail: 'Disertación «IA para la Innovación Gubernamental» y taller «IA en tu PC» (despliegue local de LLMs open-source) — FLISoL 2026 Viedma (CURZAS–UNComa).',
   },
   {
-    title: 'Tutorías Académicas de Pasantías Universitarias',
-    subtitle: 'UNComa • 2019, 2021 y 2022',
-    description:
-      'Tutor académico de pasantes de la Tecnicatura Universitaria en Administración de Sistemas y Software Libre en organismos provinciales y entes públicos (Aguas Rionegrinas en 2022; IDEVI e IPROSS en 2021; IPROSS en 2019).',
+    period: '2022',
+    detail: 'Dictado del curso de extensión «Docker» (30 horas) — Universidad Nacional del Comahue.',
   },
   {
-    title: 'Disertaciones, Cursos de Extensión y Conferencias',
-    subtitle: '2009 – 2026',
-    description:
-      'FLISoL 2026 Viedma (CURZAS–UNComa): disertación «IA para la Innovación Gubernamental» y taller «IA en tu PC» (LLMs locales open-source); curso «Docker» (30 h, UNComa, 2022); curso «Introducción a la telefonía, Instalación y Configuración de Asterisk» (20 h, Municipalidad de Viedma, 2014); panelista en España en Expocontact 2012, III Jornadas Telefónica, Avaya Forum 2012 y Genesys G-Force Barcelona 2009.',
+    period: '2019, 2021, 2022',
+    detail: 'Tutor académico de pasantías de la Tecnicatura Universitaria en Administración de Sistemas y Software Libre (UNComa) en organismos provinciales y entes públicos (Aguas Rionegrinas, IDEVI e IPROSS).',
+  },
+  {
+    period: '2014',
+    detail: 'Dictado del curso «Introducción a la telefonía, Instalación y Configuración de Asterisk» (20 horas) — Municipalidad de Viedma.',
+  },
+  {
+    period: '2009 / 2012',
+    detail: 'Panelista y conferenciante en España: Genesys G-Force Barcelona 2009, Expocontact 2012 (Grupo Konecta), III Jornadas de Tendencias en el Contact Center (Telefónica de España) y Avaya Forum 2012.',
   },
 ];
 
 const professionalDevelopment = [
-  'Conceptos Esenciales de MBA — LSE Online (Feb 2025, Credential ID: 132296199)',
-  'EF SET English Certificate 79/100 (C2 Proficient) — EF SET (Feb 2024)',
-  'Jornadas de Seguridad Informática — OWASP Foundation (Nov 2017, 8 h)',
-  'Apropiación de herramientas tecnológicas de entornos virtuales (R040515) — Curso introductorio Maestría UNPA (Feb – Mar 2017)',
-  'Recursos Educativos Abiertos – Presentaciones (24 h) e Introducción a la Gestión del Conocimiento en Entorno Virtual (24 h) — IPAP Viedma (Sep – Oct 2016)',
-  'Jornadas sobre Educación Mediada por Tecnología Digital — CURZA–UNComa (Sep 2016, 8 h)',
+  { period: 'Feb 2025', item: 'Conceptos Esenciales de MBA — LSE Online (Credential ID: 132296199).' },
+  { period: 'Feb 2024', item: 'EF SET English Certificate 79/100 (C2 Proficient) — EF SET.' },
+  { period: 'Nov 2017', item: 'Jornadas de Seguridad Informática — OWASP Foundation (8 horas).' },
+  { period: 'Feb – Mar 2017', item: 'Apropiación de herramientas tecnológicas de entornos virtuales (R040515) — Curso introductorio Maestría UNPA.' },
+  { period: 'Sep – Oct 2016', item: 'Cursos IPAP (Viedma): Recursos Educativos Abiertos – Presentaciones (24 h) e Introducción a la Gestión del Conocimiento en Entorno Virtual (24 h).' },
+  { period: 'Sep 2016', item: 'Jornadas sobre Educación Mediada por Tecnología Digital — CURZA–UNComa (8 horas).' },
 ];
 ---
 
 <BaseLayout
   title="Docencia, Investigación & Gestión | Ramiro García Poggi"
-  description="Trayectoria docente universitaria (CURZAS–UNComa, UNRN, CENT 40, FIUBA), dirección del Departamento de Ciencia y Tecnología, investigación (PI V113), extensión (MOOCs), tutorías y conferencias."
+  description="Trayectoria docente universitaria (CURZAS–UNComa, UNRN, CENT 40, FIUBA), dirección del Departamento de Ciencia y Tecnología, investigación (PI V113), extensión (MOOCs), tutorías y disertaciones."
 >
-  <div class="py-16 sm:py-24">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-      
-      <!-- Page Header -->
-      <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
-        <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-          Academia, Investigación & Pedagogía
-        </span>
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-          Docencia, Investigación & Gestión
+  <article class="py-12 sm:py-16">
+    <div class="paper-container space-y-12">
+
+      <!-- Document Header -->
+      <header class="space-y-3 border-b border-[#DDD8CE] dark:border-[#2E3138] pb-6">
+        <div class="font-mono text-xs uppercase tracking-widest text-[#1B365D] dark:text-[#8BB4E7]">
+          Actividad Académica y Universitaria
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#1C1917] dark:text-[#F5F5F4]">
+          Docencia, Investigación &amp; Gestión
         </h1>
-        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-          Más de 13 años de ejercicio docente universitario y dirección departamental en Ciencia y Tecnología, integrando ciencias de la computación, matemática, entornos virtuales y cultura de software libre en la universidad pública.
+        <p class="text-base text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+          Más de trece años de ejercicio docente universitario y dirección departamental en Ciencia y Tecnología, integrando computación, matemática, entornos virtuales de aprendizaje y cultura de software libre en la universidad pública.
         </p>
-      </div>
+      </header>
 
-      <!-- Trayectoria Docente -->
-      <div class="space-y-6">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-sky-500 rounded-full"></span>
-          Cargos Docentes y Gestión Universitaria
-        </h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- 1. Cargos Docentes -->
+      <section class="space-y-5">
+        <h2 class="paper-section-title">1. Cargos Docentes y Gestión Universitaria</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
           {teachingPositions.map((pos) => (
-            <div class="glass-card p-6 rounded-3xl space-y-3 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between">
-              <div class="space-y-2">
-                <span class="text-xs font-mono font-semibold text-brand-600 dark:text-brand-400">
-                  {pos.period}
-                </span>
-                <h3 class="text-lg font-bold text-slate-900 dark:text-white leading-snug">
+            <div class="py-4 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-2 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E] whitespace-pre-line">
+                {pos.period}
+              </div>
+              <div class="space-y-1">
+                <h3 class="font-serif text-base sm:text-lg font-semibold text-[#1C1917] dark:text-[#F5F5F4]">
                   {pos.title}
                 </h3>
-                <p class="text-xs font-semibold text-slate-600 dark:text-slate-400">
+                <p class="text-sm italic text-[#1B365D] dark:text-[#8BB4E7]">
                   {pos.institution}
                 </p>
-                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
+                <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
                   {pos.description}
                 </p>
-              </div>
-
-              <div class="pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap gap-1.5">
-                {pos.tags.map((tag) => (
-                  <span class="text-[11px] font-mono px-2.5 py-0.5 rounded-md bg-brand-500/10 text-brand-600 dark:text-brand-400">
-                    #{tag}
-                  </span>
-                ))}
               </div>
             </div>
           ))}
         </div>
-      </div>
+      </section>
 
-      <!-- Investigación, Extensión y Transferencia -->
-      <div class="space-y-6">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
-          Investigación, Extensión, Tutorías & Disertaciones
-        </h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- 2. Investigación y Extensión -->
+      <section class="space-y-5">
+        <h2 class="paper-section-title">2. Proyectos de Investigación y Extensión</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
           {researchAndExtension.map((item) => (
-            <div class="glass-card p-6 rounded-2xl space-y-2 border border-slate-200/80 dark:border-slate-800/80">
-              <span class="text-xs font-mono font-semibold text-brand-600 dark:text-brand-400">
-                {item.subtitle}
-              </span>
-              <h3 class="text-base font-bold text-slate-900 dark:text-white leading-snug">
-                {item.title}
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                {item.description}
+            <div class="py-4 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-2 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">
+                {item.period} · {item.ref}
+              </div>
+              <div class="space-y-1">
+                <h3 class="font-serif text-base font-semibold text-[#1C1917] dark:text-[#F5F5F4]">
+                  {item.title}
+                </h3>
+                <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+                  {item.detail}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- 3. Tutorías, Cursos y Disertaciones -->
+      <section class="space-y-5">
+        <h2 class="paper-section-title">3. Tutorías de Pasantías, Cursos y Disertaciones</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
+          {mentoringAndTalks.map((item) => (
+            <div class="py-3.5 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-2 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">
+                {item.period}
+              </div>
+              <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+                {item.detail}
               </p>
             </div>
           ))}
         </div>
-      </div>
+      </section>
 
-      <!-- Formación Continua y Perfeccionamiento -->
-      <div class="glass-card p-7 rounded-3xl space-y-4 border border-slate-200/80 dark:border-slate-800/80">
-        <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-6 bg-emerald-500 rounded-full"></span>
-          Certificaciones y Jornadas de Perfeccionamiento
-        </h2>
-        <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+      <!-- 4. Certificaciones y Perfeccionamiento -->
+      <section class="space-y-5">
+        <h2 class="paper-section-title">4. Certificaciones y Jornadas de Perfeccionamiento</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
           {professionalDevelopment.map((item) => (
-            <li>{item}</li>
+            <div class="py-3 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-2 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">
+                {item.period}
+              </div>
+              <p class="text-sm text-[#44403C] dark:text-[#D6D3D1]">
+                {item.item}
+              </p>
+            </div>
           ))}
-        </ul>
-      </div>
+        </div>
+      </section>
 
-      <!-- Enfoque Pedagógico & EduTech -->
-      <div class="glass-panel p-8 rounded-3xl space-y-4 border-slate-200/80 dark:border-slate-800/80">
-        <h3 class="text-xl font-bold text-slate-900 dark:text-white">
-          Enfoque Pedagógico y Entornos Virtuales de Aprendizaje
-        </h3>
-        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Como Magíster en Educación en Entornos Virtuales (UNPA), integro diseño instruccional, plataformas abiertas (Moodle), gamificación en EVEA y modelos de lenguaje ejecutados localmente bajo un enfoque centrado en el <strong>aprendizaje autorregulado</strong>, el pensamiento formal y la resolución crítica de problemas de matemática, computación e ingeniería.
-        </p>
-      </div>
+      <!-- 5. Enfoque Pedagógico -->
+      <section class="space-y-4">
+        <h2 class="paper-section-title">5. Enfoque Pedagógico</h2>
+        <blockquote class="paper-abstract text-sm sm:text-base text-[#1C1917] dark:text-[#E7E5E4] leading-relaxed">
+          Como Magíster en Educación en Entornos Virtuales (UNPA), integro diseño instruccional, plataformas abiertas (Moodle), gamificación en EVEA y modelos de lenguaje ejecutados localmente bajo un enfoque centrado en el <strong>aprendizaje autorregulado</strong>, la argumentación formal y la resolución crítica de problemas de matemática, computación e ingeniería.
+        </blockquote>
+      </section>
 
     </div>
-  </div>
+  </article>
 </BaseLayout>

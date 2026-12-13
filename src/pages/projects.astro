@@ -8,42 +8,42 @@ const sortedProjects = projects.sort((a, b) => a.data.order - b.data.order);
 
 const categories = [
   'Todos',
-  'Desarrollo & SaaS',
   'IA Aplicada & Agentes',
   'Energías Renovables',
+  'Educación & Comunidad',
+  'Desarrollo & SaaS',
   'Infraestructura & DevOps',
   'IoT & Hardware',
-  'Educación & Comunidad',
 ];
 ---
 
-<BaseLayout title="Proyectos | Ramiro García Poggi" description="Proyectos de arquitectura SaaS (klinic.ar y kabot), IA aplicada con LLMs locales y MCP, simulación de energías renovables, infraestructura Linux/DevOps, IoT y educación superior.">
-  <div class="py-16 sm:py-24">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <!-- Page Header -->
-      <div class="space-y-4 text-center sm:text-left border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
-        <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-          Laboratorio, Investigación & Transferencia
-        </span>
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-          Proyectos & Líneas Técnicas
-        </h1>
-        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
-          Líneas de experimentación y desarrollo en inteligencia artificial aplicada con modelos abiertos, simulación de energías renovables, transferencia universitaria, arquitectura SaaS, sistemas Linux y telemetría IoT.
-        </p>
-      </div>
+<BaseLayout title="Proyectos & Lab | Ramiro García Poggi" description="Líneas de experimentación, laboratorio y transferencia tecnológica en IA aplicada con modelos abiertos, simulación de energías renovables, docencia universitaria, software y sistemas Linux.">
+  <article class="py-12 sm:py-16">
+    <div class="paper-container space-y-10">
 
-      <!-- Category Filter Tabs -->
-      <div class="flex flex-wrap gap-2 justify-center sm:justify-start" id="filter-container">
+      <!-- Document Header -->
+      <header class="space-y-3 border-b border-[#DDD8CE] dark:border-[#2E3138] pb-6">
+        <div class="font-mono text-xs uppercase tracking-widest text-[#1B365D] dark:text-[#8BB4E7]">
+          Laboratorio, Investigación &amp; Transferencia
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#1C1917] dark:text-[#F5F5F4]">
+          Proyectos &amp; Líneas Técnicas
+        </h1>
+        <p class="text-base text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">
+          Selección de líneas de experimentación, transferencia universitaria y desarrollo en inteligencia artificial local, simulación de energías renovables, arquitectura de software, sistemas Linux y telemetría IoT.
+        </p>
+      </header>
+
+      <!-- Minimalist Academic Filter Tabs -->
+      <div class="flex flex-wrap gap-2 font-sans" id="filter-container">
         {categories.map((cat, idx) => (
           <button
             type="button"
             data-category={cat}
-            class={`filter-btn px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200 ${
+            class={`filter-btn px-3 py-1.5 rounded-sm text-xs border transition-colors ${
               idx === 0
-                ? 'bg-brand-600 text-white shadow-md shadow-brand-500/20'
-                : 'glass-panel text-slate-700 dark:text-slate-300 hover:bg-slate-200/60 dark:hover:bg-slate-800/60'
+                ? 'bg-[#1B365D] text-white border-[#1B365D] dark:bg-[#8BB4E7] dark:text-[#141517] dark:border-[#8BB4E7] font-semibold'
+                : 'border-[#DDD8CE] dark:border-[#2E3138] text-[#57534E] dark:text-[#A8A29E] hover:border-[#1B365D] hover:text-[#1B365D] dark:hover:text-[#8BB4E7]'
             }`}
           >
             {cat}
@@ -51,8 +51,8 @@ const categories = [
         ))}
       </div>
 
-      <!-- Projects Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+      <!-- Projects List -->
+      <div class="space-y-4" id="projects-grid">
         {sortedProjects.map((project) => (
           <div class="project-item" data-category={project.data.category}>
             <ProjectCard
@@ -70,22 +70,25 @@ const categories = [
       </div>
 
     </div>
-  </div>
+  </article>
 </BaseLayout>
 
 <script>
   const filterBtns = document.querySelectorAll('.filter-btn');
   const projectItems = document.querySelectorAll('.project-item');
 
+  const activeClasses = ['bg-[#1B365D]', 'text-white', 'border-[#1B365D]', 'dark:bg-[#8BB4E7]', 'dark:text-[#141517]', 'dark:border-[#8BB4E7]', 'font-semibold'];
+  const inactiveClasses = ['border-[#DDD8CE]', 'dark:border-[#2E3138]', 'text-[#57534E]', 'dark:text-[#A8A29E]'];
+
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       filterBtns.forEach(b => {
-        b.classList.remove('bg-brand-600', 'text-white', 'shadow-md', 'shadow-brand-500/20');
-        b.classList.add('glass-panel', 'text-slate-700', 'dark:text-slate-300');
+        b.classList.remove(...activeClasses);
+        b.classList.add(...inactiveClasses);
       });
 
-      btn.classList.add('bg-brand-600', 'text-white', 'shadow-md', 'shadow-brand-500/20');
-      btn.classList.remove('glass-panel', 'text-slate-700', 'dark:text-slate-300');
+      btn.classList.add(...activeClasses);
+      btn.classList.remove(...inactiveClasses);
 
       const category = btn.getAttribute('data-category');
 

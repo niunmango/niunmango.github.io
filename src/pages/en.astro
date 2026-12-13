@@ -4,86 +4,85 @@ import { siteConfig } from '../site.config';
 
 const education = [
   {
+    period: 'Aug 2024 – Aug 2026',
     degree: 'Postgraduate Specialization in Wind Energy',
     institution: 'Universidad Nacional del Comahue (UNComa), Argentina',
-    period: 'Aug 2024 – Aug 2026',
     detail: 'Coursework completed Dec 2025; Final Project approved Aug 2026 (degree pending issuance). Aerodynamics, wind farm design, grid integration, environmental impact assessment, and regulation.',
   },
   {
+    period: 'Mar 2017 – Sep 2025',
     degree: "Master's Degree in Education in Virtual Learning Environments",
     institution: 'Universidad Nacional de la Patagonia Austral (UNPA), Argentina',
-    period: 'Mar 2017 – Sep 2025',
     detail: 'Instructional design, e-learning methodologies, digital pedagogy, self-regulated learning, and educational technology in higher education.',
   },
   {
+    period: 'Sep – Dec 2022',
     degree: 'Higher National Diploma in Green Hydrogen',
     institution: 'Universidad Nacional de Río Negro (UNRN), Argentina',
-    period: 'Sep 2022 – Dec 2022',
     detail: 'Green hydrogen production, storage, economics, and regulatory frameworks.',
   },
   {
-    degree: 'Electronic Engineering (Diploma de Honor) — Recognized in Spain as IT Engineering',
-    institution: 'University of Buenos Aires (UBA) • Ministry of Education & Science of Spain (2005)',
-    period: '1992 – 2000 | GPA 8.5 / 10',
-    detail: 'Digital electronics, microcontrollers, computing, automation, and telecommunications (degree conferred July 2000; Spanish official recognition August 2005).',
+    period: 'Aug 2005',
+    degree: 'IT Engineering (Official Recognition)',
+    institution: 'Ministry of Education and Science of Spain',
+    detail: 'Official Spanish degree equivalence for Electronic Engineering (August 30, 2005).',
   },
   {
+    period: '1992 – 2000',
+    degree: 'Electronic Engineering (Diploma de Honor)',
+    institution: 'University of Buenos Aires (UBA), Argentina',
+    detail: 'Degree conferred July 2000 (GPA: 8.5 / 10). Digital electronics, microcontrollers, computing, automation, and telecommunications.',
+  },
+  {
+    period: '1986 – 1991',
     degree: 'Electromechanical Technician (Graduated with Honors)',
     institution: 'Escuela Industrial Número 2, Argentina',
-    period: '1986 – 1991',
     detail: 'Technical secondary diploma with honors.',
   },
 ];
 
 const academicExperience = [
   {
+    period: 'Mar 2014 – Present',
     role: 'Director of the Department of Science & Technology & Associate Professor',
-    institution: 'CURZAS — Universidad Nacional del Comahue (UNComa)',
-    period: 'March 2014 – Present | Viedma, Río Negro, Argentina',
-    bullets: [
-      'Leading academic governance and research coordination for the Department of Science & Technology, promoting open-source software, Linux infrastructure, and applied AI.',
-      'Teaching undergraduate courses in the University Degree in Web Development and the University Degree in System Administration & Free Software.',
-    ],
+    institution: 'CURZAS — Universidad Nacional del Comahue (UNComa) · Viedma, Argentina',
+    description:
+      'Academic governance and research coordination; promoting free/open-source software, Linux systems, and applied AI. Teaching undergraduate courses in System Administration & Free Software and Web Development.',
   },
   {
+    period: '2017 / 2023 – Present',
     role: 'Practical Applications Teacher (Appointed by Public Competition)',
-    institution: 'Universidad Nacional de Río Negro (UNRN — Sede Atlántica)',
-    period: 'Apr – Aug 2017 & Mar 2023 – Present | Viedma, Río Negro, Argentina',
-    bullets: [
+    institution: 'Universidad Nacional de Río Negro (UNRN — Sede Atlántica) · Viedma, Argentina',
+    description:
       'Teaching «Reasoning and Problem Solving» and «Mathematics» (B.Sc. in Nutrition), integrating active methodologies and virtual learning environments.',
-    ],
   },
   {
-    role: 'Lecturer (Appointed by Public Competition) — Operating Systems & Computer Architecture',
-    institution: 'CENT 40',
-    period: 'May 2018 – Feb 2019 | Viedma, Río Negro, Argentina',
-    bullets: [
-      'Taught tertiary courses in Operating Systems and Computer Architecture.',
-    ],
+    period: 'May 2018 – Feb 2019',
+    role: 'Lecturer (Appointed by Public Competition)',
+    institution: 'CENT 40 · Viedma, Argentina',
+    description: 'Taught tertiary courses in Operating Systems and Computer Architecture.',
   },
   {
-    role: 'Teaching Assistant — Circuit Analysis & Technical Labs',
-    institution: 'Faculty of Engineering, University of Buenos Aires (FIUBA) / Otto Krause / ORT',
-    period: '1996 – 1998 | Buenos Aires, Argentina',
-    bullets: [
-      'Undergraduate Teaching Assistant in Circuit Analysis (FIUBA Electronic Engineering, May 1996 – Feb 1998) and earlier practical instruction in C Programming, Telephony, and Microcomputer Labs (ORT & Otto Krause technical schools, 1996–1997).',
-    ],
+    period: '1996 – 1998',
+    role: 'Teaching Assistant & Technical Lab Instructor',
+    institution: 'Faculty of Engineering (FIUBA) / Otto Krause / ORT · Buenos Aires',
+    description:
+      'Undergraduate Teaching Assistant in Circuit Analysis (FIUBA Electronic Engineering, May 1996 – Feb 1998) and practical instruction in C Programming, Telephony, and Microcomputer Labs (ORT & Otto Krause technical schools, 1996–1997).',
   },
 ];
 
 const researchAndExtension = [
-  '2026 — Speaker ("AI for Government Innovation") and hands-on workshop ("AI on Your PC": local open-source LLMs) at FLISoL 2026 Viedma (CURZAS–UNComa).',
-  '2022 — University Extension Project "Free Software. MOOCs" (UNComa, Resol. 496/21).',
-  '2022 — Taught 30-hour extension course on Docker (UNComa); academic internship supervisor at public agencies (2019, 2021, 2022).',
-  '2021 — University Research Project V113 "The Virtual Classroom and Its Actors in University Education" (UNComa, Resol. 027/21).',
-  '2014 — Taught 20-hour course on Telephony & Asterisk Configuration (Viedma).',
-  '2009 / 2012 (Spain) — Speaker/Panelist at Genesys G-Force Barcelona 2009, Expocontact 2012, III Jornadas Telefónica, and Avaya Forum 2012.',
+  { period: '2026', text: 'Speaker ("AI for Government Innovation") and workshop ("AI on Your PC": local open-source LLMs) at FLISoL 2026 Viedma (CURZAS–UNComa).' },
+  { period: '2022', text: 'University Extension Project "Free Software. MOOCs" (UNComa, Resol. 496/21); 30-hour Docker extension course; academic internship supervision.' },
+  { period: '2021', text: 'University Research Project V113 "The Virtual Classroom and Its Actors in University Education" (UNComa, Resol. 027/21); internship supervision (2019, 2021).' },
+  { period: '2014', text: 'Taught 20-hour course on Telephony & Asterisk Configuration (Viedma).' },
+  { period: '2009 / 2012', text: 'Speaker/Panelist in Spain: Genesys G-Force Barcelona 2009, Expocontact 2012, III Jornadas Telefónica, and Avaya Forum 2012.' },
 ];
 
 const technicalInterests = [
   {
     area: 'Linux Systems, Virtualization & Infrastructure',
-    items: 'Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, Networking, DNS, SMTP, HTTP, TLS, High Availability (HA), Self-Hosting, AWS & Google Cloud.',
+    items: 'Ubuntu Server, Arch/Debian, Podman, Docker, Caddy, Bash, Python, Networking, DNS, SMTP, HTTP, TLS, High Availability, Self-Hosting, AWS & Google Cloud.',
   },
   {
     area: 'Applied AI, Local LLMs & Agentic Systems',
@@ -109,50 +108,48 @@ const technicalInterests = [
 
 const engineeringBackground = [
   {
-    role: 'Co-Developer & Software Architect — klinic.ar (+ kabot)',
     period: 'Present',
-    detail: 'Designing architecture, backend/full-stack services, companion assistant bot kabot, and containerized Linux infrastructure for a multi-tenant production platform.',
+    role: 'Co-Developer & Software Architect — klinic.ar (+ kabot)',
+    detail: 'Designing system architecture, backend/full-stack services, companion assistant bot kabot, and containerized Linux infrastructure for a multi-tenant production platform.',
   },
   {
-    role: 'IT Manager — IPROSS',
-    period: 'Oct 2021 – Oct 2022 | Viedma, Argentina',
+    period: 'Oct 2021 – Oct 2022',
+    role: 'IT Manager — IPROSS (Viedma, Argentina)',
     detail: 'Managed a team of 14 technicians/engineers overseeing IT, voice/data communications, AWS Cloud servers, TLS certificates, and internal software across 40+ branches.',
   },
   {
+    period: 'Feb 2019 – Oct 2021',
     role: 'IT Support Engineer — Ministerio de Salud de Río Negro',
-    period: 'Feb 2019 – Oct 2021 | Viedma, Argentina',
     detail: 'Administered server and network infrastructure (LAN switches, Wi-Fi), Google Cloud solutions, and TLS certificates.',
   },
   {
+    period: 'Apr 2014 – Apr 2017',
     role: 'IT Infrastructure Manager — IPROSS',
-    period: 'Apr 2014 – Apr 2017 | Viedma, Argentina',
-    detail: 'Managed a team of 6 technicians delivering voice/data infrastructure, TLS, and support for 500+ users across 40 branches.',
+    detail: 'Managed a team of 6 technicians delivering voice/data infrastructure, TLS management, and IT support for 500+ users across 40 branches.',
   },
   {
-    role: 'Systems / Sales / Solutions Engineer — BroadSoft, Avaya & Genesys (Iberia)',
-    period: 'Nov 2008 – Oct 2013 | Madrid, Spain',
+    period: 'Nov 2008 – Oct 2013',
+    role: 'Systems / Sales / Solutions Engineer — BroadSoft, Avaya & Genesys (Spain)',
     detail: 'Fault-tolerant carrier VoIP and Contact Center architectures, PoCs, Agile deployments, and multi-vendor integrations across Spain, Portugal, and global operators.',
   },
   {
+    period: 'Mar 1997 – Nov 2008',
     role: 'Pre-Sales Manager & Systems Engineer — Agnitio, Álava Ingenieros, Lisec, Lucent & Telecom Argentina',
-    period: 'Mar 1997 – Nov 2008 | Spain & Argentina',
     detail: 'Voice biometrics, audio/video recording and WFM engineering (team of 6 engineers), CRM/ERP deployment, and high-speed telecom network strategies (ADSL, ATM, IP, DWDM, VoIP).',
   },
 ];
 
 const certifications = [
   {
+    period: 'Feb 2025',
     name: 'MBA Essentials (Conceptos Esenciales de MBA)',
-    issuer: 'LSE Online',
-    date: 'Feb 2025',
-    credential: 'Credential ID: 132296199',
+    issuer: 'LSE Online · Credential ID: 132296199',
     url: 'https://lse.credential.getsmarter.com/b536b08f-c763-475e-84c7-6222e29b9d48',
   },
   {
+    period: 'Feb 2024',
     name: 'EF SET English Certificate 79/100 (C2 Proficient)',
-    issuer: 'EF SET',
-    date: 'Feb 2024',
-    credential: 'Proficient (C2)',
+    issuer: 'EF SET · Proficient (C2)',
     url: 'https://cert.efset.org/mKeY4m',
   },
 ];
@@ -163,224 +160,157 @@ const certifications = [
   title="Academic & Engineering CV | Ramiro García Poggi"
   description="Academic and Engineering Curriculum Vitae of Ramiro García Poggi: Electronics Engineer (UBA, Honors), MSc in Virtual Education (UNPA), Wind Energy Specialization (UNComa), University Professor & Chair of Science and Technology."
 >
-  <div class="py-14 sm:py-20">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+  <article class="py-12 sm:py-16">
+    <div class="paper-container space-y-11">
 
-      <!-- CV Header -->
-      <div class="space-y-5 border-b border-slate-200/80 dark:border-slate-800/80 pb-8">
-        <div class="flex flex-wrap items-center justify-between gap-4">
-          <span class="text-xs font-bold text-brand-600 dark:text-brand-400 tracking-widest uppercase font-mono">
-            Academic & Engineering Curriculum Vitae (EN)
+      <!-- LaTeX moderncv-inspired Header -->
+      <header class="border-b-2 border-[#1B365D] dark:border-[#8BB4E7] pb-6 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <span class="font-mono text-xs uppercase tracking-widest text-[#1B365D] dark:text-[#8BB4E7]">
+            Academic &amp; Engineering Curriculum Vitae (EN)
           </span>
-          <div class="flex flex-wrap items-center gap-2 print:hidden">
-            <button
-              type="button"
-              onclick="window.print()"
-              class="inline-flex items-center px-3.5 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs shadow-sm transition-colors"
-            >
-              Print / Save PDF
+          <div class="flex items-center gap-3 font-mono text-xs print:hidden">
+            <button type="button" onclick="window.print()" class="paper-link cursor-pointer">
+              [Print / Save PDF]
             </button>
-            <a
-              href="/about"
-              class="inline-flex items-center px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-brand-500 font-mono font-semibold text-xs transition-colors"
-            >
-              Versión en Español (/about)
-            </a>
+            <a href="/about" class="paper-link">[Versión en Español]</a>
           </div>
         </div>
 
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#1C1917] dark:text-[#F5F5F4]">
           Ramiro García-Poggi
         </h1>
-        <p class="text-base sm:text-lg font-semibold text-brand-700 dark:text-brand-300">
-          Electronics Engineer (UBA, Honors) • MSc in Education in Virtual Learning Environments (UNPA) • University Professor & Chair of Science and Technology
+        <p class="text-base italic text-[#44403C] dark:text-[#D6D3D1]">
+          Electronics Engineer (Diploma de Honor, UBA) · MSc in Education in Virtual Learning Environments (UNPA) · University Professor &amp; Chair of Science and Technology
         </p>
-
-        <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-mono text-slate-600 dark:text-slate-400">
+        <p class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E] flex flex-wrap gap-x-3 gap-y-1">
           <span>Viedma, Río Negro, Argentina</span>
-          <span>•</span>
-          <span>CURZAS (UNComa) & UNRN</span>
-        </div>
-
-        <div class="flex flex-wrap gap-3 text-xs font-mono pt-1">
-          <a href={siteConfig.social.email} class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brand-600">
-            ramiro.gp@gmail.com
-          </a>
-          <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brand-600">
-            linkedin.com/in/ramirogp
-          </a>
-          <a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brand-600">
-            github.com/niunmango
-          </a>
-        </div>
-      </div>
-
-      <!-- Academic & Engineering Profile -->
-      <section class="space-y-3">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-brand-500 rounded-full"></span>
-          Academic & Engineering Profile
-        </h2>
-        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-          Electronics Engineer with Honors (University of Buenos Aires, GPA 8.5/10; officially recognized in Spain as IT Engineer), Master's in Education in Virtual Learning Environments (UNPA), Postgraduate Specialization in Wind Energy (UNComa, completed Aug 2026 — degree pending issuance), and Diploma in Green Hydrogen (UNRN). Associate Professor and Director of the Department of Science & Technology at CURZAS (UNComa) and University Lecturer at UNRN, combining 13+ years of higher-education teaching and academic research with over 25 years of engineering across Linux systems, software architecture, applied AI, energy simulation, and telecommunications.
+          <span>·</span>
+          <a href={siteConfig.social.email} class="paper-link">ramiro.gp@gmail.com</a>
+          <span>·</span>
+          <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="paper-link">linkedin.com/in/ramirogp</a>
+          <span>·</span>
+          <a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="paper-link">github.com/niunmango</a>
         </p>
+      </header>
+
+      <!-- Abstract -->
+      <section class="paper-abstract text-sm sm:text-[15px] text-[#1C1917] dark:text-[#E7E5E4] leading-relaxed">
+        Electronics Engineer with Honors (University of Buenos Aires, GPA 8.5/10; officially recognized in Spain as IT Engineer), Master's in Education in Virtual Learning Environments (UNPA), Postgraduate Specialization in Wind Energy (UNComa, completed Aug 2026 — degree pending issuance), and Diploma in Green Hydrogen (UNRN). Associate Professor and Director of the Department of Science &amp; Technology at CURZAS (UNComa) and University Lecturer at UNRN, combining 13+ years of higher-education teaching and academic research with over 25 years of engineering across Linux systems, software architecture, applied AI, energy simulation, and international telecommunications.
       </section>
 
-      <!-- Education -->
-      <section class="space-y-5">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-emerald-500 rounded-full"></span>
-          Education
-        </h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <!-- I. Education -->
+      <section class="space-y-4">
+        <h2 class="paper-section-title">I. Education</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
           {education.map((item) => (
-            <div class="glass-card p-5 rounded-2xl space-y-1.5 border border-slate-200/80 dark:border-slate-800/80">
-              <span class="text-xs font-mono px-2.5 py-0.5 rounded bg-brand-500/10 text-brand-600 dark:text-brand-400 font-semibold">
-                {item.period}
-              </span>
-              <h3 class="text-base font-bold text-slate-900 dark:text-white">{item.degree}</h3>
-              <p class="text-xs font-medium text-slate-600 dark:text-slate-400">{item.institution}</p>
-              <p class="text-xs text-slate-600 dark:text-slate-300 pt-1 leading-relaxed">{item.detail}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <!-- Academic Leadership, Teaching, Research & Extension -->
-      <section class="space-y-6">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-accent-500 rounded-full"></span>
-          Academic Leadership, Teaching & Research
-        </h2>
-
-        <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 space-y-7 pl-6">
-          {academicExperience.map((exp) => (
-            <div class="relative">
-              <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-brand-500 border-2 border-white dark:border-slate-900"></div>
-              <div class="space-y-1.5">
-                <span class="text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold">{exp.period}</span>
-                <h3 class="text-lg font-bold text-slate-900 dark:text-white">{exp.role}</h3>
-                <p class="text-sm font-medium text-slate-600 dark:text-slate-400">{exp.institution}</p>
-                <ul class="list-disc pl-4 space-y-1 text-sm text-slate-600 dark:text-slate-300 pt-1">
-                  {exp.bullets.map((b) => (
-                    <li>{b}</li>
-                  ))}
-                </ul>
+            <div class="py-3.5 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-1.5 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">{item.period}</div>
+              <div class="space-y-0.5">
+                <h3 class="font-serif text-base font-semibold text-[#1C1917] dark:text-[#F5F5F4]">{item.degree}</h3>
+                <p class="text-sm italic text-[#1B365D] dark:text-[#8BB4E7]">{item.institution}</p>
+                <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">{item.detail}</p>
               </div>
             </div>
           ))}
         </div>
+      </section>
 
-        <div class="glass-card p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-3">
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">
-            Research, Extension, Student Supervision & Talks
-          </h3>
-          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-            {researchAndExtension.map((item) => (
-              <li>{item}</li>
-            ))}
-          </ul>
+      <!-- II. Academic Leadership & Teaching -->
+      <section class="space-y-4">
+        <h2 class="paper-section-title">II. Academic Leadership &amp; Teaching</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
+          {academicExperience.map((exp) => (
+            <div class="py-3.5 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-1.5 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">{exp.period}</div>
+              <div class="space-y-0.5">
+                <h3 class="font-serif text-base font-semibold text-[#1C1917] dark:text-[#F5F5F4]">{exp.role}</h3>
+                <p class="text-sm italic text-[#1B365D] dark:text-[#8BB4E7]">{exp.institution}</p>
+                <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">{exp.description}</p>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
-      <!-- Research & Technical Interests -->
-      <section class="space-y-5">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-sky-500 rounded-full"></span>
-          Technical Domains & Research Interests
-        </h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- III. Research, Extension & Talks -->
+      <section class="space-y-4">
+        <h2 class="paper-section-title">III. Research, Extension &amp; Talks</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
+          {researchAndExtension.map((item) => (
+            <div class="py-3 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-1.5 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">{item.period}</div>
+              <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- IV. Technical Domains & Research Interests -->
+      <section class="space-y-4">
+        <h2 class="paper-section-title">IV. Technical Domains &amp; Research Interests</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
           {technicalInterests.map((comp) => (
-            <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
-              <h3 class="font-bold text-sm text-brand-700 dark:text-brand-300">{comp.area}</h3>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{comp.items}</p>
+            <div class="py-3 first:pt-1 grid grid-cols-1 sm:grid-cols-[13.5rem_1fr] gap-1.5 sm:gap-6 items-baseline">
+              <h3 class="font-serif text-sm font-semibold text-[#1C1917] dark:text-[#F5F5F4]">{comp.area}</h3>
+              <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">{comp.items}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <!-- Applied Software & Engineering Background -->
-      <section class="space-y-5">
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
-          <span class="w-2 h-7 bg-indigo-500 rounded-full"></span>
-          Engineering & Software Background (1997 – Present)
-        </h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- V. Engineering & Software Background -->
+      <section class="space-y-4">
+        <h2 class="paper-section-title">V. Engineering &amp; Software Background</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
           {engineeringBackground.map((item) => (
-            <div class="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-1.5">
-              <span class="text-[11px] font-mono text-brand-600 dark:text-brand-400 font-semibold">{item.period}</span>
-              <h3 class="font-bold text-sm text-slate-900 dark:text-white">{item.role}</h3>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{item.detail}</p>
+            <div class="py-3.5 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-1.5 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">{item.period}</div>
+              <div class="space-y-0.5">
+                <h3 class="font-serif text-base font-semibold text-[#1C1917] dark:text-[#F5F5F4]">{item.role}</h3>
+                <p class="text-sm text-[#44403C] dark:text-[#D6D3D1] leading-relaxed">{item.detail}</p>
+              </div>
             </div>
           ))}
         </div>
       </section>
 
-      <!-- Certifications & Languages -->
-      <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="glass-card p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-4">
-          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Certifications & Training</h2>
-          <div class="space-y-4">
-            {certifications.map((cert) => (
-              <div class="space-y-1 border-b border-slate-200/60 dark:border-slate-800/60 pb-3">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="font-bold text-sm text-slate-900 dark:text-white">{cert.name}</span>
-                  <span class="text-xs font-mono text-brand-600 dark:text-brand-400 shrink-0">{cert.date}</span>
-                </div>
-                <p class="text-xs text-slate-600 dark:text-slate-400">{cert.issuer} • {cert.credential}</p>
-                <a
-                  href={cert.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-block text-xs font-mono text-brand-600 dark:text-brand-400 hover:underline"
-                >
-                  Verify credential ↗
+      <!-- VI. Certifications & Languages -->
+      <section class="space-y-5">
+        <h2 class="paper-section-title">VI. Certifications, Training &amp; Languages</h2>
+        <div class="divide-y divide-[#DDD8CE]/70 dark:divide-[#2E3138]/70">
+          {certifications.map((cert) => (
+            <div class="py-3 first:pt-1 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-1.5 sm:gap-6 items-baseline">
+              <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">{cert.period}</div>
+              <div class="text-sm">
+                <span class="font-semibold text-[#1C1917] dark:text-[#F5F5F4]">{cert.name}</span>
+                <span class="text-[#57534E] dark:text-[#A8A29E]"> — {cert.issuer} </span>
+                <a href={cert.url} target="_blank" rel="noopener noreferrer" class="font-mono text-xs paper-link ml-1">
+                  [Verify]
                 </a>
               </div>
-            ))}
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Additional training in Information Security (OWASP 2017), Open Educational Resources & Knowledge Management in Virtual Environments (IPAP 2016), and Technology-Mediated Education (CURZA–UNComa 2016).
+            </div>
+          ))}
+          <div class="py-3 grid grid-cols-1 sm:grid-cols-[9.5rem_1fr] gap-1.5 sm:gap-6 items-baseline">
+            <div class="font-mono text-xs text-[#57534E] dark:text-[#A8A29E]">2016 – 2017</div>
+            <p class="text-sm text-[#44403C] dark:text-[#D6D3D1]">
+              Additional training in Information Security (OWASP 2017), Open Educational Resources &amp; Knowledge Management in Virtual Environments (IPAP 2016), and Technology-Mediated Education (CURZA–UNComa 2016).
             </p>
           </div>
         </div>
 
-        <div class="glass-card p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 space-y-4">
-          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Languages</h2>
-          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-            <li><strong class="text-slate-900 dark:text-white">Spanish:</strong> Native</li>
-            <li><strong class="text-slate-900 dark:text-white">English:</strong> Fluent oral & written — C2 Proficient (EF SET 79/100; 15+ years daily international work)</li>
-            <li><strong class="text-slate-900 dark:text-white">Portuguese:</strong> Fluent reading & comprehension; basic conversational</li>
-            <li><strong class="text-slate-900 dark:text-white">Italian:</strong> Basic-to-intermediate reading</li>
-            <li><strong class="text-slate-900 dark:text-white">French:</strong> Basic reading</li>
+        <div class="paper-box p-4 sm:p-5 space-y-1.5">
+          <h3 class="font-serif text-sm font-semibold text-[#1C1917] dark:text-[#F5F5F4]">Languages</h3>
+          <ul class="space-y-1 text-sm text-[#44403C] dark:text-[#D6D3D1]">
+            <li><span class="font-semibold text-[#1C1917] dark:text-[#F5F5F4]">Spanish:</span> Native</li>
+            <li><span class="font-semibold text-[#1C1917] dark:text-[#F5F5F4]">English:</span> Fluent oral &amp; written — C2 Proficient (EF SET 79/100; 15+ years daily international work)</li>
+            <li><span class="font-semibold text-[#1C1917] dark:text-[#F5F5F4]">Portuguese:</span> Fluent reading &amp; comprehension; basic conversational</li>
+            <li><span class="font-semibold text-[#1C1917] dark:text-[#F5F5F4]">Italian:</span> Basic-to-intermediate reading</li>
+            <li><span class="font-semibold text-[#1C1917] dark:text-[#F5F5F4]">French:</span> Basic reading</li>
           </ul>
         </div>
       </section>
 
-      <!-- Bottom Print / Contact CTA -->
-      <div class="glass-panel p-7 rounded-3xl flex flex-col sm:flex-row items-center justify-between gap-6 border-brand-500/30 print:hidden">
-        <div>
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Academic Exchange & Contact</h3>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-            Print or save this page as A4 PDF, or reach out via email or LinkedIn.
-          </p>
-        </div>
-        <div class="flex flex-wrap gap-3 shrink-0">
-          <button
-            type="button"
-            onclick="window.print()"
-            class="inline-flex items-center px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs shadow-md transition-colors"
-          >
-            Print / Save PDF
-          </button>
-          <a
-            href="/contact"
-            class="inline-flex items-center px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs transition-colors"
-          >
-            Contact
-          </a>
-        </div>
-      </div>
-
     </div>
-  </div>
+  </article>
 </BaseLayout>

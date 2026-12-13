@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -7,29 +7,37 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Source Serif 4', Georgia, serif;
   }
-  
+
   body {
-    @apply bg-slate-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 transition-colors duration-300 antialiased min-h-screen flex flex-col selection:bg-brand-500 selection:text-white;
+    @apply font-serif bg-[#FDFCFA] text-[#1C1917] dark:bg-[#141517] dark:text-[#E7E5E4] transition-colors duration-200 antialiased min-h-screen flex flex-col leading-relaxed selection:bg-[#1B365D] selection:text-white;
   }
 }
 
-/* Glassmorphism & custom components */
-.glass-panel {
-  @apply bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 shadow-sm hover:shadow-md transition-all duration-300;
+/* Academic Paper / LaTeX utilities */
+.paper-container {
+  @apply max-w-[52rem] mx-auto px-5 sm:px-8;
 }
 
-.glass-card {
-  @apply bg-white/70 dark:bg-slate-900/60 backdrop-blur-lg border border-slate-200/70 dark:border-slate-800/70 shadow-lg shadow-slate-200/20 dark:shadow-none transition-all duration-300;
+.paper-section-title {
+  @apply font-serif text-xl sm:text-2xl font-semibold tracking-tight text-[#1C1917] dark:text-[#F5F5F4] pb-2 border-b border-[#DDD8CE] dark:border-[#2E3138];
 }
 
-.text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-600 via-accent-500 to-sky-400 dark:from-brand-400 dark:via-accent-300 dark:to-cyan-400;
+.paper-rule {
+  @apply border-t border-[#DDD8CE] dark:border-[#2E3138];
 }
 
-.text-gradient-alt {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 via-teal-500 to-sky-500 dark:from-emerald-400 dark:via-teal-300 dark:to-sky-400;
+.paper-link {
+  @apply text-[#1B365D] dark:text-[#8BB4E7] underline decoration-[#CBD6E6] dark:decoration-[#2E5283] underline-offset-4 hover:text-[#102442] dark:hover:text-white hover:decoration-current transition-colors;
+}
+
+.paper-abstract {
+  @apply border-y border-[#DDD8CE] dark:border-[#2E3138] bg-[#F7F5F0]/70 dark:bg-[#1B1D21]/70 py-5 px-5 sm:px-6;
+}
+
+.paper-box {
+  @apply border border-[#DDD8CE] dark:border-[#2E3138] bg-white/80 dark:bg-[#1B1D21]/80 rounded-sm;
 }
 
 /* Custom Scrollbar */
@@ -37,44 +45,36 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  @apply bg-slate-100 dark:bg-slate-950;
+  @apply bg-[#F7F5F0] dark:bg-[#141517];
 }
 ::-webkit-scrollbar-thumb {
-  @apply bg-slate-300 dark:bg-slate-700 rounded-full hover:bg-slate-400 dark:hover:bg-slate-600;
+  @apply bg-[#C7C1B5] dark:bg-[#3A3E47] rounded-sm hover:bg-[#A69F92] dark:hover:bg-[#4C515C];
 }
 
-/* Clean Print / PDF export rules for /about and /en CV pages */
+/* Clean Print / PDF export rules (A4 Academic Manuscript) */
 @media print {
   @page {
     size: A4;
-    margin: 14mm 15mm;
+    margin: 14mm 16mm;
   }
 
   html,
   body {
     background: #ffffff !important;
     color: #111827 !important;
+    font-family: 'Source Serif 4', Georgia, serif !important;
     font-size: 10.5pt !important;
   }
 
-  .glass-panel,
-  .glass-card {
+  .paper-box,
+  .paper-abstract {
     background: #ffffff !important;
-    border-color: #d1d5db !important;
-    box-shadow: none !important;
-    backdrop-filter: none !important;
+    border-color: #cbd5e1 !important;
     break-inside: avoid;
   }
 
-  .text-gradient,
-  .text-gradient-alt {
-    background: none !important;
-    -webkit-text-fill-color: #1b365d !important;
-    color: #1b365d !important;
-  }
-
   a {
-    color: #1f2937 !important;
+    color: #1B365D !important;
     text-decoration: none !important;
   }
 }
